@@ -1,4 +1,4 @@
-# Empirical Consistency Evaluation of a Server-Win Synchronization Protocol under Degraded Networks — Replication Package
+# Empirical Consistency Evaluation of a Server-Win Synchronization Protocol under Degraded Networks - Replication Package
 
 Replication package, fault-injection driver, Laravel synchronization service excerpts, SQL consistency audit queries, raw experimental CSVs (`1,650` primary runs + `330` ablation baseline runs), server-side MySQL `SyncLog` commit exports (`9,600` rows total: `8,640` primary + `960` baseline), raw terminal execution logs, visual test proofs, statistical analysis scripts, and figure generators for:
 
