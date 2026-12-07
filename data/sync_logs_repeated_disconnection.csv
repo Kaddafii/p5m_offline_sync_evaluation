@@ -1,0 +1,961 @@
+condition,id,user_id,device_id,sync_type,entity_type,records_count,success,error_message,duration_ms,conflict_skipped_count,conflict_uuids,created_at
+Repeated disconnection,2,1,EXP-DEVICE-01,upload,mixed,3,1,,24,0,[],2026-12-07 10:22:16
+Repeated disconnection,3,1,EXP-DEVICE-01,download,mixed,3,1,,12,0,,2026-12-07 10:22:16
+Repeated disconnection,4,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 10:22:19
+Repeated disconnection,5,1,EXP-DEVICE-01,download,mixed,6,1,,9,0,,2026-12-07 10:22:19
+Repeated disconnection,6,1,EXP-DEVICE-01,upload,mixed,3,1,,23,0,[],2026-12-07 10:22:22
+Repeated disconnection,7,1,EXP-DEVICE-01,download,mixed,9,1,,9,0,,2026-12-07 10:22:22
+Repeated disconnection,8,1,EXP-DEVICE-01,upload,mixed,3,1,,25,0,[],2026-12-07 10:22:25
+Repeated disconnection,9,1,EXP-DEVICE-01,download,mixed,9,1,,11,0,,2026-12-07 10:22:26
+Repeated disconnection,10,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 10:22:28
+Repeated disconnection,11,1,EXP-DEVICE-01,download,mixed,9,1,,8,0,,2026-12-07 10:22:29
+Repeated disconnection,12,1,EXP-DEVICE-01,upload,mixed,3,1,,23,0,[],2026-12-07 10:22:32
+Repeated disconnection,13,1,EXP-DEVICE-01,download,mixed,9,1,,10,0,,2026-12-07 10:22:32
+Repeated disconnection,14,1,EXP-DEVICE-01,upload,mixed,3,1,,20,0,[],2026-12-07 10:22:35
+Repeated disconnection,15,1,EXP-DEVICE-01,download,mixed,9,1,,13,0,,2026-12-07 10:22:35
+Repeated disconnection,16,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 10:22:38
+Repeated disconnection,17,1,EXP-DEVICE-01,download,mixed,9,1,,9,0,,2026-12-07 10:22:38
+Repeated disconnection,18,1,EXP-DEVICE-01,upload,mixed,3,1,,19,0,[],2026-12-07 10:22:41
+Repeated disconnection,19,1,EXP-DEVICE-01,download,mixed,9,1,,9,0,,2026-12-07 10:22:41
+Repeated disconnection,20,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 10:22:44
+Repeated disconnection,21,1,EXP-DEVICE-01,download,mixed,9,1,,8,0,,2026-12-07 10:22:44
+Repeated disconnection,22,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 10:22:47
+Repeated disconnection,23,1,EXP-DEVICE-01,download,mixed,9,1,,9,0,,2026-12-07 10:22:47
+Repeated disconnection,24,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 10:22:50
+Repeated disconnection,25,1,EXP-DEVICE-01,download,mixed,9,1,,8,0,,2026-12-07 10:22:50
+Repeated disconnection,26,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 10:22:53
+Repeated disconnection,27,1,EXP-DEVICE-01,download,mixed,9,1,,9,0,,2026-12-07 10:22:54
+Repeated disconnection,28,1,EXP-DEVICE-01,upload,mixed,3,1,,25,0,[],2026-12-07 10:22:56
+Repeated disconnection,29,1,EXP-DEVICE-01,download,mixed,9,1,,10,0,,2026-12-07 10:22:57
+Repeated disconnection,30,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 10:22:59
+Repeated disconnection,31,1,EXP-DEVICE-01,download,mixed,9,1,,9,0,,2026-12-07 10:23:00
+Repeated disconnection,32,1,EXP-DEVICE-01,upload,mixed,3,1,,19,0,[],2026-12-07 10:23:03
+Repeated disconnection,33,1,EXP-DEVICE-01,download,mixed,9,1,,8,0,,2026-12-07 10:23:03
+Repeated disconnection,34,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 10:23:06
+Repeated disconnection,35,1,EXP-DEVICE-01,download,mixed,9,1,,8,0,,2026-12-07 10:23:06
+Repeated disconnection,36,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 10:23:09
+Repeated disconnection,37,1,EXP-DEVICE-01,download,mixed,9,1,,8,0,,2026-12-07 10:23:09
+Repeated disconnection,38,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 10:23:12
+Repeated disconnection,39,1,EXP-DEVICE-01,download,mixed,9,1,,8,0,,2026-12-07 10:23:12
+Repeated disconnection,40,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 10:23:15
+Repeated disconnection,41,1,EXP-DEVICE-01,download,mixed,9,1,,10,0,,2026-12-07 10:23:15
+Repeated disconnection,42,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 10:23:18
+Repeated disconnection,43,1,EXP-DEVICE-01,download,mixed,9,1,,8,0,,2026-12-07 10:23:18
+Repeated disconnection,44,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 10:23:21
+Repeated disconnection,45,1,EXP-DEVICE-01,download,mixed,9,1,,9,0,,2026-12-07 10:23:21
+Repeated disconnection,46,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 10:23:24
+Repeated disconnection,47,1,EXP-DEVICE-01,download,mixed,9,1,,8,0,,2026-12-07 10:23:25
+Repeated disconnection,48,1,EXP-DEVICE-01,upload,mixed,3,1,,19,0,[],2026-12-07 10:23:27
+Repeated disconnection,49,1,EXP-DEVICE-01,download,mixed,9,1,,8,0,,2026-12-07 10:23:28
+Repeated disconnection,50,1,EXP-DEVICE-01,upload,mixed,3,1,,22,0,[],2026-12-07 10:23:31
+Repeated disconnection,51,1,EXP-DEVICE-01,download,mixed,9,1,,8,0,,2026-12-07 10:23:31
+Repeated disconnection,52,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 10:23:34
+Repeated disconnection,53,1,EXP-DEVICE-01,download,mixed,9,1,,8,0,,2026-12-07 10:23:34
+Repeated disconnection,54,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 10:23:37
+Repeated disconnection,55,1,EXP-DEVICE-01,download,mixed,9,1,,9,0,,2026-12-07 10:23:37
+Repeated disconnection,56,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 10:23:40
+Repeated disconnection,57,1,EXP-DEVICE-01,download,mixed,9,1,,10,0,,2026-12-07 10:23:40
+Repeated disconnection,58,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 10:23:43
+Repeated disconnection,59,1,EXP-DEVICE-01,download,mixed,9,1,,8,0,,2026-12-07 10:23:43
+Repeated disconnection,60,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 10:23:46
+Repeated disconnection,61,1,EXP-DEVICE-01,download,mixed,9,1,,8,0,,2026-12-07 10:23:46
+Repeated disconnection,62,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:23:49
+Repeated disconnection,63,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""f8f4b500-be66-4423-8173-6e079b58cf05"", ""retriable"": false}]}",2026-12-07 10:23:52
+Repeated disconnection,64,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:23:52
+Repeated disconnection,65,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:23:55
+Repeated disconnection,66,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""999291e5-562f-494e-8445-cad0fc8a06d5"", ""retriable"": false}]}",2026-12-07 10:23:57
+Repeated disconnection,67,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:23:58
+Repeated disconnection,68,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:24:00
+Repeated disconnection,69,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""b6ab910e-7684-4111-aa56-13184279cbfb"", ""retriable"": false}]}",2026-12-07 10:24:03
+Repeated disconnection,70,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:24:03
+Repeated disconnection,71,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:24:06
+Repeated disconnection,72,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""09e636fe-398c-49db-9411-0b6691054adf"", ""retriable"": false}]}",2026-12-07 10:24:09
+Repeated disconnection,73,1,EXP-DEVICE-01,download,mixed,0,1,,11,0,,2026-12-07 10:24:09
+Repeated disconnection,74,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:24:12
+Repeated disconnection,75,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""ec587de9-4c8c-43ee-815d-070dc8d0258c"", ""retriable"": false}]}",2026-12-07 10:24:15
+Repeated disconnection,76,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:24:15
+Repeated disconnection,77,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:24:18
+Repeated disconnection,78,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""a8ba63b5-43fd-443e-a2b8-e2df4ce3edc2"", ""retriable"": false}]}",2026-12-07 10:24:20
+Repeated disconnection,79,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:24:21
+Repeated disconnection,80,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:24:23
+Repeated disconnection,81,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""ac40d88a-5ef3-4a16-a8e5-fc27ff8538c5"", ""retriable"": false}]}",2026-12-07 10:24:26
+Repeated disconnection,82,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:24:26
+Repeated disconnection,83,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:24:29
+Repeated disconnection,84,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""c7741056-c85c-4e86-8b51-8e1b9d362b66"", ""retriable"": false}]}",2026-12-07 10:24:32
+Repeated disconnection,85,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:24:32
+Repeated disconnection,86,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:24:35
+Repeated disconnection,87,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""f509b57f-6b93-48c5-a096-4751694e896a"", ""retriable"": false}]}",2026-12-07 10:24:38
+Repeated disconnection,88,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:24:38
+Repeated disconnection,89,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:24:41
+Repeated disconnection,90,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""53b6e0a9-4fa5-4f51-af64-2c23c03e99f7"", ""retriable"": false}]}",2026-12-07 10:24:43
+Repeated disconnection,91,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:24:44
+Repeated disconnection,92,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:24:46
+Repeated disconnection,93,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""85ee801e-d7c6-46f3-9f99-296edfe6b2b9"", ""retriable"": false}]}",2026-12-07 10:24:49
+Repeated disconnection,94,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:24:49
+Repeated disconnection,95,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:24:52
+Repeated disconnection,96,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""d2fe81c5-79ad-4dc2-99ba-5ccda7ca140b"", ""retriable"": false}]}",2026-12-07 10:24:55
+Repeated disconnection,97,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:24:55
+Repeated disconnection,98,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:24:58
+Repeated disconnection,99,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""2d49c1e9-f330-42d0-97e9-90008cb5e59e"", ""retriable"": false}]}",2026-12-07 10:25:00
+Repeated disconnection,100,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 10:25:01
+Repeated disconnection,101,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:25:04
+Repeated disconnection,102,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""b7b07edc-f767-4956-8645-9e8a6e9edba4"", ""retriable"": false}]}",2026-12-07 10:25:06
+Repeated disconnection,103,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:25:06
+Repeated disconnection,104,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:25:09
+Repeated disconnection,105,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""98ec9a42-2ffc-4d9f-b827-84cbdbcf3175"", ""retriable"": false}]}",2026-12-07 10:25:12
+Repeated disconnection,106,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:25:12
+Repeated disconnection,107,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:25:15
+Repeated disconnection,108,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""3f34e9d7-9a8a-4bfe-a6a7-7ce01a471a51"", ""retriable"": false}]}",2026-12-07 10:25:18
+Repeated disconnection,109,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:25:18
+Repeated disconnection,110,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:25:21
+Repeated disconnection,111,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""5900729c-5806-4e79-a171-198615fa9e7d"", ""retriable"": false}]}",2026-12-07 10:25:23
+Repeated disconnection,112,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:25:24
+Repeated disconnection,113,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:25:26
+Repeated disconnection,114,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""53f6dfe2-a0c3-4163-b5cb-43ac5b82d380"", ""retriable"": false}]}",2026-12-07 10:25:29
+Repeated disconnection,115,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 10:25:29
+Repeated disconnection,116,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:25:32
+Repeated disconnection,117,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""b1356c8a-90cd-4323-b293-f2dff7ec320f"", ""retriable"": false}]}",2026-12-07 10:25:35
+Repeated disconnection,118,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:25:35
+Repeated disconnection,119,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:25:38
+Repeated disconnection,120,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""edaf0eb5-a667-44af-b354-d9ee48b5cc2d"", ""retriable"": false}]}",2026-12-07 10:25:40
+Repeated disconnection,121,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:25:41
+Repeated disconnection,122,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:25:43
+Repeated disconnection,123,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""0993aaa6-7dae-42ea-81ad-e90e78f9eb3d"", ""retriable"": false}]}",2026-12-07 10:25:46
+Repeated disconnection,124,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:25:46
+Repeated disconnection,125,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:25:49
+Repeated disconnection,126,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""4543fd40-7101-49eb-950a-e04bb64bee7c"", ""retriable"": false}]}",2026-12-07 10:25:52
+Repeated disconnection,127,1,EXP-DEVICE-01,download,mixed,0,1,,12,0,,2026-12-07 10:25:52
+Repeated disconnection,128,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:25:55
+Repeated disconnection,129,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""60883bfc-6960-4f6f-b8cf-279756b6ef50"", ""retriable"": false}]}",2026-12-07 10:25:57
+Repeated disconnection,130,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:25:58
+Repeated disconnection,131,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:26:01
+Repeated disconnection,132,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""6e5d363e-67f9-4ca3-80ae-a97bcb15793c"", ""retriable"": false}]}",2026-12-07 10:26:03
+Repeated disconnection,133,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:26:03
+Repeated disconnection,134,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:26:06
+Repeated disconnection,135,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""df0382be-ee1d-463c-b9f3-de1f4abe38cc"", ""retriable"": false}]}",2026-12-07 10:26:09
+Repeated disconnection,136,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:26:09
+Repeated disconnection,137,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:26:12
+Repeated disconnection,138,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""e83cb856-2f8c-44cc-82c4-c5142e43c44f"", ""retriable"": false}]}",2026-12-07 10:26:15
+Repeated disconnection,139,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:26:15
+Repeated disconnection,140,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:26:18
+Repeated disconnection,141,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""76fb0f83-0873-4fca-8756-ef8d8441edcd"", ""retriable"": false}]}",2026-12-07 10:26:20
+Repeated disconnection,142,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:26:21
+Repeated disconnection,143,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:26:24
+Repeated disconnection,144,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""8b8afb40-d029-4673-8da7-6f64d14d95e4"", ""retriable"": false}]}",2026-12-07 10:26:26
+Repeated disconnection,145,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:26:26
+Repeated disconnection,146,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:26:29
+Repeated disconnection,147,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""faf08efb-6a95-403e-9f25-56eef657215d"", ""retriable"": false}]}",2026-12-07 10:26:32
+Repeated disconnection,148,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 10:26:32
+Repeated disconnection,149,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:26:35
+Repeated disconnection,150,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""672ccdc1-bc36-4dcc-ad1f-58121e36a03e"", ""retriable"": false}]}",2026-12-07 10:26:38
+Repeated disconnection,151,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:26:38
+Repeated disconnection,152,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:26:41
+Repeated disconnection,153,1,EXP-DEVICE-01,upload,mixed,1,1,,17,0,[],2026-12-07 10:26:43
+Repeated disconnection,154,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""dee942c4-ee23-4b0f-a815-197e04f744ff"", ""retriable"": false}]}",2026-12-07 10:26:46
+Repeated disconnection,155,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 10:26:46
+Repeated disconnection,156,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:26:49
+Repeated disconnection,157,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:26:52
+Repeated disconnection,158,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""cb0aedac-774e-4282-af19-66cad8f8a5b5"", ""retriable"": false}]}",2026-12-07 10:26:54
+Repeated disconnection,159,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:26:55
+Repeated disconnection,160,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:26:58
+Repeated disconnection,161,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:27:00
+Repeated disconnection,162,1,EXP-DEVICE-01,upload,mixed,1,1,,4,1,"{""attendances"": [{""uuid"": ""485a6cc6-6250-4bdf-a080-ccf6d91faa2c"", ""retriable"": false}]}",2026-12-07 10:27:03
+Repeated disconnection,163,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 10:27:03
+Repeated disconnection,164,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:27:06
+Repeated disconnection,165,1,EXP-DEVICE-01,upload,mixed,1,1,,13,0,[],2026-12-07 10:27:09
+Repeated disconnection,166,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""5214d603-ca7a-46b8-b09a-0b8693cdab7c"", ""retriable"": false}]}",2026-12-07 10:27:11
+Repeated disconnection,167,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:27:12
+Repeated disconnection,168,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:27:14
+Repeated disconnection,169,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:27:17
+Repeated disconnection,170,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""456d27cc-8385-4ff5-9087-7e37239b0749"", ""retriable"": false}]}",2026-12-07 10:27:20
+Repeated disconnection,171,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:27:20
+Repeated disconnection,172,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:27:23
+Repeated disconnection,173,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:27:25
+Repeated disconnection,174,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""d5d29ff9-5865-47e7-87c3-01258e815e69"", ""retriable"": false}]}",2026-12-07 10:27:28
+Repeated disconnection,175,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:27:28
+Repeated disconnection,176,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:27:31
+Repeated disconnection,177,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:27:34
+Repeated disconnection,178,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""1fd2345c-4e63-484d-b71b-48f9ecfa219f"", ""retriable"": false}]}",2026-12-07 10:27:36
+Repeated disconnection,179,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:27:37
+Repeated disconnection,180,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:27:39
+Repeated disconnection,181,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:27:42
+Repeated disconnection,182,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""13b88215-e7ec-461a-b621-aef87a6acf70"", ""retriable"": false}]}",2026-12-07 10:27:45
+Repeated disconnection,183,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:27:45
+Repeated disconnection,184,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:27:48
+Repeated disconnection,185,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:27:50
+Repeated disconnection,186,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""e5082488-c2d4-4f6d-a491-6b23a6091ea5"", ""retriable"": false}]}",2026-12-07 10:27:53
+Repeated disconnection,187,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:27:53
+Repeated disconnection,188,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:27:56
+Repeated disconnection,189,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:27:59
+Repeated disconnection,190,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""81922a97-bf19-4b06-913f-3d2a6ef6dd53"", ""retriable"": false}]}",2026-12-07 10:28:01
+Repeated disconnection,191,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:28:02
+Repeated disconnection,192,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:28:04
+Repeated disconnection,193,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:28:07
+Repeated disconnection,194,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""e38e3867-5dbd-4a7f-b2a2-a5c93bc39b07"", ""retriable"": false}]}",2026-12-07 10:28:10
+Repeated disconnection,195,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 10:28:10
+Repeated disconnection,196,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:28:13
+Repeated disconnection,197,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:28:16
+Repeated disconnection,198,1,EXP-DEVICE-01,upload,mixed,1,1,,5,1,"{""attendances"": [{""uuid"": ""081eccdd-d71e-4ef7-abff-769c0f3dc91c"", ""retriable"": false}]}",2026-12-07 10:28:18
+Repeated disconnection,199,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:28:19
+Repeated disconnection,200,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:28:21
+Repeated disconnection,201,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 10:28:24
+Repeated disconnection,202,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""5b4664d5-75d9-4a1a-99a0-b4d5d85913f8"", ""retriable"": false}]}",2026-12-07 10:28:27
+Repeated disconnection,203,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:28:27
+Repeated disconnection,204,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:28:30
+Repeated disconnection,205,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:28:32
+Repeated disconnection,206,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""0934f68b-803b-4f09-9738-cd4df700ed9b"", ""retriable"": false}]}",2026-12-07 10:28:35
+Repeated disconnection,207,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 10:28:35
+Repeated disconnection,208,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:28:38
+Repeated disconnection,209,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:28:41
+Repeated disconnection,210,1,EXP-DEVICE-01,upload,mixed,1,1,,4,1,"{""attendances"": [{""uuid"": ""22cbb3fe-fc5b-4160-ab6d-220090b868d7"", ""retriable"": false}]}",2026-12-07 10:28:43
+Repeated disconnection,211,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:28:44
+Repeated disconnection,212,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:28:47
+Repeated disconnection,213,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:28:49
+Repeated disconnection,214,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""41193f9c-a90c-4818-a2ae-120a0401d161"", ""retriable"": false}]}",2026-12-07 10:28:52
+Repeated disconnection,215,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:28:52
+Repeated disconnection,216,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:28:55
+Repeated disconnection,217,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:28:57
+Repeated disconnection,218,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""de195ae0-940b-49f4-8562-8f57069f739a"", ""retriable"": false}]}",2026-12-07 10:29:00
+Repeated disconnection,219,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:29:00
+Repeated disconnection,220,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:29:03
+Repeated disconnection,221,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:29:06
+Repeated disconnection,222,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""a37873d5-d1e9-4118-99f6-bc3b2393ba58"", ""retriable"": false}]}",2026-12-07 10:29:08
+Repeated disconnection,223,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:29:09
+Repeated disconnection,224,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:29:11
+Repeated disconnection,225,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:29:14
+Repeated disconnection,226,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""00f8ad84-d81d-4b9d-a26d-a08a3852086d"", ""retriable"": false}]}",2026-12-07 10:29:17
+Repeated disconnection,227,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:29:17
+Repeated disconnection,228,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:29:20
+Repeated disconnection,229,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:29:23
+Repeated disconnection,230,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""e0c6ef06-5076-4776-a2f9-9e73812076c2"", ""retriable"": false}]}",2026-12-07 10:29:25
+Repeated disconnection,231,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:29:25
+Repeated disconnection,232,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:29:28
+Repeated disconnection,233,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:29:31
+Repeated disconnection,234,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""f9cb2aa4-339f-4a4b-b018-136b32df8c57"", ""retriable"": false}]}",2026-12-07 10:29:34
+Repeated disconnection,235,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:29:34
+Repeated disconnection,236,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 10:29:37
+Repeated disconnection,237,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:29:39
+Repeated disconnection,238,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""3fe82a39-0a4b-44cb-b697-56abce8219b7"", ""retriable"": false}]}",2026-12-07 10:29:42
+Repeated disconnection,239,1,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 10:29:42
+Repeated disconnection,240,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:29:45
+Repeated disconnection,241,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 10:29:48
+Repeated disconnection,242,1,EXP-DEVICE-01,upload,mixed,1,1,,4,1,"{""attendances"": [{""uuid"": ""3aa87a01-fe82-452e-a25b-5a7da467d720"", ""retriable"": false}]}",2026-12-07 10:29:50
+Repeated disconnection,243,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:29:51
+Repeated disconnection,244,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:29:53
+Repeated disconnection,245,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:29:56
+Repeated disconnection,246,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""9aaa9881-d62b-4d2d-9d7f-c59359445279"", ""retriable"": false}]}",2026-12-07 10:29:59
+Repeated disconnection,247,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:29:59
+Repeated disconnection,248,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:30:02
+Repeated disconnection,249,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:30:04
+Repeated disconnection,250,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""attendances"": [{""uuid"": ""22207cc9-97ba-4ad0-be44-396e4dca2bae"", ""retriable"": false}]}",2026-12-07 10:30:07
+Repeated disconnection,251,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:30:07
+Repeated disconnection,252,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:30:10
+Repeated disconnection,253,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:30:13
+Repeated disconnection,254,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""c98ec34d-5fb2-4004-8943-b2ba5c1e63e6"", ""retriable"": false}]}",2026-12-07 10:30:15
+Repeated disconnection,255,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:30:16
+Repeated disconnection,256,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:30:18
+Repeated disconnection,257,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 10:30:21
+Repeated disconnection,258,1,EXP-DEVICE-01,upload,mixed,1,1,,4,1,"{""attendances"": [{""uuid"": ""9875d0ae-543a-4f56-b3e1-1041ddd6f614"", ""retriable"": false}]}",2026-12-07 10:30:24
+Repeated disconnection,259,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:30:24
+Repeated disconnection,260,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:30:27
+Repeated disconnection,261,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:30:30
+Repeated disconnection,262,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""037d517e-864a-422e-8105-714fd24ca4a2"", ""retriable"": false}]}",2026-12-07 10:30:32
+Repeated disconnection,263,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:30:33
+Repeated disconnection,264,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:30:35
+Repeated disconnection,265,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:30:38
+Repeated disconnection,266,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""1bdea37d-d6e4-4fb8-ab16-d92c41683375"", ""retriable"": false}]}",2026-12-07 10:30:41
+Repeated disconnection,267,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:30:41
+Repeated disconnection,268,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:30:44
+Repeated disconnection,269,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:30:46
+Repeated disconnection,270,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""b9469958-42d5-41b0-a554-54c26fa3b6db"", ""retriable"": false}]}",2026-12-07 10:30:49
+Repeated disconnection,271,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:30:49
+Repeated disconnection,272,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""1730be87-27ad-4aab-8a5b-08603e64bcb5"", ""retriable"": true}]}",2026-12-07 10:30:52
+Repeated disconnection,273,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:30:55
+Repeated disconnection,274,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:30:58
+Repeated disconnection,275,1,EXP-DEVICE-01,download,mixed,3,1,,8,0,,2026-12-07 10:30:58
+Repeated disconnection,276,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""15d6ed58-7e76-4caf-bf19-e5b069f57d7d"", ""retriable"": true}]}",2026-12-07 10:31:01
+Repeated disconnection,277,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:31:03
+Repeated disconnection,278,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:31:06
+Repeated disconnection,279,1,EXP-DEVICE-01,download,mixed,4,1,,8,0,,2026-12-07 10:31:06
+Repeated disconnection,280,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""11af59f1-d1e1-468b-8755-b22141a591b9"", ""retriable"": true}]}",2026-12-07 10:31:09
+Repeated disconnection,281,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:31:12
+Repeated disconnection,282,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:31:14
+Repeated disconnection,283,1,EXP-DEVICE-01,download,mixed,4,1,,8,0,,2026-12-07 10:31:15
+Repeated disconnection,284,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""c752a321-30c9-474f-9cbe-5fb3fccfbd60"", ""retriable"": true}]}",2026-12-07 10:31:17
+Repeated disconnection,285,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:31:20
+Repeated disconnection,286,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:31:23
+Repeated disconnection,287,1,EXP-DEVICE-01,download,mixed,4,1,,10,0,,2026-12-07 10:31:23
+Repeated disconnection,288,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""3c89f86f-0e5e-45da-8f2d-fc6ac042994e"", ""retriable"": true}]}",2026-12-07 10:31:26
+Repeated disconnection,289,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 10:31:28
+Repeated disconnection,290,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:31:31
+Repeated disconnection,291,1,EXP-DEVICE-01,download,mixed,4,1,,9,0,,2026-12-07 10:31:31
+Repeated disconnection,292,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""b1511ac1-9bc5-487b-8755-d685ee737db4"", ""retriable"": true}]}",2026-12-07 10:31:34
+Repeated disconnection,293,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:31:37
+Repeated disconnection,294,1,EXP-DEVICE-01,upload,mixed,1,1,,13,0,[],2026-12-07 10:31:39
+Repeated disconnection,295,1,EXP-DEVICE-01,download,mixed,4,1,,8,0,,2026-12-07 10:31:40
+Repeated disconnection,296,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""710d1cc2-1f04-47ad-b32e-f6eddb3bf08b"", ""retriable"": true}]}",2026-12-07 10:31:42
+Repeated disconnection,297,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:31:45
+Repeated disconnection,298,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:31:48
+Repeated disconnection,299,1,EXP-DEVICE-01,download,mixed,4,1,,8,0,,2026-12-07 10:31:48
+Repeated disconnection,300,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""attendances"": [{""uuid"": ""002a8fd1-daf4-405d-a566-2fa92b1169b4"", ""retriable"": true}]}",2026-12-07 10:31:51
+Repeated disconnection,301,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:31:53
+Repeated disconnection,302,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:31:56
+Repeated disconnection,303,1,EXP-DEVICE-01,download,mixed,4,1,,8,0,,2026-12-07 10:31:56
+Repeated disconnection,304,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""bbd8cbe6-b105-4118-93d2-1ef47e5438ac"", ""retriable"": true}]}",2026-12-07 10:31:59
+Repeated disconnection,305,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:32:02
+Repeated disconnection,306,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 10:32:05
+Repeated disconnection,307,1,EXP-DEVICE-01,download,mixed,4,1,,10,0,,2026-12-07 10:32:05
+Repeated disconnection,308,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""c64814b2-864f-4c97-8260-10aea974c41d"", ""retriable"": true}]}",2026-12-07 10:32:08
+Repeated disconnection,309,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:32:10
+Repeated disconnection,310,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:32:13
+Repeated disconnection,311,1,EXP-DEVICE-01,download,mixed,4,1,,10,0,,2026-12-07 10:32:13
+Repeated disconnection,312,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""d9c349cc-4179-45d9-93b2-bba6e924b328"", ""retriable"": true}]}",2026-12-07 10:32:16
+Repeated disconnection,313,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:32:19
+Repeated disconnection,314,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:32:21
+Repeated disconnection,315,1,EXP-DEVICE-01,download,mixed,4,1,,8,0,,2026-12-07 10:32:22
+Repeated disconnection,316,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""66a6ebed-85f3-4d47-a0ff-c573114bc396"", ""retriable"": true}]}",2026-12-07 10:32:24
+Repeated disconnection,317,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:32:27
+Repeated disconnection,318,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 10:32:30
+Repeated disconnection,319,1,EXP-DEVICE-01,download,mixed,4,1,,8,0,,2026-12-07 10:32:30
+Repeated disconnection,320,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""8e3d1184-6b7b-42e0-8e9d-d759493fb3f8"", ""retriable"": true}]}",2026-12-07 10:32:33
+Repeated disconnection,321,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:32:36
+Repeated disconnection,322,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:32:38
+Repeated disconnection,323,1,EXP-DEVICE-01,download,mixed,4,1,,8,0,,2026-12-07 10:32:38
+Repeated disconnection,324,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""a1172d5e-6304-4a3a-9c78-c8d6f03dee5c"", ""retriable"": true}]}",2026-12-07 10:32:41
+Repeated disconnection,325,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:32:44
+Repeated disconnection,326,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:32:47
+Repeated disconnection,327,1,EXP-DEVICE-01,download,mixed,4,1,,8,0,,2026-12-07 10:32:47
+Repeated disconnection,328,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""66571ec2-3a45-418b-8b89-52d53f4da137"", ""retriable"": true}]}",2026-12-07 10:32:50
+Repeated disconnection,329,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:32:52
+Repeated disconnection,330,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:32:55
+Repeated disconnection,331,1,EXP-DEVICE-01,download,mixed,4,1,,10,0,,2026-12-07 10:32:55
+Repeated disconnection,332,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""ff90efe8-60ba-4f43-b3c0-ee2af4d9184f"", ""retriable"": true}]}",2026-12-07 10:32:58
+Repeated disconnection,333,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:33:01
+Repeated disconnection,334,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:33:03
+Repeated disconnection,335,1,EXP-DEVICE-01,download,mixed,4,1,,8,0,,2026-12-07 10:33:04
+Repeated disconnection,336,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""c41c9072-93f9-4242-a060-73d79cdbc205"", ""retriable"": true}]}",2026-12-07 10:33:06
+Repeated disconnection,337,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:33:09
+Repeated disconnection,338,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:33:12
+Repeated disconnection,339,1,EXP-DEVICE-01,download,mixed,4,1,,8,0,,2026-12-07 10:33:12
+Repeated disconnection,340,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""b4253e67-0988-4190-96a8-d67a9e6b3c71"", ""retriable"": true}]}",2026-12-07 10:33:15
+Repeated disconnection,341,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:33:17
+Repeated disconnection,342,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:33:20
+Repeated disconnection,343,1,EXP-DEVICE-01,download,mixed,4,1,,9,0,,2026-12-07 10:33:20
+Repeated disconnection,344,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""8fba5ed9-f957-40df-8060-61bf9792107d"", ""retriable"": true}]}",2026-12-07 10:33:23
+Repeated disconnection,345,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 10:33:26
+Repeated disconnection,346,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:33:28
+Repeated disconnection,347,1,EXP-DEVICE-01,download,mixed,4,1,,8,0,,2026-12-07 10:33:29
+Repeated disconnection,348,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""53448216-19ba-4676-b4be-0a6e1b8c5f26"", ""retriable"": true}]}",2026-12-07 10:33:31
+Repeated disconnection,349,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 10:33:34
+Repeated disconnection,350,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:33:37
+Repeated disconnection,351,1,EXP-DEVICE-01,download,mixed,4,1,,8,0,,2026-12-07 10:33:37
+Repeated disconnection,352,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""attendances"": [{""uuid"": ""88eb0ac6-37e5-4485-9f4a-0105c98ecf50"", ""retriable"": true}]}",2026-12-07 10:33:40
+Repeated disconnection,353,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:33:42
+Repeated disconnection,354,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:33:45
+Repeated disconnection,355,1,EXP-DEVICE-01,download,mixed,4,1,,8,0,,2026-12-07 10:33:45
+Repeated disconnection,356,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""f0e68218-4f98-430d-9450-e2a130fe8067"", ""retriable"": true}]}",2026-12-07 10:33:48
+Repeated disconnection,357,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:33:51
+Repeated disconnection,358,1,EXP-DEVICE-01,upload,mixed,1,1,,13,0,[],2026-12-07 10:33:54
+Repeated disconnection,359,1,EXP-DEVICE-01,download,mixed,4,1,,9,0,,2026-12-07 10:33:54
+Repeated disconnection,360,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""00584490-d2b1-4667-9dff-60b3bcde0904"", ""retriable"": true}]}",2026-12-07 10:33:57
+Repeated disconnection,361,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:33:59
+Repeated disconnection,362,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:34:02
+Repeated disconnection,363,1,EXP-DEVICE-01,download,mixed,4,1,,8,0,,2026-12-07 10:34:02
+Repeated disconnection,364,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""9e77206f-7524-4a0a-854b-9e9a5688b509"", ""retriable"": true}]}",2026-12-07 10:34:05
+Repeated disconnection,365,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:34:08
+Repeated disconnection,366,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:34:10
+Repeated disconnection,367,1,EXP-DEVICE-01,download,mixed,4,1,,8,0,,2026-12-07 10:34:11
+Repeated disconnection,368,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""053b0fb5-9cc2-4150-9b94-c75b40aa52e2"", ""retriable"": true}]}",2026-12-07 10:34:13
+Repeated disconnection,369,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:34:16
+Repeated disconnection,370,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 10:34:19
+Repeated disconnection,371,1,EXP-DEVICE-01,download,mixed,4,1,,11,0,,2026-12-07 10:34:19
+Repeated disconnection,372,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""f0d3703e-4b5a-4f3d-aa6b-2b234a0cd689"", ""retriable"": true}]}",2026-12-07 10:34:22
+Repeated disconnection,373,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:34:25
+Repeated disconnection,374,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:34:27
+Repeated disconnection,375,1,EXP-DEVICE-01,download,mixed,4,1,,10,0,,2026-12-07 10:34:27
+Repeated disconnection,376,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""c9b5cae8-fcea-42f2-8505-99f51ec9bba5"", ""retriable"": true}]}",2026-12-07 10:34:30
+Repeated disconnection,377,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:34:33
+Repeated disconnection,378,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:34:36
+Repeated disconnection,379,1,EXP-DEVICE-01,download,mixed,4,1,,8,0,,2026-12-07 10:34:36
+Repeated disconnection,380,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""29d1c865-60f5-4737-9583-be368ce19b27"", ""retriable"": true}]}",2026-12-07 10:34:39
+Repeated disconnection,381,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:34:41
+Repeated disconnection,382,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:34:44
+Repeated disconnection,383,1,EXP-DEVICE-01,download,mixed,4,1,,8,0,,2026-12-07 10:34:44
+Repeated disconnection,384,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""6adbaa3f-2bda-4f3d-b004-b1b3f2b643c4"", ""retriable"": true}]}",2026-12-07 10:34:47
+Repeated disconnection,385,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:34:50
+Repeated disconnection,386,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:34:52
+Repeated disconnection,387,1,EXP-DEVICE-01,download,mixed,4,1,,8,0,,2026-12-07 10:34:53
+Repeated disconnection,388,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""ded1b616-da98-4b6d-ad9b-3b4a30d06ce8"", ""retriable"": true}]}",2026-12-07 10:34:55
+Repeated disconnection,389,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:34:58
+Repeated disconnection,390,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:35:01
+Repeated disconnection,391,1,EXP-DEVICE-01,download,mixed,4,1,,8,0,,2026-12-07 10:35:01
+Repeated disconnection,392,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:35:04
+Repeated disconnection,393,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""933b803a-3cad-445b-81f5-f10f76005aac"", ""retriable"": true}]}",2026-12-07 10:35:07
+Repeated disconnection,394,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:35:07
+Repeated disconnection,395,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:35:10
+Repeated disconnection,396,2,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""803619a4-1cae-4d47-be87-899b686ac397"", ""retriable"": true}]}",2026-12-07 10:35:12
+Repeated disconnection,397,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:35:12
+Repeated disconnection,398,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:35:15
+Repeated disconnection,399,2,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""62a590ba-e79f-4b61-bd1e-60ac7a0d92d1"", ""retriable"": true}]}",2026-12-07 10:35:18
+Repeated disconnection,400,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:35:18
+Repeated disconnection,401,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:35:21
+Repeated disconnection,402,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""cdefbdfa-3cbf-49f8-bfe5-8906d18862f8"", ""retriable"": true}]}",2026-12-07 10:35:24
+Repeated disconnection,403,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:35:24
+Repeated disconnection,404,1,EXP-DEVICE-01,upload,mixed,1,1,,14,0,[],2026-12-07 10:35:27
+Repeated disconnection,405,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""ed67665c-c904-4c9b-b8d0-72c72d5fe3c9"", ""retriable"": true}]}",2026-12-07 10:35:29
+Repeated disconnection,406,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:35:30
+Repeated disconnection,407,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 10:35:32
+Repeated disconnection,408,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""4bff6b30-edbe-489f-a700-5b0c4d84d562"", ""retriable"": true}]}",2026-12-07 10:35:35
+Repeated disconnection,409,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:35:35
+Repeated disconnection,410,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:35:38
+Repeated disconnection,411,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""e6bf7247-5a2d-4c59-a0eb-72fda8714de4"", ""retriable"": true}]}",2026-12-07 10:35:41
+Repeated disconnection,412,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:35:41
+Repeated disconnection,413,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:35:44
+Repeated disconnection,414,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""84890edf-fcf8-48f6-bdb4-dd905377acf6"", ""retriable"": true}]}",2026-12-07 10:35:46
+Repeated disconnection,415,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 10:35:47
+Repeated disconnection,416,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:35:50
+Repeated disconnection,417,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""7ad28594-9e89-4dce-a536-54c3468f2c53"", ""retriable"": true}]}",2026-12-07 10:35:52
+Repeated disconnection,418,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:35:52
+Repeated disconnection,419,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:35:55
+Repeated disconnection,420,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""53bf7693-d6d9-4eb8-88b8-d705cadf1116"", ""retriable"": true}]}",2026-12-07 10:35:58
+Repeated disconnection,421,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:35:58
+Repeated disconnection,422,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:36:01
+Repeated disconnection,423,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""1d99d3b3-0294-4ca1-abcb-a161c7dd98ae"", ""retriable"": true}]}",2026-12-07 10:36:04
+Repeated disconnection,424,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:36:04
+Repeated disconnection,425,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:36:07
+Repeated disconnection,426,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""92cfa66a-be71-45f1-bcc0-5ddb7c5183c6"", ""retriable"": true}]}",2026-12-07 10:36:09
+Repeated disconnection,427,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 10:36:10
+Repeated disconnection,428,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:36:12
+Repeated disconnection,429,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""c08fb55c-aa0f-4bfc-81ac-f9f1cdf9795c"", ""retriable"": true}]}",2026-12-07 10:36:15
+Repeated disconnection,430,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:36:15
+Repeated disconnection,431,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:36:18
+Repeated disconnection,432,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""3cab108c-02c1-44d3-809f-47ab9fda7f16"", ""retriable"": true}]}",2026-12-07 10:36:21
+Repeated disconnection,433,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 10:36:21
+Repeated disconnection,434,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:36:24
+Repeated disconnection,435,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""a6ac6d40-7527-4dfc-91c4-7f07a6c2052e"", ""retriable"": true}]}",2026-12-07 10:36:26
+Repeated disconnection,436,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:36:27
+Repeated disconnection,437,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:36:29
+Repeated disconnection,438,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""97461cd6-1e7f-4b32-923a-0aeb9bd5aa68"", ""retriable"": true}]}",2026-12-07 10:36:32
+Repeated disconnection,439,1,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 10:36:32
+Repeated disconnection,440,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:36:35
+Repeated disconnection,441,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""63b66ae2-9549-4d90-8218-8b25d35c64cb"", ""retriable"": true}]}",2026-12-07 10:36:38
+Repeated disconnection,442,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:36:38
+Repeated disconnection,443,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:36:41
+Repeated disconnection,444,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""d98ef47a-d4d5-4aee-80bf-102743938794"", ""retriable"": true}]}",2026-12-07 10:36:44
+Repeated disconnection,445,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:36:44
+Repeated disconnection,446,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 10:36:47
+Repeated disconnection,447,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""5a14cd1f-89e6-45a8-aa59-754d72265ce8"", ""retriable"": true}]}",2026-12-07 10:36:49
+Repeated disconnection,448,1,EXP-DEVICE-01,download,mixed,0,1,,11,0,,2026-12-07 10:36:50
+Repeated disconnection,449,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:36:52
+Repeated disconnection,450,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""5a65b1e3-0b78-43de-8443-f59a3d5a08b9"", ""retriable"": true}]}",2026-12-07 10:36:55
+Repeated disconnection,451,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:36:55
+Repeated disconnection,452,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:36:58
+Repeated disconnection,453,2,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""45aff5c3-fadc-49e9-ab9b-53c0524e2e3e"", ""retriable"": true}]}",2026-12-07 10:37:01
+Repeated disconnection,454,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:37:01
+Repeated disconnection,455,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 10:37:04
+Repeated disconnection,456,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""a6c281de-64de-4ec4-b09c-22a55baccb5d"", ""retriable"": true}]}",2026-12-07 10:37:06
+Repeated disconnection,457,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:37:07
+Repeated disconnection,458,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:37:09
+Repeated disconnection,459,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""07f28331-db00-4460-be69-3d5456f57789"", ""retriable"": true}]}",2026-12-07 10:37:12
+Repeated disconnection,460,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:37:12
+Repeated disconnection,461,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 10:37:15
+Repeated disconnection,462,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""eff7acd5-21f5-40be-a388-f52f0bfdadfe"", ""retriable"": true}]}",2026-12-07 10:37:18
+Repeated disconnection,463,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 10:37:18
+Repeated disconnection,464,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:37:21
+Repeated disconnection,465,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""a12bc9c1-a493-44c5-a143-bf27328f0a70"", ""retriable"": true}]}",2026-12-07 10:37:24
+Repeated disconnection,466,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:37:24
+Repeated disconnection,467,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:37:27
+Repeated disconnection,468,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""81008617-2e16-462b-9223-2370009f30ef"", ""retriable"": true}]}",2026-12-07 10:37:29
+Repeated disconnection,469,1,EXP-DEVICE-01,download,mixed,0,1,,11,0,,2026-12-07 10:37:29
+Repeated disconnection,470,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:37:32
+Repeated disconnection,471,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""474b72d9-40db-4c93-87ab-1ea90b8c499c"", ""retriable"": true}]}",2026-12-07 10:37:35
+Repeated disconnection,472,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:37:35
+Repeated disconnection,473,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:37:38
+Repeated disconnection,474,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""62e05b53-331e-4f38-a07e-18ce8076ab4f"", ""retriable"": true}]}",2026-12-07 10:37:40
+Repeated disconnection,475,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:37:41
+Repeated disconnection,476,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 10:37:44
+Repeated disconnection,477,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""b880df17-a3af-4c89-badd-f9a63cec2b5f"", ""retriable"": true}]}",2026-12-07 10:37:46
+Repeated disconnection,478,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:37:46
+Repeated disconnection,479,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:37:49
+Repeated disconnection,480,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""4b5a4ad8-35d1-48d3-86f8-eb860c4bffd2"", ""retriable"": true}]}",2026-12-07 10:37:52
+Repeated disconnection,481,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:37:52
+Repeated disconnection,482,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:37:55
+Repeated disconnection,483,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""78511e8a-5784-4393-9939-0478a1689b58"", ""retriable"": true}]}",2026-12-07 10:37:58
+Repeated disconnection,484,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:37:58
+Repeated disconnection,485,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:38:01
+Repeated disconnection,486,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""fd4c0671-9d9b-4111-93ba-7fe9d9cb2517"", ""retriable"": true}]}",2026-12-07 10:38:03
+Repeated disconnection,487,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:38:04
+Repeated disconnection,488,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:38:06
+Repeated disconnection,489,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""e80d9fc2-e637-44c2-9b1a-a7c315579b96"", ""retriable"": true}]}",2026-12-07 10:38:09
+Repeated disconnection,490,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:38:09
+Repeated disconnection,491,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:38:12
+Repeated disconnection,492,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""afd9796c-8abf-4eec-89cb-ccdcb2a853b2"", ""retriable"": true}]}",2026-12-07 10:38:15
+Repeated disconnection,493,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:38:15
+Repeated disconnection,494,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 10:38:18
+Repeated disconnection,495,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""bb59e541-1c39-493f-94f0-7e5f7f898715"", ""retriable"": true}]}",2026-12-07 10:38:21
+Repeated disconnection,496,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:38:21
+Repeated disconnection,497,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:38:24
+Repeated disconnection,498,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""84afa74e-9895-4191-b335-f2a812242ef2"", ""retriable"": true}]}",2026-12-07 10:38:26
+Repeated disconnection,499,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:38:26
+Repeated disconnection,500,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 10:38:29
+Repeated disconnection,501,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""6a674013-3ab6-41f6-9621-2c09af8c2f11"", ""retriable"": true}]}",2026-12-07 10:38:32
+Repeated disconnection,502,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:38:32
+Repeated disconnection,503,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:38:35
+Repeated disconnection,504,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""0df88835-c19c-48aa-b1dc-47c5b3f9bc24"", ""retriable"": true}]}",2026-12-07 10:38:38
+Repeated disconnection,505,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:38:38
+Repeated disconnection,506,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:38:41
+Repeated disconnection,507,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""df394a46-cbfa-4c9f-92ef-db166b0c79a7"", ""retriable"": true}]}",2026-12-07 10:38:44
+Repeated disconnection,508,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:38:44
+Repeated disconnection,509,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:38:47
+Repeated disconnection,510,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""c44c5352-0b56-45ee-b969-208d0fe2fd1e"", ""retriable"": true}]}",2026-12-07 10:38:49
+Repeated disconnection,511,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:38:49
+Repeated disconnection,512,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:38:52
+Repeated disconnection,513,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""35b0cb68-4b9b-4164-83b4-22601c9c4983"", ""retriable"": true}]}",2026-12-07 10:38:55
+Repeated disconnection,514,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:38:55
+Repeated disconnection,515,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:38:58
+Repeated disconnection,516,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""5144f065-77f9-4bc6-9928-92650f7f33ea"", ""retriable"": true}]}",2026-12-07 10:39:01
+Repeated disconnection,517,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:39:01
+Repeated disconnection,518,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:39:04
+Repeated disconnection,519,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""05355bf0-1df2-4cda-b2c9-ecefcf8a152e"", ""retriable"": true}]}",2026-12-07 10:39:06
+Repeated disconnection,520,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:39:07
+Repeated disconnection,521,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 10:39:10
+Repeated disconnection,522,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""463df857-a1a8-47d9-a8c5-7b6f892f827c"", ""retriable"": true}]}",2026-12-07 10:39:12
+Repeated disconnection,523,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:39:12
+Repeated disconnection,524,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:39:15
+Repeated disconnection,525,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""89d044f0-cf34-45e8-ad99-57191db26e7a"", ""retriable"": true}]}",2026-12-07 10:39:18
+Repeated disconnection,526,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 10:39:18
+Repeated disconnection,527,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:39:21
+Repeated disconnection,528,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""5284c514-612c-4763-bb6b-acf683498a65"", ""retriable"": true}]}",2026-12-07 10:39:24
+Repeated disconnection,529,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:39:24
+Repeated disconnection,530,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:39:27
+Repeated disconnection,531,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""9e0c521b-a711-4ea0-90f5-73997c6b1391"", ""retriable"": true}]}",2026-12-07 10:39:29
+Repeated disconnection,532,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:39:30
+Repeated disconnection,533,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 10:39:32
+Repeated disconnection,534,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""d1307266-3819-4d86-ba68-5e3947dd5a54"", ""retriable"": true}]}",2026-12-07 10:39:35
+Repeated disconnection,535,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:39:35
+Repeated disconnection,536,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:39:38
+Repeated disconnection,537,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""794ce884-e602-4dd0-b9d6-e15c46e4f33f"", ""retriable"": true}]}",2026-12-07 10:39:41
+Repeated disconnection,538,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:39:41
+Repeated disconnection,539,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:39:44
+Repeated disconnection,540,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""47487113-0723-4ae2-afd9-c9444b5345ef"", ""retriable"": true}]}",2026-12-07 10:39:47
+Repeated disconnection,541,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:39:47
+Repeated disconnection,542,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 10:39:50
+Repeated disconnection,543,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""2cb6d5c7-a899-40f0-81b6-45aae3588187"", ""retriable"": true}]}",2026-12-07 10:39:52
+Repeated disconnection,544,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:39:52
+Repeated disconnection,545,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:39:55
+Repeated disconnection,546,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""ff082233-8c28-4132-8bda-34c66f6bf620"", ""retriable"": true}]}",2026-12-07 10:39:58
+Repeated disconnection,547,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:39:58
+Repeated disconnection,548,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:40:01
+Repeated disconnection,549,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""2bcbedfa-182d-441f-9f6b-b8e31f177657"", ""retriable"": true}]}",2026-12-07 10:40:04
+Repeated disconnection,550,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:40:04
+Repeated disconnection,551,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:40:07
+Repeated disconnection,552,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""513b9dcb-84e7-430a-a30d-8bdd903cf685"", ""retriable"": true}]}",2026-12-07 10:40:09
+Repeated disconnection,553,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:40:10
+Repeated disconnection,554,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:40:12
+Repeated disconnection,555,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""6fcaf99a-1a38-4c1a-bf1c-d76460716fd4"", ""retriable"": true}]}",2026-12-07 10:40:15
+Repeated disconnection,556,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:40:15
+Repeated disconnection,557,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:40:18
+Repeated disconnection,558,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""9f5b5e2a-a368-4bf4-86b7-9c2db33f33c8"", ""retriable"": true}]}",2026-12-07 10:40:21
+Repeated disconnection,559,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:40:21
+Repeated disconnection,560,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:40:24
+Repeated disconnection,561,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""ff83588e-98bf-4db6-a859-6fbf6f304530"", ""retriable"": true}]}",2026-12-07 10:40:26
+Repeated disconnection,562,1,EXP-DEVICE-01,download,mixed,0,1,,12,0,,2026-12-07 10:40:27
+Repeated disconnection,563,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:40:30
+Repeated disconnection,564,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""f95c6754-6165-4c55-846a-6a3e0b007994"", ""retriable"": true}]}",2026-12-07 10:40:32
+Repeated disconnection,565,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:40:32
+Repeated disconnection,566,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:40:35
+Repeated disconnection,567,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""38a84de2-887f-4cba-ad8b-0f7a5baca211"", ""retriable"": true}]}",2026-12-07 10:40:38
+Repeated disconnection,568,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 10:40:38
+Repeated disconnection,569,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:40:41
+Repeated disconnection,570,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""9bb11f32-6273-468e-a250-82326ad08e9e"", ""retriable"": true}]}",2026-12-07 10:40:44
+Repeated disconnection,571,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:40:44
+Repeated disconnection,572,1,EXP-DEVICE-01,upload,mixed,2,1,,11,0,[],2026-12-07 10:40:47
+Repeated disconnection,573,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:40:47
+Repeated disconnection,574,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 10:40:50
+Repeated disconnection,575,1,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 10:40:50
+Repeated disconnection,576,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 10:40:53
+Repeated disconnection,577,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:40:53
+Repeated disconnection,578,1,EXP-DEVICE-01,upload,mixed,2,1,,11,0,[],2026-12-07 10:40:56
+Repeated disconnection,579,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:40:56
+Repeated disconnection,580,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 10:40:59
+Repeated disconnection,581,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:40:59
+Repeated disconnection,582,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 10:41:02
+Repeated disconnection,583,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:41:02
+Repeated disconnection,584,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 10:41:05
+Repeated disconnection,585,1,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 10:41:06
+Repeated disconnection,586,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 10:41:08
+Repeated disconnection,587,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:41:09
+Repeated disconnection,588,1,EXP-DEVICE-01,upload,mixed,2,1,,11,0,[],2026-12-07 10:41:11
+Repeated disconnection,589,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:41:12
+Repeated disconnection,590,1,EXP-DEVICE-01,upload,mixed,2,1,,13,0,[],2026-12-07 10:41:15
+Repeated disconnection,591,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:41:15
+Repeated disconnection,592,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 10:41:18
+Repeated disconnection,593,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:41:18
+Repeated disconnection,594,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 10:41:21
+Repeated disconnection,595,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:41:21
+Repeated disconnection,596,1,EXP-DEVICE-01,upload,mixed,2,1,,12,0,[],2026-12-07 10:41:24
+Repeated disconnection,597,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:41:24
+Repeated disconnection,598,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 10:41:27
+Repeated disconnection,599,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:41:27
+Repeated disconnection,600,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 10:41:30
+Repeated disconnection,601,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:41:30
+Repeated disconnection,602,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 10:41:33
+Repeated disconnection,603,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:41:33
+Repeated disconnection,604,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 10:41:36
+Repeated disconnection,605,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:41:36
+Repeated disconnection,606,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 10:41:39
+Repeated disconnection,607,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:41:40
+Repeated disconnection,608,1,EXP-DEVICE-01,upload,mixed,2,1,,11,0,[],2026-12-07 10:41:42
+Repeated disconnection,609,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:41:43
+Repeated disconnection,610,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 10:41:45
+Repeated disconnection,611,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:41:46
+Repeated disconnection,612,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 10:41:49
+Repeated disconnection,613,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:41:49
+Repeated disconnection,614,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 10:41:52
+Repeated disconnection,615,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:41:52
+Repeated disconnection,616,1,EXP-DEVICE-01,upload,mixed,2,1,,12,0,[],2026-12-07 10:41:55
+Repeated disconnection,617,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:41:55
+Repeated disconnection,618,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 10:41:58
+Repeated disconnection,619,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:41:58
+Repeated disconnection,620,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 10:42:01
+Repeated disconnection,621,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:42:01
+Repeated disconnection,622,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 10:42:04
+Repeated disconnection,623,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:42:04
+Repeated disconnection,624,1,EXP-DEVICE-01,upload,mixed,2,1,,14,0,[],2026-12-07 10:42:07
+Repeated disconnection,625,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:42:07
+Repeated disconnection,626,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 10:42:10
+Repeated disconnection,627,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:42:10
+Repeated disconnection,628,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 10:42:13
+Repeated disconnection,629,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:42:13
+Repeated disconnection,630,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 10:42:16
+Repeated disconnection,631,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:42:17
+Repeated disconnection,632,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:42:19
+Repeated disconnection,633,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 10:42:22
+Repeated disconnection,634,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:42:25
+Repeated disconnection,635,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:42:25
+Repeated disconnection,636,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:42:28
+Repeated disconnection,637,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:42:30
+Repeated disconnection,638,1,EXP-DEVICE-01,upload,mixed,1,1,,14,0,[],2026-12-07 10:42:33
+Repeated disconnection,639,1,EXP-DEVICE-01,download,mixed,0,1,,11,0,,2026-12-07 10:42:33
+Repeated disconnection,640,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:42:36
+Repeated disconnection,641,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:42:39
+Repeated disconnection,642,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 10:42:42
+Repeated disconnection,643,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:42:42
+Repeated disconnection,644,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:42:45
+Repeated disconnection,645,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:42:47
+Repeated disconnection,646,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 10:42:50
+Repeated disconnection,647,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:42:50
+Repeated disconnection,648,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:42:53
+Repeated disconnection,649,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:42:56
+Repeated disconnection,650,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:42:58
+Repeated disconnection,651,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 10:42:59
+Repeated disconnection,652,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:43:01
+Repeated disconnection,653,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:43:04
+Repeated disconnection,654,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:43:07
+Repeated disconnection,655,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:43:07
+Repeated disconnection,656,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:43:10
+Repeated disconnection,657,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:43:12
+Repeated disconnection,658,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:43:15
+Repeated disconnection,659,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:43:15
+Repeated disconnection,660,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:43:18
+Repeated disconnection,661,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:43:21
+Repeated disconnection,662,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:43:23
+Repeated disconnection,663,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:43:24
+Repeated disconnection,664,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:43:27
+Repeated disconnection,665,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:43:29
+Repeated disconnection,666,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:43:32
+Repeated disconnection,667,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:43:32
+Repeated disconnection,668,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:43:35
+Repeated disconnection,669,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:43:38
+Repeated disconnection,670,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:43:40
+Repeated disconnection,671,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:43:41
+Repeated disconnection,672,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:43:43
+Repeated disconnection,673,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:43:46
+Repeated disconnection,674,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 10:43:49
+Repeated disconnection,675,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:43:49
+Repeated disconnection,676,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:43:52
+Repeated disconnection,677,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:43:54
+Repeated disconnection,678,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:43:57
+Repeated disconnection,679,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:43:57
+Repeated disconnection,680,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:44:00
+Repeated disconnection,681,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:44:03
+Repeated disconnection,682,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 10:44:05
+Repeated disconnection,683,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:44:06
+Repeated disconnection,684,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:44:08
+Repeated disconnection,685,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:44:11
+Repeated disconnection,686,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:44:14
+Repeated disconnection,687,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 10:44:14
+Repeated disconnection,688,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:44:17
+Repeated disconnection,689,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:44:19
+Repeated disconnection,690,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:44:22
+Repeated disconnection,691,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:44:22
+Repeated disconnection,692,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:44:25
+Repeated disconnection,693,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:44:28
+Repeated disconnection,694,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:44:31
+Repeated disconnection,695,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:44:31
+Repeated disconnection,696,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:44:34
+Repeated disconnection,697,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:44:36
+Repeated disconnection,698,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:44:39
+Repeated disconnection,699,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:44:39
+Repeated disconnection,700,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:44:42
+Repeated disconnection,701,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 10:44:45
+Repeated disconnection,702,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:44:47
+Repeated disconnection,703,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:44:48
+Repeated disconnection,704,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:44:50
+Repeated disconnection,705,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:44:53
+Repeated disconnection,706,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:44:56
+Repeated disconnection,707,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:44:56
+Repeated disconnection,708,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:44:59
+Repeated disconnection,709,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:45:02
+Repeated disconnection,710,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:45:04
+Repeated disconnection,711,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:45:04
+Repeated disconnection,712,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:45:07
+Repeated disconnection,713,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:45:10
+Repeated disconnection,714,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:45:13
+Repeated disconnection,715,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:45:13
+Repeated disconnection,716,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:45:16
+Repeated disconnection,717,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:45:18
+Repeated disconnection,718,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:45:21
+Repeated disconnection,719,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:45:21
+Repeated disconnection,720,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:45:24
+Repeated disconnection,721,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:45:27
+Repeated disconnection,722,1,EXP-DEVICE-01,upload,mixed,1,1,,14,0,[],2026-12-07 10:45:29
+Repeated disconnection,723,1,EXP-DEVICE-01,download,mixed,0,1,,11,0,,2026-12-07 10:45:30
+Repeated disconnection,724,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:45:32
+Repeated disconnection,725,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:45:35
+Repeated disconnection,726,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:45:38
+Repeated disconnection,727,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:45:38
+Repeated disconnection,728,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:45:41
+Repeated disconnection,729,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:45:43
+Repeated disconnection,730,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:45:46
+Repeated disconnection,731,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:45:46
+Repeated disconnection,732,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:45:49
+Repeated disconnection,733,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:45:52
+Repeated disconnection,734,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:45:55
+Repeated disconnection,735,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:45:55
+Repeated disconnection,736,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:45:58
+Repeated disconnection,737,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:46:00
+Repeated disconnection,738,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:46:03
+Repeated disconnection,739,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:46:03
+Repeated disconnection,740,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:46:06
+Repeated disconnection,741,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:46:09
+Repeated disconnection,742,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:46:11
+Repeated disconnection,743,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:46:12
+Repeated disconnection,744,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:46:14
+Repeated disconnection,745,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 10:46:17
+Repeated disconnection,746,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:46:20
+Repeated disconnection,747,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:46:20
+Repeated disconnection,748,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:46:23
+Repeated disconnection,749,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:46:25
+Repeated disconnection,750,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:46:28
+Repeated disconnection,751,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:46:28
+Repeated disconnection,752,1,EXP-DEVICE-01,upload,mixed,3,1,,21,0,[],2026-12-07 10:46:31
+Repeated disconnection,753,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 10:46:34
+Repeated disconnection,754,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:46:34
+Repeated disconnection,755,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 10:46:37
+Repeated disconnection,756,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 10:46:40
+Repeated disconnection,757,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:46:40
+Repeated disconnection,758,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 10:46:43
+Repeated disconnection,759,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 10:46:45
+Repeated disconnection,760,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 10:46:46
+Repeated disconnection,761,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 10:46:48
+Repeated disconnection,762,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 10:46:51
+Repeated disconnection,763,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:46:51
+Repeated disconnection,764,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 10:46:54
+Repeated disconnection,765,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 10:46:57
+Repeated disconnection,766,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:46:57
+Repeated disconnection,767,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 10:47:00
+Repeated disconnection,768,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 10:47:03
+Repeated disconnection,769,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 10:47:03
+Repeated disconnection,770,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 10:47:06
+Repeated disconnection,771,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 10:47:08
+Repeated disconnection,772,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 10:47:09
+Repeated disconnection,773,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 10:47:11
+Repeated disconnection,774,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 10:47:14
+Repeated disconnection,775,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 10:47:14
+Repeated disconnection,776,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 10:47:17
+Repeated disconnection,777,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 10:47:20
+Repeated disconnection,778,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:47:20
+Repeated disconnection,779,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 10:47:23
+Repeated disconnection,780,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 10:47:26
+Repeated disconnection,781,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 10:47:26
+Repeated disconnection,782,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 10:47:29
+Repeated disconnection,783,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 10:47:31
+Repeated disconnection,784,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:47:32
+Repeated disconnection,785,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 10:47:34
+Repeated disconnection,786,1,EXP-DEVICE-01,upload,mixed,3,1,,5,0,[],2026-12-07 10:47:37
+Repeated disconnection,787,1,EXP-DEVICE-01,download,mixed,0,1,,11,0,,2026-12-07 10:47:37
+Repeated disconnection,788,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 10:47:40
+Repeated disconnection,789,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 10:47:43
+Repeated disconnection,790,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:47:43
+Repeated disconnection,791,1,EXP-DEVICE-01,upload,mixed,3,1,,20,0,[],2026-12-07 10:47:46
+Repeated disconnection,792,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 10:47:49
+Repeated disconnection,793,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 10:47:49
+Repeated disconnection,794,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 10:47:52
+Repeated disconnection,795,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 10:47:54
+Repeated disconnection,796,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:47:55
+Repeated disconnection,797,1,EXP-DEVICE-01,upload,mixed,3,1,,19,0,[],2026-12-07 10:47:57
+Repeated disconnection,798,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 10:48:00
+Repeated disconnection,799,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:48:00
+Repeated disconnection,800,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 10:48:03
+Repeated disconnection,801,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 10:48:06
+Repeated disconnection,802,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:48:06
+Repeated disconnection,803,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 10:48:09
+Repeated disconnection,804,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 10:48:12
+Repeated disconnection,805,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:48:12
+Repeated disconnection,806,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 10:48:15
+Repeated disconnection,807,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 10:48:17
+Repeated disconnection,808,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 10:48:18
+Repeated disconnection,809,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 10:48:20
+Repeated disconnection,810,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 10:48:23
+Repeated disconnection,811,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:48:23
+Repeated disconnection,812,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 10:48:26
+Repeated disconnection,813,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 10:48:29
+Repeated disconnection,814,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:48:29
+Repeated disconnection,815,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 10:48:32
+Repeated disconnection,816,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 10:48:35
+Repeated disconnection,817,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:48:35
+Repeated disconnection,818,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 10:48:38
+Repeated disconnection,819,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 10:48:40
+Repeated disconnection,820,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:48:41
+Repeated disconnection,821,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 10:48:43
+Repeated disconnection,822,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 10:48:46
+Repeated disconnection,823,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:48:46
+Repeated disconnection,824,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 10:48:49
+Repeated disconnection,825,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 10:48:52
+Repeated disconnection,826,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:48:52
+Repeated disconnection,827,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 10:48:55
+Repeated disconnection,828,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 10:48:58
+Repeated disconnection,829,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:48:58
+Repeated disconnection,830,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 10:49:01
+Repeated disconnection,831,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 10:49:03
+Repeated disconnection,832,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:49:04
+Repeated disconnection,833,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 10:49:06
+Repeated disconnection,834,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 10:49:09
+Repeated disconnection,835,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:49:09
+Repeated disconnection,836,1,EXP-DEVICE-01,upload,mixed,3,1,,19,0,[],2026-12-07 10:49:12
+Repeated disconnection,837,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 10:49:15
+Repeated disconnection,838,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:49:15
+Repeated disconnection,839,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 10:49:18
+Repeated disconnection,840,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 10:49:21
+Repeated disconnection,841,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:49:21
+Repeated disconnection,842,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:49:24
+Repeated disconnection,843,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:49:24
+Repeated disconnection,844,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:49:27
+Repeated disconnection,845,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:49:27
+Repeated disconnection,846,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:49:30
+Repeated disconnection,847,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:49:30
+Repeated disconnection,848,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:49:33
+Repeated disconnection,849,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:49:33
+Repeated disconnection,850,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:49:36
+Repeated disconnection,851,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:49:36
+Repeated disconnection,852,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:49:39
+Repeated disconnection,853,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:49:39
+Repeated disconnection,854,2,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 10:49:42
+Repeated disconnection,855,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:49:42
+Repeated disconnection,856,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:49:45
+Repeated disconnection,857,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:49:45
+Repeated disconnection,858,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:49:48
+Repeated disconnection,859,2,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 10:49:48
+Repeated disconnection,860,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:49:51
+Repeated disconnection,861,2,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 10:49:51
+Repeated disconnection,862,2,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 10:49:54
+Repeated disconnection,863,2,EXP-DEVICE-01,download,mixed,0,1,,11,0,,2026-12-07 10:49:54
+Repeated disconnection,864,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:49:57
+Repeated disconnection,865,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:49:57
+Repeated disconnection,866,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:50:00
+Repeated disconnection,867,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:50:01
+Repeated disconnection,868,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:50:03
+Repeated disconnection,869,2,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:50:04
+Repeated disconnection,870,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:50:06
+Repeated disconnection,871,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:50:07
+Repeated disconnection,872,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:50:10
+Repeated disconnection,873,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:50:10
+Repeated disconnection,874,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:50:13
+Repeated disconnection,875,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:50:13
+Repeated disconnection,876,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:50:16
+Repeated disconnection,877,2,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:50:16
+Repeated disconnection,878,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:50:19
+Repeated disconnection,879,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:50:19
+Repeated disconnection,880,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:50:22
+Repeated disconnection,881,2,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:50:22
+Repeated disconnection,882,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:50:25
+Repeated disconnection,883,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:50:25
+Repeated disconnection,884,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:50:28
+Repeated disconnection,885,2,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 10:50:28
+Repeated disconnection,886,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:50:31
+Repeated disconnection,887,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:50:31
+Repeated disconnection,888,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:50:34
+Repeated disconnection,889,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:50:34
+Repeated disconnection,890,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:50:37
+Repeated disconnection,891,2,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:50:37
+Repeated disconnection,892,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:50:40
+Repeated disconnection,893,2,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 10:50:41
+Repeated disconnection,894,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:50:43
+Repeated disconnection,895,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:50:44
+Repeated disconnection,896,2,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:50:47
+Repeated disconnection,897,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:50:47
+Repeated disconnection,898,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:50:50
+Repeated disconnection,899,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:50:50
+Repeated disconnection,900,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:50:53
+Repeated disconnection,901,2,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:50:53
+Repeated disconnection,902,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:50:56
+Repeated disconnection,903,1,EXP-DEVICE-01,download,mixed,570,1,,22,0,,2026-12-07 10:50:56
+Repeated disconnection,904,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:50:59
+Repeated disconnection,905,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 10:50:59
+Repeated disconnection,906,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:51:02
+Repeated disconnection,907,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 10:51:03
+Repeated disconnection,908,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:51:06
+Repeated disconnection,909,1,EXP-DEVICE-01,download,mixed,570,1,,16,0,,2026-12-07 10:51:06
+Repeated disconnection,910,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:51:09
+Repeated disconnection,911,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 10:51:09
+Repeated disconnection,912,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:51:12
+Repeated disconnection,913,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 10:51:12
+Repeated disconnection,914,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:51:15
+Repeated disconnection,915,1,EXP-DEVICE-01,download,mixed,570,1,,15,0,,2026-12-07 10:51:16
+Repeated disconnection,916,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:51:19
+Repeated disconnection,917,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 10:51:19
+Repeated disconnection,918,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:51:22
+Repeated disconnection,919,1,EXP-DEVICE-01,download,mixed,570,1,,28,0,,2026-12-07 10:51:22
+Repeated disconnection,920,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:51:25
+Repeated disconnection,921,1,EXP-DEVICE-01,download,mixed,570,1,,15,0,,2026-12-07 10:51:25
+Repeated disconnection,922,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 10:51:28
+Repeated disconnection,923,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 10:51:29
+Repeated disconnection,924,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:51:31
+Repeated disconnection,925,1,EXP-DEVICE-01,download,mixed,570,1,,16,0,,2026-12-07 10:51:32
+Repeated disconnection,926,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:51:35
+Repeated disconnection,927,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 10:51:35
+Repeated disconnection,928,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:51:38
+Repeated disconnection,929,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 10:51:38
+Repeated disconnection,930,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 10:51:41
+Repeated disconnection,931,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 10:51:41
+Repeated disconnection,932,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 10:51:44
+Repeated disconnection,933,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 10:51:45
+Repeated disconnection,934,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:51:48
+Repeated disconnection,935,1,EXP-DEVICE-01,download,mixed,570,1,,17,0,,2026-12-07 10:51:48
+Repeated disconnection,936,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:51:51
+Repeated disconnection,937,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 10:51:51
+Repeated disconnection,938,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 10:51:54
+Repeated disconnection,939,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 10:51:54
+Repeated disconnection,940,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:51:57
+Repeated disconnection,941,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 10:51:58
+Repeated disconnection,942,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:52:00
+Repeated disconnection,943,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 10:52:01
+Repeated disconnection,944,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:52:04
+Repeated disconnection,945,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 10:52:04
+Repeated disconnection,946,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:52:07
+Repeated disconnection,947,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 10:52:07
+Repeated disconnection,948,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 10:52:10
+Repeated disconnection,949,1,EXP-DEVICE-01,download,mixed,570,1,,15,0,,2026-12-07 10:52:10
+Repeated disconnection,950,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 10:52:13
+Repeated disconnection,951,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 10:52:14
+Repeated disconnection,952,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:52:17
+Repeated disconnection,953,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 10:52:17
+Repeated disconnection,954,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:52:20
+Repeated disconnection,955,1,EXP-DEVICE-01,download,mixed,570,1,,15,0,,2026-12-07 10:52:20
+Repeated disconnection,956,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 10:52:23
+Repeated disconnection,957,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 10:52:23
+Repeated disconnection,958,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:52:26
+Repeated disconnection,959,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 10:52:27
+Repeated disconnection,960,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:52:30
+Repeated disconnection,961,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 10:52:30

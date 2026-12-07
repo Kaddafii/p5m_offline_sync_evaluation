@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this replication package, dataset, or verification logs, please cite our JACOST manuscript and Zenodo archive."
+title: "Empirical Consistency Evaluation of a Server-Win Synchronization Protocol under Degraded Networks — Replication Package (JACOST-1683)"
+type: dataset
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-07"
+repository-code: "https://github.com/YOUR_GITHUB_USERNAME/p5m-offline-sync-evaluation"
+keywords:
+  - offline-first
+  - synchronization
+  - server-win
+  - consistency invariants
+  - degraded networks
+  - toxiproxy

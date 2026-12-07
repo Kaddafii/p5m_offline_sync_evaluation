@@ -1,0 +1,961 @@
+condition,id,user_id,device_id,sync_type,entity_type,records_count,success,error_message,duration_ms,conflict_skipped_count,conflict_uuids,created_at
+Packet loss,2,1,EXP-DEVICE-01,upload,mixed,3,1,,26,0,[],2026-12-07 10:57:11
+Packet loss,3,1,EXP-DEVICE-01,download,mixed,3,1,,10,0,,2026-12-07 10:57:11
+Packet loss,4,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 10:57:12
+Packet loss,5,1,EXP-DEVICE-01,download,mixed,6,1,,9,0,,2026-12-07 10:57:12
+Packet loss,6,1,EXP-DEVICE-01,upload,mixed,3,1,,24,0,[],2026-12-07 10:57:14
+Packet loss,7,1,EXP-DEVICE-01,download,mixed,9,1,,9,0,,2026-12-07 10:57:14
+Packet loss,8,1,EXP-DEVICE-01,upload,mixed,3,1,,28,0,[],2026-12-07 10:57:15
+Packet loss,9,1,EXP-DEVICE-01,download,mixed,12,1,,13,0,,2026-12-07 10:57:15
+Packet loss,10,1,EXP-DEVICE-01,upload,mixed,3,1,,30,0,[],2026-12-07 10:57:15
+Packet loss,11,1,EXP-DEVICE-01,download,mixed,15,1,,11,0,,2026-12-07 10:57:16
+Packet loss,12,1,EXP-DEVICE-01,upload,mixed,3,1,,20,0,[],2026-12-07 10:57:16
+Packet loss,13,1,EXP-DEVICE-01,download,mixed,18,1,,12,0,,2026-12-07 10:57:16
+Packet loss,14,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 10:57:18
+Packet loss,15,1,EXP-DEVICE-01,download,mixed,15,1,,14,0,,2026-12-07 10:57:18
+Packet loss,16,1,EXP-DEVICE-01,upload,mixed,3,1,,20,0,[],2026-12-07 10:57:19
+Packet loss,17,1,EXP-DEVICE-01,download,mixed,18,1,,9,0,,2026-12-07 10:57:19
+Packet loss,18,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 10:57:20
+Packet loss,19,1,EXP-DEVICE-01,download,mixed,18,1,,11,0,,2026-12-07 10:57:21
+Packet loss,20,1,EXP-DEVICE-01,upload,mixed,3,1,,19,0,[],2026-12-07 10:57:22
+Packet loss,21,1,EXP-DEVICE-01,download,mixed,12,1,,10,0,,2026-12-07 10:57:25
+Packet loss,22,1,EXP-DEVICE-01,upload,mixed,3,1,,26,0,[],2026-12-07 10:57:25
+Packet loss,23,1,EXP-DEVICE-01,download,mixed,9,1,,10,0,,2026-12-07 10:57:26
+Packet loss,24,1,EXP-DEVICE-01,upload,mixed,3,1,,23,0,[],2026-12-07 10:57:26
+Packet loss,25,1,EXP-DEVICE-01,download,mixed,9,1,,12,0,,2026-12-07 10:57:28
+Packet loss,26,1,EXP-DEVICE-01,upload,mixed,3,1,,19,0,[],2026-12-07 10:57:30
+Packet loss,27,1,EXP-DEVICE-01,download,mixed,9,1,,11,0,,2026-12-07 10:57:30
+Packet loss,28,1,EXP-DEVICE-01,upload,mixed,3,1,,20,0,[],2026-12-07 10:57:31
+Packet loss,29,1,EXP-DEVICE-01,download,mixed,12,1,,15,0,,2026-12-07 10:57:32
+Packet loss,30,1,EXP-DEVICE-01,upload,mixed,3,1,,22,0,[],2026-12-07 10:57:34
+Packet loss,31,1,EXP-DEVICE-01,download,mixed,9,1,,9,0,,2026-12-07 10:57:34
+Packet loss,32,1,EXP-DEVICE-01,upload,mixed,3,1,,19,0,[],2026-12-07 10:57:35
+Packet loss,33,1,EXP-DEVICE-01,download,mixed,12,1,,11,0,,2026-12-07 10:57:38
+Packet loss,34,1,EXP-DEVICE-01,upload,mixed,3,1,,22,0,[],2026-12-07 10:57:39
+Packet loss,35,1,EXP-DEVICE-01,download,mixed,9,1,,8,0,,2026-12-07 10:57:42
+Packet loss,36,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 10:57:43
+Packet loss,37,1,EXP-DEVICE-01,download,mixed,6,1,,11,0,,2026-12-07 10:57:43
+Packet loss,38,1,EXP-DEVICE-01,upload,mixed,3,1,,19,0,[],2026-12-07 10:57:43
+Packet loss,39,1,EXP-DEVICE-01,download,mixed,9,1,,8,0,,2026-12-07 10:57:45
+Packet loss,40,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 10:57:45
+Packet loss,41,1,EXP-DEVICE-01,download,mixed,9,1,,9,0,,2026-12-07 10:57:46
+Packet loss,42,1,EXP-DEVICE-01,upload,mixed,3,1,,31,0,[],2026-12-07 10:57:46
+Packet loss,43,1,EXP-DEVICE-01,download,mixed,12,1,,10,0,,2026-12-07 10:57:48
+Packet loss,44,1,EXP-DEVICE-01,upload,mixed,3,1,,19,0,[],2026-12-07 10:57:50
+Packet loss,45,1,EXP-DEVICE-01,download,mixed,9,1,,9,0,,2026-12-07 10:57:51
+Packet loss,46,1,EXP-DEVICE-01,upload,mixed,3,1,,20,0,[],2026-12-07 10:57:52
+Packet loss,47,1,EXP-DEVICE-01,download,mixed,9,1,,13,0,,2026-12-07 10:57:52
+Packet loss,48,1,EXP-DEVICE-01,upload,mixed,3,1,,19,0,[],2026-12-07 10:57:54
+Packet loss,49,1,EXP-DEVICE-01,download,mixed,9,1,,8,0,,2026-12-07 10:57:55
+Packet loss,50,1,EXP-DEVICE-01,upload,mixed,3,1,,20,0,[],2026-12-07 10:57:56
+Packet loss,51,1,EXP-DEVICE-01,download,mixed,9,1,,11,0,,2026-12-07 10:57:56
+Packet loss,52,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 10:57:57
+Packet loss,53,1,EXP-DEVICE-01,download,mixed,12,1,,12,0,,2026-12-07 10:57:57
+Packet loss,54,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 10:57:58
+Packet loss,55,1,EXP-DEVICE-01,download,mixed,13,1,,8,0,,2026-12-07 10:57:58
+Packet loss,56,1,EXP-DEVICE-01,upload,mixed,3,1,,19,0,[],2026-12-07 10:57:58
+Packet loss,57,1,EXP-DEVICE-01,download,mixed,15,1,,8,0,,2026-12-07 10:58:02
+Packet loss,58,1,EXP-DEVICE-01,upload,mixed,3,1,,23,0,[],2026-12-07 10:58:03
+Packet loss,59,1,EXP-DEVICE-01,download,mixed,12,1,,8,0,,2026-12-07 10:58:04
+Packet loss,60,1,EXP-DEVICE-01,upload,mixed,3,1,,20,0,[],2026-12-07 10:58:04
+Packet loss,61,1,EXP-DEVICE-01,download,mixed,6,1,,8,0,,2026-12-07 10:58:05
+Packet loss,62,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:58:05
+Packet loss,63,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""dbd49fc3-b259-46cd-8d39-1c4645f5e47f"", ""retriable"": false}]}",2026-12-07 10:58:07
+Packet loss,64,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 10:58:08
+Packet loss,65,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:58:09
+Packet loss,66,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""95948860-7ea4-40c8-849c-c405bff9ed92"", ""retriable"": false}]}",2026-12-07 10:58:12
+Packet loss,67,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:58:13
+Packet loss,68,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 10:58:13
+Packet loss,69,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""c4ee68bf-bc1c-4110-ade8-a343eb5ac52b"", ""retriable"": false}]}",2026-12-07 10:58:13
+Packet loss,70,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 10:58:13
+Packet loss,71,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:58:14
+Packet loss,72,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""e1db0e44-6003-4fd3-9f0f-0f84a69b7da4"", ""retriable"": false}]}",2026-12-07 10:58:21
+Packet loss,73,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:58:23
+Packet loss,74,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:58:24
+Packet loss,75,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""89437a67-5894-41d2-9306-d9f212b29cf4"", ""retriable"": false}]}",2026-12-07 10:58:25
+Packet loss,76,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:58:25
+Packet loss,77,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:58:26
+Packet loss,78,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""351227eb-ed5e-45b8-98d1-669a0a173af8"", ""retriable"": false}]}",2026-12-07 10:58:26
+Packet loss,79,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:58:27
+Packet loss,80,1,EXP-DEVICE-01,upload,mixed,1,1,,13,0,[],2026-12-07 10:58:27
+Packet loss,81,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""cdbe3816-d2a3-40c1-bf12-d7d9be57a226"", ""retriable"": false}]}",2026-12-07 10:58:27
+Packet loss,82,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:58:28
+Packet loss,83,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:58:29
+Packet loss,84,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""fdb6459a-4675-43a7-9f1d-ba0c037a95f1"", ""retriable"": false}]}",2026-12-07 10:58:29
+Packet loss,85,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:58:31
+Packet loss,86,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:58:31
+Packet loss,87,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""f3162261-82ea-48d2-b56b-e39dff0c3a10"", ""retriable"": false}]}",2026-12-07 10:58:31
+Packet loss,88,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:58:32
+Packet loss,89,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:58:33
+Packet loss,90,1,EXP-DEVICE-01,upload,mixed,1,1,,16,1,"{""ffw_declarations"": [{""uuid"": ""87c249a7-8886-4d80-9c86-7a222df0e75b"", ""retriable"": false}]}",2026-12-07 10:58:33
+Packet loss,91,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 10:58:34
+Packet loss,92,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:58:34
+Packet loss,93,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""b94b5488-9aa1-406f-a38d-0d8bb546d8ba"", ""retriable"": false}]}",2026-12-07 10:58:35
+Packet loss,94,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:58:35
+Packet loss,95,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:58:36
+Packet loss,96,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""3f8724e9-5fdf-4f06-a9a7-1c750396d500"", ""retriable"": false}]}",2026-12-07 10:58:37
+Packet loss,97,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 10:58:38
+Packet loss,98,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:58:39
+Packet loss,99,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""26719369-c3c0-4c3f-951f-4fb5f021b8ec"", ""retriable"": false}]}",2026-12-07 10:58:39
+Packet loss,100,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:58:40
+Packet loss,101,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:58:41
+Packet loss,102,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""8c99367a-34da-4016-8beb-5e2993895f4d"", ""retriable"": false}]}",2026-12-07 10:58:41
+Packet loss,103,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 10:58:42
+Packet loss,104,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:58:43
+Packet loss,105,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""ffw_declarations"": [{""uuid"": ""627d763a-a4d7-4647-8c76-a1b1671dc6e0"", ""retriable"": false}]}",2026-12-07 10:58:43
+Packet loss,106,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 10:58:44
+Packet loss,107,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:58:45
+Packet loss,108,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""ab697c70-1966-4fd7-9120-fce00a472e87"", ""retriable"": false}]}",2026-12-07 10:58:45
+Packet loss,109,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:58:46
+Packet loss,110,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:58:46
+Packet loss,111,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""4db2a557-afcc-4be8-9c94-5f3ebb6810bb"", ""retriable"": false}]}",2026-12-07 10:58:46
+Packet loss,112,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:58:47
+Packet loss,113,1,EXP-DEVICE-01,upload,mixed,1,1,,14,0,[],2026-12-07 10:58:47
+Packet loss,114,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""5e1571b9-d858-4462-869b-bfbf1f4cdad2"", ""retriable"": false}]}",2026-12-07 10:58:49
+Packet loss,115,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 10:58:49
+Packet loss,116,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:58:50
+Packet loss,117,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""697d7ec1-ff09-471a-b927-b8564307787c"", ""retriable"": false}]}",2026-12-07 10:58:50
+Packet loss,118,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:58:50
+Packet loss,119,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 10:58:51
+Packet loss,120,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""ffw_declarations"": [{""uuid"": ""f616ac65-7061-45bf-9bb5-92bb0cb93ec1"", ""retriable"": false}]}",2026-12-07 10:58:51
+Packet loss,121,1,EXP-DEVICE-01,download,mixed,0,1,,11,0,,2026-12-07 10:58:52
+Packet loss,122,1,EXP-DEVICE-01,upload,mixed,1,1,,13,0,[],2026-12-07 10:58:52
+Packet loss,123,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""8200ceb6-4a8c-4c5a-b6c2-28f02fdd1003"", ""retriable"": false}]}",2026-12-07 10:58:53
+Packet loss,124,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:58:53
+Packet loss,125,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:58:55
+Packet loss,126,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""7cd053b9-5d7a-442c-87e5-970825663ca2"", ""retriable"": false}]}",2026-12-07 10:58:55
+Packet loss,127,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:58:55
+Packet loss,128,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:58:56
+Packet loss,129,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""6bc141ef-09f1-4fa5-8dec-886ae35fe2a8"", ""retriable"": false}]}",2026-12-07 10:58:56
+Packet loss,130,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:58:56
+Packet loss,131,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:58:58
+Packet loss,132,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""fbcb7eb6-c346-4365-8b27-764a07d84d15"", ""retriable"": false}]}",2026-12-07 10:58:58
+Packet loss,133,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:58:59
+Packet loss,134,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:59:00
+Packet loss,135,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""fa1dd376-6b55-4827-a620-3c0b36ff04d3"", ""retriable"": false}]}",2026-12-07 10:59:01
+Packet loss,136,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:59:02
+Packet loss,137,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:59:03
+Packet loss,138,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""934eaf65-dc44-46fb-87af-4a624cd5ce4f"", ""retriable"": false}]}",2026-12-07 10:59:03
+Packet loss,139,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 10:59:04
+Packet loss,140,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:59:05
+Packet loss,141,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""247ba951-1dde-4e57-a7b7-a17a721b0e5f"", ""retriable"": false}]}",2026-12-07 10:59:06
+Packet loss,142,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:59:06
+Packet loss,143,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:59:07
+Packet loss,144,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""ef542198-7694-492f-94ef-143fb3ef87e8"", ""retriable"": false}]}",2026-12-07 10:59:08
+Packet loss,145,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:59:09
+Packet loss,146,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:59:12
+Packet loss,147,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""eab4ca19-e10e-496b-be1d-d8e44a8fc364"", ""retriable"": false}]}",2026-12-07 10:59:13
+Packet loss,148,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 10:59:13
+Packet loss,149,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:59:13
+Packet loss,150,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""ffw_declarations"": [{""uuid"": ""1290b59e-c3cb-4076-a1dd-30ffc1d65a72"", ""retriable"": false}]}",2026-12-07 10:59:14
+Packet loss,151,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 10:59:14
+Packet loss,152,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 10:59:14
+Packet loss,153,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:59:15
+Packet loss,154,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""30f2641c-406d-4f4f-b7ae-bbe1685aec29"", ""retriable"": false}]}",2026-12-07 10:59:15
+Packet loss,155,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 10:59:17
+Packet loss,156,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:59:19
+Packet loss,157,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:59:20
+Packet loss,158,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""6bb1e26c-5828-4a41-9f68-e1e586b74589"", ""retriable"": false}]}",2026-12-07 10:59:20
+Packet loss,159,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:59:22
+Packet loss,160,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:59:26
+Packet loss,161,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:59:27
+Packet loss,162,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""42282bd9-7366-4562-acda-42b35f46671d"", ""retriable"": false}]}",2026-12-07 10:59:27
+Packet loss,163,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:59:29
+Packet loss,164,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:59:30
+Packet loss,165,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:59:30
+Packet loss,166,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""683b6de9-6565-423d-8b0d-12d02765cf5b"", ""retriable"": false}]}",2026-12-07 10:59:31
+Packet loss,167,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:59:31
+Packet loss,168,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:59:32
+Packet loss,169,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:59:33
+Packet loss,170,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""fbe0967d-b8f4-41e5-9759-e0bdeadc2e55"", ""retriable"": false}]}",2026-12-07 10:59:33
+Packet loss,171,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:59:35
+Packet loss,172,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:59:35
+Packet loss,173,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:59:37
+Packet loss,174,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""730770f9-ae7a-4f07-9534-973e6571bc8e"", ""retriable"": false}]}",2026-12-07 10:59:37
+Packet loss,175,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:59:37
+Packet loss,176,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:59:39
+Packet loss,177,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:59:39
+Packet loss,178,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""f7af1747-a9ef-4df5-8dca-161ee4aa9c87"", ""retriable"": false}]}",2026-12-07 10:59:39
+Packet loss,179,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:59:39
+Packet loss,180,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:59:40
+Packet loss,181,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:59:40
+Packet loss,182,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""dd11969a-2aa9-463e-99c7-9ee7954ed7a9"", ""retriable"": false}]}",2026-12-07 10:59:40
+Packet loss,183,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:59:41
+Packet loss,184,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:59:41
+Packet loss,185,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:59:42
+Packet loss,186,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""3fb83267-7f36-427f-9332-8bccbc907fef"", ""retriable"": false}]}",2026-12-07 10:59:42
+Packet loss,187,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:59:42
+Packet loss,188,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:59:43
+Packet loss,189,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:59:43
+Packet loss,190,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""e5a0b356-3668-4931-83cb-f8fed3d50e3b"", ""retriable"": false}]}",2026-12-07 10:59:46
+Packet loss,191,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 10:59:47
+Packet loss,192,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:59:48
+Packet loss,193,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:59:49
+Packet loss,194,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""f441c03c-1a10-47c6-bfa8-4591a6990a70"", ""retriable"": false}]}",2026-12-07 10:59:50
+Packet loss,195,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:59:50
+Packet loss,196,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:59:52
+Packet loss,197,1,EXP-DEVICE-01,upload,mixed,1,1,,14,0,[],2026-12-07 10:59:52
+Packet loss,198,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""675f7cfb-1f59-437c-8150-1f0a86e4ff82"", ""retriable"": false}]}",2026-12-07 10:59:52
+Packet loss,199,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 10:59:53
+Packet loss,200,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 10:59:53
+Packet loss,201,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 10:59:54
+Packet loss,202,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""18e327f8-6e1a-4049-8c15-d941eacb79bf"", ""retriable"": false}]}",2026-12-07 10:59:55
+Packet loss,203,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 10:59:56
+Packet loss,204,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 10:59:57
+Packet loss,205,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 10:59:57
+Packet loss,206,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""3025d7d9-b55f-45ac-be14-867dec12a8e9"", ""retriable"": false}]}",2026-12-07 10:59:59
+Packet loss,207,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:00:00
+Packet loss,208,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:00:00
+Packet loss,209,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:00:01
+Packet loss,210,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""b431ae74-60aa-4b0a-96f4-d2bd22b300b6"", ""retriable"": false}]}",2026-12-07 11:00:01
+Packet loss,211,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:00:02
+Packet loss,212,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:00:03
+Packet loss,213,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:00:03
+Packet loss,214,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""7b3678d2-0e9a-4a06-b36f-c231ec2c4b24"", ""retriable"": false}]}",2026-12-07 11:00:04
+Packet loss,215,1,EXP-DEVICE-01,download,mixed,0,1,,11,0,,2026-12-07 11:00:04
+Packet loss,216,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:00:04
+Packet loss,217,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:00:05
+Packet loss,218,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""bd6c14c9-95fb-4253-93c4-9d88b0babeb8"", ""retriable"": false}]}",2026-12-07 11:00:06
+Packet loss,219,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:00:06
+Packet loss,220,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:00:10
+Packet loss,221,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:00:10
+Packet loss,222,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""bdee3a18-6d41-40bb-b303-60b29722b851"", ""retriable"": false}]}",2026-12-07 11:00:11
+Packet loss,223,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:00:11
+Packet loss,224,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:00:12
+Packet loss,225,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:00:14
+Packet loss,226,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""3b61a8eb-5af9-4376-84fc-9cb262c39a0d"", ""retriable"": false}]}",2026-12-07 11:00:15
+Packet loss,227,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:00:15
+Packet loss,228,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:00:16
+Packet loss,229,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:00:16
+Packet loss,230,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""0e554073-0d10-498a-a8be-22b075924bb9"", ""retriable"": false}]}",2026-12-07 11:00:17
+Packet loss,231,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:00:20
+Packet loss,232,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:00:20
+Packet loss,233,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:00:21
+Packet loss,234,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""1b2d1332-c4fb-491a-9da3-fbaabc421970"", ""retriable"": false}]}",2026-12-07 11:00:23
+Packet loss,235,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:00:23
+Packet loss,236,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:00:24
+Packet loss,237,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:00:25
+Packet loss,238,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""897519d3-4d86-4a3e-b679-ac99025ec080"", ""retriable"": false}]}",2026-12-07 11:00:25
+Packet loss,239,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 11:00:25
+Packet loss,240,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:00:26
+Packet loss,241,1,EXP-DEVICE-01,upload,mixed,1,1,,13,0,[],2026-12-07 11:00:28
+Packet loss,242,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""f5e6b4eb-5628-4902-a2ff-8ec01699c828"", ""retriable"": false}]}",2026-12-07 11:00:28
+Packet loss,243,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:00:30
+Packet loss,244,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:00:30
+Packet loss,245,1,EXP-DEVICE-01,upload,mixed,1,1,,14,0,[],2026-12-07 11:00:31
+Packet loss,246,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""12d406f2-8ff0-45b2-9e74-5bff3a0699b7"", ""retriable"": false}]}",2026-12-07 11:00:31
+Packet loss,247,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:00:31
+Packet loss,248,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:00:32
+Packet loss,249,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:00:33
+Packet loss,250,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""eec59409-cc79-4028-a5d0-62f9a7feca49"", ""retriable"": false}]}",2026-12-07 11:00:33
+Packet loss,251,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:00:33
+Packet loss,252,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:00:34
+Packet loss,253,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:00:34
+Packet loss,254,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""127ae1fa-6dd0-432a-a3bb-79bbecb1d9df"", ""retriable"": false}]}",2026-12-07 11:00:35
+Packet loss,255,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:00:35
+Packet loss,256,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:00:35
+Packet loss,257,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:00:37
+Packet loss,258,1,EXP-DEVICE-01,upload,mixed,1,1,,4,1,"{""attendances"": [{""uuid"": ""ff42054f-6287-43b8-829b-4c9a4329eff7"", ""retriable"": false}]}",2026-12-07 11:00:39
+Packet loss,259,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:00:39
+Packet loss,260,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:00:39
+Packet loss,261,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:00:40
+Packet loss,262,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""ad1fc511-c4d5-4817-ab32-69fc73ded2d2"", ""retriable"": false}]}",2026-12-07 11:00:40
+Packet loss,263,1,EXP-DEVICE-01,download,mixed,0,1,,11,0,,2026-12-07 11:00:42
+Packet loss,264,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:00:43
+Packet loss,265,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:00:43
+Packet loss,266,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""f8afe040-bcbe-43e6-af1c-eb22da84f83b"", ""retriable"": false}]}",2026-12-07 11:00:44
+Packet loss,267,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:00:45
+Packet loss,268,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:00:46
+Packet loss,269,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:00:50
+Packet loss,270,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""49cdca39-c6c9-45f7-a84c-3417f2ad1234"", ""retriable"": false}]}",2026-12-07 11:00:50
+Packet loss,271,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:00:50
+Packet loss,272,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""d772955c-a254-48b4-afb2-0b0a786b7ac3"", ""retriable"": true}]}",2026-12-07 11:00:51
+Packet loss,273,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:00:52
+Packet loss,274,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:00:52
+Packet loss,275,1,EXP-DEVICE-01,download,mixed,4,1,,8,0,,2026-12-07 11:00:53
+Packet loss,276,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""375bb76b-c766-4f97-b85d-7b7ed9472873"", ""retriable"": true}]}",2026-12-07 11:00:53
+Packet loss,277,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:00:54
+Packet loss,278,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:00:54
+Packet loss,279,1,EXP-DEVICE-01,download,mixed,5,1,,8,0,,2026-12-07 11:00:55
+Packet loss,280,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""attendances"": [{""uuid"": ""ef690870-0491-472e-86f5-7f6dbfb1ea6d"", ""retriable"": true}]}",2026-12-07 11:00:56
+Packet loss,281,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:00:56
+Packet loss,282,1,EXP-DEVICE-01,upload,mixed,1,1,,16,0,[],2026-12-07 11:00:56
+Packet loss,283,1,EXP-DEVICE-01,download,mixed,7,1,,8,0,,2026-12-07 11:00:56
+Packet loss,284,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""a6c96288-2de0-4ccf-8059-2a647859d416"", ""retriable"": true}]}",2026-12-07 11:00:59
+Packet loss,285,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:01:00
+Packet loss,286,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:01:00
+Packet loss,287,1,EXP-DEVICE-01,download,mixed,8,1,,9,0,,2026-12-07 11:01:00
+Packet loss,288,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""774699ad-59b6-49f3-885b-512198813ea5"", ""retriable"": true}]}",2026-12-07 11:01:01
+Packet loss,289,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:01:03
+Packet loss,290,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:01:06
+Packet loss,291,1,EXP-DEVICE-01,download,mixed,6,1,,8,0,,2026-12-07 11:01:06
+Packet loss,292,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""1e7b9e24-106d-448c-ae0e-4caf360a2f1d"", ""retriable"": true}]}",2026-12-07 11:01:07
+Packet loss,293,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:01:08
+Packet loss,294,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:01:08
+Packet loss,295,1,EXP-DEVICE-01,download,mixed,4,1,,8,0,,2026-12-07 11:01:12
+Packet loss,296,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""d0ea3be5-9579-4c47-b378-62ab882f38c5"", ""retriable"": true}]}",2026-12-07 11:01:12
+Packet loss,297,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:01:14
+Packet loss,298,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:01:15
+Packet loss,299,1,EXP-DEVICE-01,download,mixed,4,1,,9,0,,2026-12-07 11:01:16
+Packet loss,300,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""1cc7636b-ea74-44d5-aaa8-4fcf494b8305"", ""retriable"": true}]}",2026-12-07 11:01:17
+Packet loss,301,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:01:17
+Packet loss,302,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:01:17
+Packet loss,303,1,EXP-DEVICE-01,download,mixed,4,1,,8,0,,2026-12-07 11:01:18
+Packet loss,304,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""6aaef694-3ed7-49ff-bce0-fb2344d195d2"", ""retriable"": true}]}",2026-12-07 11:01:19
+Packet loss,305,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:01:20
+Packet loss,306,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:01:21
+Packet loss,307,1,EXP-DEVICE-01,download,mixed,6,1,,8,0,,2026-12-07 11:01:21
+Packet loss,308,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""940b1d8a-ed6a-4db2-9689-fd8786cbe285"", ""retriable"": true}]}",2026-12-07 11:01:21
+Packet loss,309,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:01:22
+Packet loss,310,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:01:24
+Packet loss,311,1,EXP-DEVICE-01,download,mixed,6,1,,8,0,,2026-12-07 11:01:24
+Packet loss,312,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""f007a2fb-487b-49fa-9d88-194e8ba33dd6"", ""retriable"": true}]}",2026-12-07 11:01:24
+Packet loss,313,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:01:24
+Packet loss,314,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:01:25
+Packet loss,315,1,EXP-DEVICE-01,download,mixed,6,1,,8,0,,2026-12-07 11:01:25
+Packet loss,316,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""183b4235-98ee-430e-9fcd-19ec893c35ec"", ""retriable"": true}]}",2026-12-07 11:01:26
+Packet loss,317,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:01:26
+Packet loss,318,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:01:28
+Packet loss,319,1,EXP-DEVICE-01,download,mixed,7,1,,8,0,,2026-12-07 11:01:28
+Packet loss,320,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""6048bec4-c30d-423a-bec6-33811baa027d"", ""retriable"": true}]}",2026-12-07 11:01:30
+Packet loss,321,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:01:30
+Packet loss,322,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:01:31
+Packet loss,323,1,EXP-DEVICE-01,download,mixed,7,1,,8,0,,2026-12-07 11:01:31
+Packet loss,324,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""588f5519-d913-4cf7-bbb4-24e6e0aca138"", ""retriable"": true}]}",2026-12-07 11:01:31
+Packet loss,325,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:01:33
+Packet loss,326,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:01:34
+Packet loss,327,1,EXP-DEVICE-01,download,mixed,6,1,,8,0,,2026-12-07 11:01:34
+Packet loss,328,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""2ecc7b6a-47cf-4c55-844d-afcbed9d1903"", ""retriable"": true}]}",2026-12-07 11:01:34
+Packet loss,329,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:01:35
+Packet loss,330,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:01:35
+Packet loss,331,1,EXP-DEVICE-01,download,mixed,6,1,,8,0,,2026-12-07 11:01:35
+Packet loss,332,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""6b0c4222-34aa-47a6-a62c-8cbc999771b9"", ""retriable"": true}]}",2026-12-07 11:01:36
+Packet loss,333,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:01:36
+Packet loss,334,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:01:37
+Packet loss,335,1,EXP-DEVICE-01,download,mixed,7,1,,8,0,,2026-12-07 11:01:37
+Packet loss,336,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""fa73b56d-3739-46a3-adf5-623c9971f4db"", ""retriable"": true}]}",2026-12-07 11:01:37
+Packet loss,337,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:01:38
+Packet loss,338,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:01:39
+Packet loss,339,1,EXP-DEVICE-01,download,mixed,8,1,,8,0,,2026-12-07 11:01:39
+Packet loss,340,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""dfc7eb30-48d2-43c9-b162-14393bca81cf"", ""retriable"": true}]}",2026-12-07 11:01:40
+Packet loss,341,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:01:40
+Packet loss,342,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:01:40
+Packet loss,343,1,EXP-DEVICE-01,download,mixed,8,1,,8,0,,2026-12-07 11:01:41
+Packet loss,344,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""de80f23b-90e2-4f24-b06d-7c609404df7a"", ""retriable"": true}]}",2026-12-07 11:01:42
+Packet loss,345,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:01:44
+Packet loss,346,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:01:45
+Packet loss,347,1,EXP-DEVICE-01,download,mixed,7,1,,8,0,,2026-12-07 11:01:45
+Packet loss,348,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""325b3d7b-5317-4d62-909f-9522c79f2409"", ""retriable"": true}]}",2026-12-07 11:01:46
+Packet loss,349,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:01:47
+Packet loss,350,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:01:54
+Packet loss,351,1,EXP-DEVICE-01,download,mixed,6,1,,8,0,,2026-12-07 11:01:55
+Packet loss,352,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""515a8528-42e5-4cd2-bced-f65cea554f12"", ""retriable"": true}]}",2026-12-07 11:01:56
+Packet loss,353,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:01:57
+Packet loss,354,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:01:57
+Packet loss,355,1,EXP-DEVICE-01,download,mixed,3,1,,8,0,,2026-12-07 11:01:57
+Packet loss,356,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""d864f953-98dd-48b1-a830-8719d19453cc"", ""retriable"": true}]}",2026-12-07 11:01:57
+Packet loss,357,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:01:58
+Packet loss,358,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:01:59
+Packet loss,359,1,EXP-DEVICE-01,download,mixed,5,1,,12,0,,2026-12-07 11:02:00
+Packet loss,360,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""attendances"": [{""uuid"": ""f98a9b9f-040e-4486-9c3c-57692746c02e"", ""retriable"": true}]}",2026-12-07 11:02:00
+Packet loss,361,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:02:01
+Packet loss,362,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:02:01
+Packet loss,363,1,EXP-DEVICE-01,download,mixed,6,1,,8,0,,2026-12-07 11:02:01
+Packet loss,364,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""7f1d72e3-8611-47d3-a570-a0c24e1f0b38"", ""retriable"": true}]}",2026-12-07 11:02:02
+Packet loss,365,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:02:02
+Packet loss,366,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:02:02
+Packet loss,367,1,EXP-DEVICE-01,download,mixed,8,1,,11,0,,2026-12-07 11:02:03
+Packet loss,368,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""f11a37d6-6cde-4dd2-8417-f2b5780f9c7f"", ""retriable"": true}]}",2026-12-07 11:02:04
+Packet loss,369,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:02:04
+Packet loss,370,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:02:06
+Packet loss,371,1,EXP-DEVICE-01,download,mixed,8,1,,8,0,,2026-12-07 11:02:06
+Packet loss,372,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""d3c0609b-b65f-457c-b1ad-99555d81a4db"", ""retriable"": true}]}",2026-12-07 11:02:06
+Packet loss,373,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:02:07
+Packet loss,374,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:02:07
+Packet loss,375,1,EXP-DEVICE-01,download,mixed,8,1,,8,0,,2026-12-07 11:02:07
+Packet loss,376,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""9a462d1c-9db0-4a28-b4e9-990950e582a2"", ""retriable"": true}]}",2026-12-07 11:02:07
+Packet loss,377,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:02:09
+Packet loss,378,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:02:10
+Packet loss,379,1,EXP-DEVICE-01,download,mixed,8,1,,10,0,,2026-12-07 11:02:10
+Packet loss,380,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""6a14e388-b45c-4fba-9eaf-d0a89a8ed662"", ""retriable"": true}]}",2026-12-07 11:02:11
+Packet loss,381,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:02:14
+Packet loss,382,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:02:16
+Packet loss,383,1,EXP-DEVICE-01,download,mixed,7,1,,10,0,,2026-12-07 11:02:16
+Packet loss,384,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""822ad387-f787-41c7-b24f-1aa4db58ed47"", ""retriable"": true}]}",2026-12-07 11:02:17
+Packet loss,385,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:02:18
+Packet loss,386,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:02:18
+Packet loss,387,1,EXP-DEVICE-01,download,mixed,4,1,,9,0,,2026-12-07 11:02:18
+Packet loss,388,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""fb323bc7-abf5-42ec-8a02-ed6d8f0ee400"", ""retriable"": true}]}",2026-12-07 11:02:19
+Packet loss,389,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:02:19
+Packet loss,390,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:02:19
+Packet loss,391,1,EXP-DEVICE-01,download,mixed,6,1,,8,0,,2026-12-07 11:02:21
+Packet loss,392,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:02:21
+Packet loss,393,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""507401c7-b4f4-41a2-8e36-e51302a1b864"", ""retriable"": true}]}",2026-12-07 11:02:21
+Packet loss,394,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:02:22
+Packet loss,395,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:02:22
+Packet loss,396,2,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""06c49f0c-81b0-4544-8efc-1e1b7be6e61e"", ""retriable"": true}]}",2026-12-07 11:02:23
+Packet loss,397,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:02:24
+Packet loss,398,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:02:24
+Packet loss,399,2,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""a4d9aa43-f652-4525-bfc1-86ef7b425d14"", ""retriable"": true}]}",2026-12-07 11:02:26
+Packet loss,400,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:02:27
+Packet loss,401,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:02:27
+Packet loss,402,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""205cb3e0-32dd-4daa-9b97-2a8b7bf61710"", ""retriable"": true}]}",2026-12-07 11:02:28
+Packet loss,403,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:02:28
+Packet loss,404,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:02:29
+Packet loss,405,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""29b269f0-d20d-4d8d-926d-e38bb28b15a9"", ""retriable"": true}]}",2026-12-07 11:02:29
+Packet loss,406,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:02:33
+Packet loss,407,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:02:33
+Packet loss,408,2,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""2764c42a-146f-4fb9-a220-b2b99698b549"", ""retriable"": true}]}",2026-12-07 11:02:34
+Packet loss,409,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:02:34
+Packet loss,410,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:02:35
+Packet loss,411,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""f8d05772-b6d1-44a7-9845-d0001566c02d"", ""retriable"": true}]}",2026-12-07 11:02:36
+Packet loss,412,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:02:36
+Packet loss,413,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:02:37
+Packet loss,414,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""0d5f5799-888a-47ec-97e9-8dcd8c29954c"", ""retriable"": true}]}",2026-12-07 11:02:37
+Packet loss,415,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:02:37
+Packet loss,416,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:02:38
+Packet loss,417,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""b73aab3b-f1b8-4182-ba26-99261b112e9f"", ""retriable"": true}]}",2026-12-07 11:02:41
+Packet loss,418,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:02:41
+Packet loss,419,1,EXP-DEVICE-01,upload,mixed,1,1,,17,0,[],2026-12-07 11:02:45
+Packet loss,420,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""68f3dbfa-7b75-4cf7-8fb4-59cf9f02166e"", ""retriable"": true}]}",2026-12-07 11:02:49
+Packet loss,421,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:02:49
+Packet loss,422,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:02:50
+Packet loss,423,2,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""575a4081-cc32-49c6-8f6e-b8162599f0df"", ""retriable"": true}]}",2026-12-07 11:02:51
+Packet loss,424,1,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 11:02:51
+Packet loss,425,1,EXP-DEVICE-01,upload,mixed,1,1,,13,0,[],2026-12-07 11:02:51
+Packet loss,426,2,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""cd0796ad-ba76-4144-a237-e5951c31fa60"", ""retriable"": true}]}",2026-12-07 11:02:52
+Packet loss,427,1,EXP-DEVICE-01,download,mixed,0,1,,12,0,,2026-12-07 11:02:53
+Packet loss,428,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:02:54
+Packet loss,429,2,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""2d686f54-a2bd-411d-9cd2-9611ee45cfd8"", ""retriable"": true}]}",2026-12-07 11:02:55
+Packet loss,430,1,EXP-DEVICE-01,download,mixed,0,1,,11,0,,2026-12-07 11:02:55
+Packet loss,431,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:02:55
+Packet loss,432,2,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""e97bce4e-51e2-44c6-813a-345f5cd1f502"", ""retriable"": true}]}",2026-12-07 11:02:56
+Packet loss,433,1,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 11:02:56
+Packet loss,434,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:02:57
+Packet loss,435,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""9c0195a3-8f55-427e-89ec-194875eedbe5"", ""retriable"": true}]}",2026-12-07 11:02:57
+Packet loss,436,1,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 11:02:58
+Packet loss,437,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:02:59
+Packet loss,438,2,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""8006d3d7-9b4a-4868-85e2-3d3a72ab5e36"", ""retriable"": true}]}",2026-12-07 11:03:00
+Packet loss,439,1,EXP-DEVICE-01,download,mixed,0,1,,14,0,,2026-12-07 11:03:00
+Packet loss,440,1,EXP-DEVICE-01,upload,mixed,1,1,,20,0,[],2026-12-07 11:03:01
+Packet loss,441,2,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""meetings"": [{""uuid"": ""003cbf70-b78b-4d10-8fa5-fd2fa02cad81"", ""retriable"": true}]}",2026-12-07 11:03:02
+Packet loss,442,1,EXP-DEVICE-01,download,mixed,0,1,,13,0,,2026-12-07 11:03:04
+Packet loss,443,1,EXP-DEVICE-01,upload,mixed,1,1,,16,0,[],2026-12-07 11:03:05
+Packet loss,444,2,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""meetings"": [{""uuid"": ""986213b9-755c-42ae-ae9c-5e7af1409ffe"", ""retriable"": true}]}",2026-12-07 11:03:05
+Packet loss,445,1,EXP-DEVICE-01,download,mixed,0,1,,17,0,,2026-12-07 11:03:07
+Packet loss,446,1,EXP-DEVICE-01,upload,mixed,1,1,,22,0,[],2026-12-07 11:03:08
+Packet loss,447,2,EXP-DEVICE-01,upload,mixed,1,1,,4,1,"{""meetings"": [{""uuid"": ""ce8f7dbb-2ff1-42f1-8fa8-9439aa1242c3"", ""retriable"": true}]}",2026-12-07 11:03:09
+Packet loss,448,1,EXP-DEVICE-01,download,mixed,0,1,,14,0,,2026-12-07 11:03:10
+Packet loss,449,1,EXP-DEVICE-01,upload,mixed,1,1,,16,0,[],2026-12-07 11:03:11
+Packet loss,450,2,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""bf4020db-c4df-4f21-935a-ac4538ffd503"", ""retriable"": true}]}",2026-12-07 11:03:12
+Packet loss,451,1,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 11:03:13
+Packet loss,452,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:03:21
+Packet loss,453,2,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""71ec93d3-4e6a-47c4-990b-6e3646e829dc"", ""retriable"": true}]}",2026-12-07 11:03:21
+Packet loss,454,1,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 11:03:22
+Packet loss,455,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:03:24
+Packet loss,456,2,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""800f2b3a-8cb5-4d5a-b38d-da1cccfa0fdc"", ""retriable"": true}]}",2026-12-07 11:03:25
+Packet loss,457,1,EXP-DEVICE-01,download,mixed,0,1,,11,0,,2026-12-07 11:03:26
+Packet loss,458,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:03:28
+Packet loss,459,2,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""06d7528f-86f6-45c1-892f-28756c2c8bc6"", ""retriable"": true}]}",2026-12-07 11:03:28
+Packet loss,460,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 11:03:29
+Packet loss,461,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:03:29
+Packet loss,462,2,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""0f6a00c4-df2f-4642-8089-d7b800c43a9a"", ""retriable"": true}]}",2026-12-07 11:03:31
+Packet loss,463,1,EXP-DEVICE-01,download,mixed,0,1,,11,0,,2026-12-07 11:03:32
+Packet loss,464,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:03:34
+Packet loss,465,2,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""6005561b-e2fc-4da3-96f9-e85fc5814bf8"", ""retriable"": true}]}",2026-12-07 11:03:34
+Packet loss,466,1,EXP-DEVICE-01,download,mixed,0,1,,11,0,,2026-12-07 11:03:38
+Packet loss,467,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:03:39
+Packet loss,468,2,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""163aaa34-70db-4c48-bbfa-8e027dc8cade"", ""retriable"": true}]}",2026-12-07 11:03:39
+Packet loss,469,1,EXP-DEVICE-01,download,mixed,0,1,,12,0,,2026-12-07 11:03:39
+Packet loss,470,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:03:40
+Packet loss,471,2,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""148e1a7a-3b8b-4a7e-9b5c-412b71f7d91d"", ""retriable"": true}]}",2026-12-07 11:03:40
+Packet loss,472,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:03:41
+Packet loss,473,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:03:41
+Packet loss,474,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""5783a274-4905-4efd-be68-b21e95f26b84"", ""retriable"": true}]}",2026-12-07 11:03:42
+Packet loss,475,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:03:42
+Packet loss,476,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:03:43
+Packet loss,477,2,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""83144d92-ccb6-4e76-91c9-5fa82e9aee28"", ""retriable"": true}]}",2026-12-07 11:03:43
+Packet loss,478,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:03:45
+Packet loss,479,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:03:45
+Packet loss,480,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""4fb855ac-2a5c-4d16-92ef-097560843e52"", ""retriable"": true}]}",2026-12-07 11:03:47
+Packet loss,481,1,EXP-DEVICE-01,download,mixed,0,1,,11,0,,2026-12-07 11:03:47
+Packet loss,482,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:03:48
+Packet loss,483,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""5ea702f9-00e3-4dff-8248-e5792ff3a45f"", ""retriable"": true}]}",2026-12-07 11:03:48
+Packet loss,484,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:03:48
+Packet loss,485,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:03:49
+Packet loss,486,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""ef9fdb43-e76d-4f81-b6a8-e05fd7631be8"", ""retriable"": true}]}",2026-12-07 11:03:49
+Packet loss,487,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:03:49
+Packet loss,488,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:03:51
+Packet loss,489,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""meetings"": [{""uuid"": ""8223bb9c-9318-4d92-a342-a02e66b490b0"", ""retriable"": true}]}",2026-12-07 11:03:52
+Packet loss,490,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:03:54
+Packet loss,491,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:03:56
+Packet loss,492,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""f06a391c-a4a1-4608-ba4b-ce389bc34dba"", ""retriable"": true}]}",2026-12-07 11:03:56
+Packet loss,493,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:03:56
+Packet loss,494,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:03:57
+Packet loss,495,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""507c0360-dbf9-4831-b1fa-264d1c0783cc"", ""retriable"": true}]}",2026-12-07 11:03:58
+Packet loss,496,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:03:59
+Packet loss,497,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:03:59
+Packet loss,498,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""d3f42a2f-d63a-4a2c-a994-1532d1067af7"", ""retriable"": true}]}",2026-12-07 11:03:59
+Packet loss,499,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:04:00
+Packet loss,500,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:04:00
+Packet loss,501,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""6d30938b-0a5d-45f8-b75c-95c11ece2c7e"", ""retriable"": true}]}",2026-12-07 11:04:02
+Packet loss,502,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:04:03
+Packet loss,503,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:04:04
+Packet loss,504,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""7db94807-e904-4fa7-afee-f371b7805ffb"", ""retriable"": true}]}",2026-12-07 11:04:12
+Packet loss,505,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:04:12
+Packet loss,506,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:04:14
+Packet loss,507,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""71ba7cce-23ed-4fe5-989d-f43e0ba16261"", ""retriable"": true}]}",2026-12-07 11:04:14
+Packet loss,508,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:04:16
+Packet loss,509,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:04:16
+Packet loss,510,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""f5899630-bf21-4a72-9d01-3c708ec750b4"", ""retriable"": true}]}",2026-12-07 11:04:16
+Packet loss,511,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:04:17
+Packet loss,512,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:04:17
+Packet loss,513,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""3a8bdbaf-34b8-473f-9103-20abb06c8a24"", ""retriable"": true}]}",2026-12-07 11:04:17
+Packet loss,514,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:04:18
+Packet loss,515,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:04:19
+Packet loss,516,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""cc7490b6-003c-40a6-b53f-0592724bb7b9"", ""retriable"": true}]}",2026-12-07 11:04:19
+Packet loss,517,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:04:21
+Packet loss,518,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:04:21
+Packet loss,519,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""80b49d56-c94a-45f6-8e2b-766114d55f7f"", ""retriable"": true}]}",2026-12-07 11:04:21
+Packet loss,520,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:04:22
+Packet loss,521,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:04:22
+Packet loss,522,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""a70b2b1e-ff35-4838-86f7-629dcc48efa8"", ""retriable"": true}]}",2026-12-07 11:04:23
+Packet loss,523,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:04:23
+Packet loss,524,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:04:31
+Packet loss,525,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""meetings"": [{""uuid"": ""1ddcd750-a147-4eb3-9c35-665ea07ed7f2"", ""retriable"": true}]}",2026-12-07 11:04:31
+Packet loss,526,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:04:31
+Packet loss,527,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:04:32
+Packet loss,528,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""1b091151-27e0-4218-8765-03a90d8040ec"", ""retriable"": true}]}",2026-12-07 11:04:32
+Packet loss,529,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:04:33
+Packet loss,530,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:04:33
+Packet loss,531,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""b8e1eba8-b36e-4bcc-9b49-5a20baff5dc4"", ""retriable"": true}]}",2026-12-07 11:04:34
+Packet loss,532,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:04:34
+Packet loss,533,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:04:34
+Packet loss,534,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""6160a031-bdb2-4f8e-8794-541aef6ad49f"", ""retriable"": true}]}",2026-12-07 11:04:35
+Packet loss,535,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:04:35
+Packet loss,536,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:04:36
+Packet loss,537,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""a2f902fb-8188-4f9a-b644-4922587ec5a3"", ""retriable"": true}]}",2026-12-07 11:04:39
+Packet loss,538,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:04:39
+Packet loss,539,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:04:40
+Packet loss,540,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""6d422f2d-849c-4aa2-890d-828598a628da"", ""retriable"": true}]}",2026-12-07 11:04:40
+Packet loss,541,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:04:40
+Packet loss,542,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:04:42
+Packet loss,543,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""0a5d6e57-d903-4144-aebc-f3e344f35123"", ""retriable"": true}]}",2026-12-07 11:04:42
+Packet loss,544,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:04:42
+Packet loss,545,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:04:43
+Packet loss,546,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""66f9edfa-a5f5-419d-9eef-ef47f143dffd"", ""retriable"": true}]}",2026-12-07 11:04:43
+Packet loss,547,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:04:43
+Packet loss,548,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:04:48
+Packet loss,549,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""a0bfafee-7038-40af-949f-673349f1ebeb"", ""retriable"": true}]}",2026-12-07 11:04:48
+Packet loss,550,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:04:48
+Packet loss,551,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:04:49
+Packet loss,552,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""a01cd9be-96d1-4fd9-b8fd-8f928f8c7613"", ""retriable"": true}]}",2026-12-07 11:04:49
+Packet loss,553,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 11:04:51
+Packet loss,554,1,EXP-DEVICE-01,upload,mixed,1,1,,13,0,[],2026-12-07 11:04:51
+Packet loss,555,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""b096983d-106f-4685-87d5-5b36582251fe"", ""retriable"": true}]}",2026-12-07 11:04:52
+Packet loss,556,1,EXP-DEVICE-01,download,mixed,0,1,,11,0,,2026-12-07 11:04:53
+Packet loss,557,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:04:54
+Packet loss,558,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""603e27ea-5e96-42dd-b55b-cb54b9f9df15"", ""retriable"": true}]}",2026-12-07 11:04:54
+Packet loss,559,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 11:04:55
+Packet loss,560,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:04:55
+Packet loss,561,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""6cf95930-43ee-4342-baf5-a41229739a0b"", ""retriable"": true}]}",2026-12-07 11:04:56
+Packet loss,562,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:04:56
+Packet loss,563,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:04:56
+Packet loss,564,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""f2782b5d-6cf6-4b26-bcd8-3f88167598fa"", ""retriable"": true}]}",2026-12-07 11:04:57
+Packet loss,565,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:04:57
+Packet loss,566,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:04:58
+Packet loss,567,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""9e4b5c67-f7b7-4d2a-b0b8-7542bb752385"", ""retriable"": true}]}",2026-12-07 11:04:58
+Packet loss,568,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:04:58
+Packet loss,569,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:05:01
+Packet loss,570,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""f8f6213b-1ca1-4b51-a79a-4b3646a1dbb6"", ""retriable"": true}]}",2026-12-07 11:05:02
+Packet loss,571,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:05:02
+Packet loss,572,1,EXP-DEVICE-01,upload,mixed,2,1,,11,0,[],2026-12-07 11:05:03
+Packet loss,573,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:05:03
+Packet loss,574,1,EXP-DEVICE-01,upload,mixed,2,1,,11,0,[],2026-12-07 11:05:04
+Packet loss,575,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:05:05
+Packet loss,576,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 11:05:06
+Packet loss,577,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:05:07
+Packet loss,578,1,EXP-DEVICE-01,upload,mixed,2,1,,11,0,[],2026-12-07 11:05:08
+Packet loss,579,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:05:11
+Packet loss,580,1,EXP-DEVICE-01,upload,mixed,2,1,,11,0,[],2026-12-07 11:05:12
+Packet loss,581,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:05:12
+Packet loss,582,1,EXP-DEVICE-01,upload,mixed,2,1,,11,0,[],2026-12-07 11:05:14
+Packet loss,583,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:05:14
+Packet loss,584,1,EXP-DEVICE-01,upload,mixed,2,1,,14,0,[],2026-12-07 11:05:15
+Packet loss,585,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:05:16
+Packet loss,586,1,EXP-DEVICE-01,upload,mixed,2,1,,16,0,[],2026-12-07 11:05:16
+Packet loss,587,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:05:17
+Packet loss,588,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 11:05:18
+Packet loss,589,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 11:05:18
+Packet loss,590,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 11:05:19
+Packet loss,591,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:05:19
+Packet loss,592,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 11:05:20
+Packet loss,593,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 11:05:20
+Packet loss,594,1,EXP-DEVICE-01,upload,mixed,2,1,,14,0,[],2026-12-07 11:05:21
+Packet loss,595,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:05:21
+Packet loss,596,1,EXP-DEVICE-01,upload,mixed,2,1,,12,0,[],2026-12-07 11:05:22
+Packet loss,597,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 11:05:23
+Packet loss,598,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 11:05:24
+Packet loss,599,1,EXP-DEVICE-01,download,mixed,0,1,,13,0,,2026-12-07 11:05:25
+Packet loss,600,1,EXP-DEVICE-01,upload,mixed,2,1,,18,0,[],2026-12-07 11:05:25
+Packet loss,601,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:05:26
+Packet loss,602,1,EXP-DEVICE-01,upload,mixed,2,1,,17,0,[],2026-12-07 11:05:27
+Packet loss,603,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:05:27
+Packet loss,604,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 11:05:28
+Packet loss,605,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:05:29
+Packet loss,606,1,EXP-DEVICE-01,upload,mixed,2,1,,12,0,[],2026-12-07 11:05:29
+Packet loss,607,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:05:30
+Packet loss,608,1,EXP-DEVICE-01,upload,mixed,2,1,,12,0,[],2026-12-07 11:05:30
+Packet loss,609,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:05:30
+Packet loss,610,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 11:05:31
+Packet loss,611,1,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 11:05:32
+Packet loss,612,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 11:05:33
+Packet loss,613,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:05:33
+Packet loss,614,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 11:05:34
+Packet loss,615,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 11:05:34
+Packet loss,616,1,EXP-DEVICE-01,upload,mixed,2,1,,14,0,[],2026-12-07 11:05:34
+Packet loss,617,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:05:35
+Packet loss,618,1,EXP-DEVICE-01,upload,mixed,2,1,,15,0,[],2026-12-07 11:05:35
+Packet loss,619,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:05:36
+Packet loss,620,1,EXP-DEVICE-01,upload,mixed,2,1,,11,0,[],2026-12-07 11:05:38
+Packet loss,621,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:05:39
+Packet loss,622,1,EXP-DEVICE-01,upload,mixed,2,1,,15,0,[],2026-12-07 11:05:39
+Packet loss,623,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:05:40
+Packet loss,624,1,EXP-DEVICE-01,upload,mixed,2,1,,19,0,[],2026-12-07 11:05:40
+Packet loss,625,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:05:42
+Packet loss,626,1,EXP-DEVICE-01,upload,mixed,2,1,,18,0,[],2026-12-07 11:05:42
+Packet loss,627,1,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 11:05:42
+Packet loss,628,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 11:05:43
+Packet loss,629,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:05:44
+Packet loss,630,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 11:05:45
+Packet loss,631,1,EXP-DEVICE-01,download,mixed,0,1,,13,0,,2026-12-07 11:05:46
+Packet loss,632,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:05:47
+Packet loss,633,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:05:48
+Packet loss,634,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:05:49
+Packet loss,635,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:05:50
+Packet loss,636,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:05:50
+Packet loss,637,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:05:51
+Packet loss,638,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:05:52
+Packet loss,639,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:05:52
+Packet loss,640,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:05:53
+Packet loss,641,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:05:53
+Packet loss,642,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:05:53
+Packet loss,643,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:05:53
+Packet loss,644,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:05:54
+Packet loss,645,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:05:54
+Packet loss,646,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:05:54
+Packet loss,647,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:05:55
+Packet loss,648,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:05:55
+Packet loss,649,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:05:55
+Packet loss,650,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:05:57
+Packet loss,651,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:05:57
+Packet loss,652,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:05:58
+Packet loss,653,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:06:00
+Packet loss,654,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:06:00
+Packet loss,655,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:06:00
+Packet loss,656,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:06:01
+Packet loss,657,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:06:01
+Packet loss,658,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:06:01
+Packet loss,659,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:06:02
+Packet loss,660,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:06:03
+Packet loss,661,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:06:05
+Packet loss,662,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:06:06
+Packet loss,663,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:06:06
+Packet loss,664,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:06:08
+Packet loss,665,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:06:08
+Packet loss,666,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:06:10
+Packet loss,667,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:06:10
+Packet loss,668,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:06:11
+Packet loss,669,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:06:13
+Packet loss,670,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:06:13
+Packet loss,671,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:06:14
+Packet loss,672,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:06:14
+Packet loss,673,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:06:15
+Packet loss,674,1,EXP-DEVICE-01,upload,mixed,1,1,,13,0,[],2026-12-07 11:06:15
+Packet loss,675,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:06:15
+Packet loss,676,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:06:16
+Packet loss,677,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:06:17
+Packet loss,678,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:06:17
+Packet loss,679,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:06:18
+Packet loss,680,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:06:18
+Packet loss,681,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:06:19
+Packet loss,682,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:06:21
+Packet loss,683,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:06:21
+Packet loss,684,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:06:22
+Packet loss,685,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:06:22
+Packet loss,686,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:06:22
+Packet loss,687,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:06:24
+Packet loss,688,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:06:24
+Packet loss,689,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:06:26
+Packet loss,690,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:06:27
+Packet loss,691,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:06:29
+Packet loss,692,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:06:30
+Packet loss,693,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:06:30
+Packet loss,694,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:06:31
+Packet loss,695,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:06:31
+Packet loss,696,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:06:32
+Packet loss,697,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:06:34
+Packet loss,698,1,EXP-DEVICE-01,upload,mixed,1,1,,16,0,[],2026-12-07 11:06:34
+Packet loss,699,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:06:35
+Packet loss,700,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:06:35
+Packet loss,701,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:06:36
+Packet loss,702,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:06:36
+Packet loss,703,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:06:38
+Packet loss,704,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:06:38
+Packet loss,705,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:06:43
+Packet loss,706,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:06:43
+Packet loss,707,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:06:44
+Packet loss,708,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:06:46
+Packet loss,709,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:06:46
+Packet loss,710,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:06:46
+Packet loss,711,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:06:46
+Packet loss,712,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:06:47
+Packet loss,713,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:06:48
+Packet loss,714,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:06:48
+Packet loss,715,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:06:48
+Packet loss,716,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:06:49
+Packet loss,717,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:06:50
+Packet loss,718,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:06:51
+Packet loss,719,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:06:51
+Packet loss,720,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:06:53
+Packet loss,721,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:06:54
+Packet loss,722,1,EXP-DEVICE-01,upload,mixed,1,1,,17,0,[],2026-12-07 11:06:54
+Packet loss,723,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:06:55
+Packet loss,724,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:06:55
+Packet loss,725,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:06:59
+Packet loss,726,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:06:59
+Packet loss,727,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:06:59
+Packet loss,728,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:07:00
+Packet loss,729,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:07:00
+Packet loss,730,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:07:00
+Packet loss,731,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:07:01
+Packet loss,732,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:07:02
+Packet loss,733,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:07:02
+Packet loss,734,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:07:02
+Packet loss,735,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:07:03
+Packet loss,736,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:07:03
+Packet loss,737,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:07:05
+Packet loss,738,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:07:05
+Packet loss,739,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:07:05
+Packet loss,740,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:07:07
+Packet loss,741,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:07:07
+Packet loss,742,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:07:08
+Packet loss,743,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:07:09
+Packet loss,744,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:07:09
+Packet loss,745,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:07:09
+Packet loss,746,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:07:09
+Packet loss,747,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:07:10
+Packet loss,748,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:07:11
+Packet loss,749,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:07:11
+Packet loss,750,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:07:11
+Packet loss,751,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:07:12
+Packet loss,752,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 11:07:12
+Packet loss,753,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:07:12
+Packet loss,754,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:07:13
+Packet loss,755,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 11:07:13
+Packet loss,756,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:07:13
+Packet loss,757,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:07:14
+Packet loss,758,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 11:07:14
+Packet loss,759,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:07:15
+Packet loss,760,1,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 11:07:17
+Packet loss,761,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 11:07:18
+Packet loss,762,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:07:18
+Packet loss,763,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:07:19
+Packet loss,764,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 11:07:21
+Packet loss,765,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:07:22
+Packet loss,766,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:07:23
+Packet loss,767,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 11:07:24
+Packet loss,768,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:07:25
+Packet loss,769,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:07:25
+Packet loss,770,1,EXP-DEVICE-01,upload,mixed,3,1,,19,0,[],2026-12-07 11:07:25
+Packet loss,771,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:07:27
+Packet loss,772,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:07:28
+Packet loss,773,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 11:07:28
+Packet loss,774,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:07:29
+Packet loss,775,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:07:29
+Packet loss,776,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 11:07:29
+Packet loss,777,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:07:30
+Packet loss,778,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:07:30
+Packet loss,779,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 11:07:31
+Packet loss,780,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:07:31
+Packet loss,781,1,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 11:07:31
+Packet loss,782,1,EXP-DEVICE-01,upload,mixed,3,1,,22,0,[],2026-12-07 11:07:33
+Packet loss,783,1,EXP-DEVICE-01,upload,mixed,3,1,,5,0,[],2026-12-07 11:07:34
+Packet loss,784,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:07:39
+Packet loss,785,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 11:07:39
+Packet loss,786,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:07:40
+Packet loss,787,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:07:41
+Packet loss,788,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 11:07:41
+Packet loss,789,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:07:42
+Packet loss,790,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:07:45
+Packet loss,791,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 11:07:46
+Packet loss,792,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:07:47
+Packet loss,793,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:07:48
+Packet loss,794,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 11:07:48
+Packet loss,795,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:07:48
+Packet loss,796,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:07:49
+Packet loss,797,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 11:07:49
+Packet loss,798,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:07:50
+Packet loss,799,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:07:50
+Packet loss,800,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 11:07:51
+Packet loss,801,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:07:51
+Packet loss,802,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:07:52
+Packet loss,803,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 11:07:52
+Packet loss,804,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:07:54
+Packet loss,805,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:07:54
+Packet loss,806,1,EXP-DEVICE-01,upload,mixed,3,1,,28,0,[],2026-12-07 11:07:54
+Packet loss,807,1,EXP-DEVICE-01,upload,mixed,3,1,,6,0,[],2026-12-07 11:07:55
+Packet loss,808,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 11:07:55
+Packet loss,809,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 11:07:57
+Packet loss,810,1,EXP-DEVICE-01,upload,mixed,3,1,,6,0,[],2026-12-07 11:07:58
+Packet loss,811,1,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 11:07:59
+Packet loss,812,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 11:08:00
+Packet loss,813,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:08:03
+Packet loss,814,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:08:04
+Packet loss,815,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 11:08:04
+Packet loss,816,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:08:04
+Packet loss,817,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:08:07
+Packet loss,818,1,EXP-DEVICE-01,upload,mixed,3,1,,24,0,[],2026-12-07 11:08:08
+Packet loss,819,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:08:09
+Packet loss,820,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:08:09
+Packet loss,821,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 11:08:11
+Packet loss,822,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:08:12
+Packet loss,823,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:08:13
+Packet loss,824,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 11:08:13
+Packet loss,825,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:08:14
+Packet loss,826,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:08:14
+Packet loss,827,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 11:08:15
+Packet loss,828,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:08:16
+Packet loss,829,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:08:16
+Packet loss,830,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 11:08:16
+Packet loss,831,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:08:17
+Packet loss,832,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:08:18
+Packet loss,833,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 11:08:19
+Packet loss,834,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:08:19
+Packet loss,835,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:08:20
+Packet loss,836,1,EXP-DEVICE-01,upload,mixed,3,1,,19,0,[],2026-12-07 11:08:20
+Packet loss,837,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:08:21
+Packet loss,838,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:08:22
+Packet loss,839,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 11:08:22
+Packet loss,840,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:08:23
+Packet loss,841,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:08:23
+Packet loss,842,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:08:25
+Packet loss,843,2,EXP-DEVICE-01,download,mixed,0,1,,11,0,,2026-12-07 11:08:25
+Packet loss,844,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:08:26
+Packet loss,845,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:08:26
+Packet loss,846,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:08:27
+Packet loss,847,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:08:27
+Packet loss,848,2,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:08:27
+Packet loss,849,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:08:28
+Packet loss,850,2,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:08:28
+Packet loss,851,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:08:30
+Packet loss,852,2,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:08:30
+Packet loss,853,2,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 11:08:32
+Packet loss,854,2,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:08:32
+Packet loss,855,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:08:34
+Packet loss,856,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:08:35
+Packet loss,857,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:08:36
+Packet loss,858,2,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:08:36
+Packet loss,859,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:08:37
+Packet loss,860,2,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:08:37
+Packet loss,861,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:08:38
+Packet loss,862,2,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:08:41
+Packet loss,863,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:08:41
+Packet loss,864,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:08:42
+Packet loss,865,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:08:42
+Packet loss,866,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:08:44
+Packet loss,867,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:08:44
+Packet loss,868,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:08:45
+Packet loss,869,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:08:45
+Packet loss,870,2,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:08:45
+Packet loss,871,2,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:08:46
+Packet loss,872,2,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:08:46
+Packet loss,873,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:08:47
+Packet loss,874,2,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:08:47
+Packet loss,875,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:08:47
+Packet loss,876,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:08:48
+Packet loss,877,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:08:48
+Packet loss,878,2,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:08:48
+Packet loss,879,2,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:08:49
+Packet loss,880,2,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:08:49
+Packet loss,881,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:08:51
+Packet loss,882,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:08:52
+Packet loss,883,2,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:08:56
+Packet loss,884,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:08:58
+Packet loss,885,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:09:01
+Packet loss,886,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:09:02
+Packet loss,887,2,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:09:02
+Packet loss,888,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:09:06
+Packet loss,889,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:09:06
+Packet loss,890,2,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:09:07
+Packet loss,891,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:09:07
+Packet loss,892,2,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:09:07
+Packet loss,893,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:09:08
+Packet loss,894,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:09:09
+Packet loss,895,2,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:09:09
+Packet loss,896,2,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:09:09
+Packet loss,897,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:09:10
+Packet loss,898,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:09:11
+Packet loss,899,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:09:11
+Packet loss,900,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:09:13
+Packet loss,901,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:09:16
+Packet loss,902,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:09:18
+Packet loss,903,1,EXP-DEVICE-01,download,mixed,570,1,,17,0,,2026-12-07 11:09:18
+Packet loss,904,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:09:19
+Packet loss,905,1,EXP-DEVICE-01,download,mixed,570,1,,17,0,,2026-12-07 11:09:19
+Packet loss,906,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:09:21
+Packet loss,907,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 11:09:22
+Packet loss,908,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:09:22
+Packet loss,909,1,EXP-DEVICE-01,download,mixed,570,1,,15,0,,2026-12-07 11:09:24
+Packet loss,910,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:09:24
+Packet loss,911,1,EXP-DEVICE-01,download,mixed,570,1,,15,0,,2026-12-07 11:09:26
+Packet loss,912,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:09:26
+Packet loss,913,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 11:09:27
+Packet loss,914,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:09:27
+Packet loss,915,1,EXP-DEVICE-01,download,mixed,570,1,,15,0,,2026-12-07 11:09:27
+Packet loss,916,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:09:29
+Packet loss,917,1,EXP-DEVICE-01,download,mixed,570,1,,24,0,,2026-12-07 11:09:29
+Packet loss,918,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:09:30
+Packet loss,919,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 11:09:31
+Packet loss,920,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:09:32
+Packet loss,921,1,EXP-DEVICE-01,download,mixed,570,1,,15,0,,2026-12-07 11:09:33
+Packet loss,922,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:09:34
+Packet loss,923,1,EXP-DEVICE-01,download,mixed,570,1,,15,0,,2026-12-07 11:09:35
+Packet loss,924,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:09:39
+Packet loss,925,1,EXP-DEVICE-01,download,mixed,570,1,,21,0,,2026-12-07 11:09:42
+Packet loss,926,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:09:43
+Packet loss,927,1,EXP-DEVICE-01,download,mixed,570,1,,20,0,,2026-12-07 11:09:44
+Packet loss,928,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:09:45
+Packet loss,929,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 11:09:45
+Packet loss,930,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:09:46
+Packet loss,931,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 11:09:46
+Packet loss,932,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:09:59
+Packet loss,933,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 11:10:01
+Packet loss,934,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:10:02
+Packet loss,935,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 11:10:03
+Packet loss,936,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:10:04
+Packet loss,937,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 11:10:04
+Packet loss,938,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:10:06
+Packet loss,939,1,EXP-DEVICE-01,download,mixed,570,1,,15,0,,2026-12-07 11:10:06
+Packet loss,940,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:10:07
+Packet loss,941,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 11:10:07
+Packet loss,942,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:10:08
+Packet loss,943,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 11:10:09
+Packet loss,944,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:10:10
+Packet loss,945,1,EXP-DEVICE-01,download,mixed,570,1,,15,0,,2026-12-07 11:10:10
+Packet loss,946,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:10:12
+Packet loss,947,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 11:10:12
+Packet loss,948,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:10:14
+Packet loss,949,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 11:10:14
+Packet loss,950,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:10:15
+Packet loss,951,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 11:10:15
+Packet loss,952,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:10:22
+Packet loss,953,1,EXP-DEVICE-01,download,mixed,570,1,,15,0,,2026-12-07 11:10:22
+Packet loss,954,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:10:24
+Packet loss,955,1,EXP-DEVICE-01,download,mixed,570,1,,15,0,,2026-12-07 11:10:25
+Packet loss,956,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:10:26
+Packet loss,957,1,EXP-DEVICE-01,download,mixed,570,1,,15,0,,2026-12-07 11:10:26
+Packet loss,958,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:10:30
+Packet loss,959,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 11:10:30
+Packet loss,960,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:10:34
+Packet loss,961,1,EXP-DEVICE-01,download,mixed,570,1,,15,0,,2026-12-07 11:10:34

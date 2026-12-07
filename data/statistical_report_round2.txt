@@ -1,0 +1,98 @@
+============================================================================================
+1. SUMMARY BY NETWORK CONDITION (source: results.csv, n=1650, k=5)
+============================================================================================
+Condition                    Pass [95% Wilson CI]     Dur Mean±SD    Dur Med(IQR)  NetRetry M±SD  NetRetry Med(IQR)    Req
+Normal                       330/330 [98.8,100.0]         860±283        781(361)      0.00±0.00           0.0(0.0)   2.91
+High latency                 330/330 [98.8,100.0]        2291±605      2326(1293)      0.00±0.00           0.0(0.0)   2.91
+Packet loss                  330/330 [98.8,100.0]       2269±1660      1921(1825)      0.00±0.00           0.0(0.0)   2.91
+Connection reset             330/330 [98.8,100.0]      12706±3689     12640(7662)     11.64±3.17          12.0(8.0)   0.00
+Repeated disconnection       330/330 [98.8,100.0]       5335±2087      5546(5198)      1.91±0.79           2.0(2.0)   2.91
+
+OVERALL CORRECTNESS: 1650/1650 = 100.00% (95% Wilson CI [99.77%, 100.00%])
+
+--- Separate Retry Breakdown (Network Retries vs Failed Attempts vs S3 Dependency Retry) ---
+  Normal                  : network_retry=0.00±0.00 (vals=[0]) | failed_attempts=0.00±0.00 (vals=[0]) | S3 dependency_retry=1.00
+  High latency            : network_retry=0.00±0.00 (vals=[0]) | failed_attempts=0.00±0.00 (vals=[0]) | S3 dependency_retry=1.00
+  Packet loss             : network_retry=0.00±0.00 (vals=[0]) | failed_attempts=0.00±0.00 (vals=[0]) | S3 dependency_retry=1.00
+  Connection reset        : network_retry=11.64±3.17 (vals=[8, 12, 16]) | failed_attempts=14.55±3.97 (vals=[10, 15, 20]) | S3 dependency_retry=1.00
+  Repeated disconnection  : network_retry=1.91±0.79 (vals=[1, 2, 3]) | failed_attempts=1.91±0.79 (vals=[1, 2, 3]) | S3 dependency_retry=1.00
+
+============================================================================================
+2. PASS RATE BY SCENARIO & S10 PAYLOAD ISOLATION CHECK
+============================================================================================
+  S0   (I1,I9,I11 ):  150/150  = 100.00%
+  S1   (I2        ):  150/150  = 100.00%
+  S2   (I3        ):  150/150  = 100.00%
+  S3   (I1,I9     ):  150/150  = 100.00%
+  S4   (I6        ):  150/150  = 100.00%
+  S5   (I5        ):  150/150  = 100.00%
+  S6   (I4        ):  150/150  = 100.00%
+  S7   (I7        ):  150/150  = 100.00%
+  S8   (I11       ):  150/150  = 100.00%
+  S9   (I8        ):  150/150  = 100.00%
+  S10  (I10       ):  150/150  = 100.00%
+
+  Zero invariant violations across all executed cells.
+
+--- S10 Payload Isolation Across Conditions (KB = bytes / 1024) ---
+  Normal                  : dur=  754.8±  88.8 ms | payload= 339.8 KB (min= 338.8, max= 340.7 KB) | in_band=30/30 | post_rec=30/30
+  High latency            : dur= 1791.2±  46.0 ms | payload= 339.8 KB (min= 338.8, max= 340.7 KB) | in_band=30/30 | post_rec=30/30
+  Packet loss             : dur= 2469.0±2316.2 ms | payload= 339.8 KB (min= 338.8, max= 340.7 KB) | in_band=30/30 | post_rec=30/30
+  Connection reset        : dur= 9236.2± 170.2 ms | payload=   0.4 KB (min=   0.4, max=   0.4 KB) | in_band=0/30 | post_rec=30/30
+  Repeated disconnection  : dur= 3069.9±  27.3 ms | payload= 339.8 KB (min= 338.8, max= 340.7 KB) | in_band=30/30 | post_rec=30/30
+
+============================================================================================
+3. ASSUMPTION CHECKS (Shapiro-Wilk Normality & Median-Centered Levene)
+============================================================================================
+  Shapiro-Wilk Normal                  : W=0.8825, p=3.29e-15
+  Shapiro-Wilk High latency            : W=0.9012, p=7.70e-14
+  Shapiro-Wilk Packet loss             : W=0.8073, p=1.63e-19
+  Shapiro-Wilk Connection reset        : W=0.8991, p=5.28e-14
+  Shapiro-Wilk Repeated disconnection  : W=0.8149, p=3.85e-19
+  Levene (median-centered)     : W=264.06, p=2.22e-175
+
+============================================================================================
+4. KRUSKAL-WALLIS OMNIBUS & BONFERRONI MANN-WHITNEY POST-HOC
+============================================================================================
+
+  [Duration (ms)] H(4) = 1344.94, p = 6.00e-290, epsilon^2 = 0.8152
+    Normal                 vs High latency          : p_adj=1.37e-105, delta=-0.99 (large)
+    Normal                 vs Packet loss           : p_adj=1.96e-55, delta=-0.71 (large)
+    Normal                 vs Connection reset      : p_adj=1.69e-108, delta=-1.00 (large)
+    Normal                 vs Repeated disconnection: p_adj=1.67e-108, delta=-1.00 (large)
+    High latency           vs Packet loss           : p_adj=8.12e-05, delta=+0.20 (small)
+    High latency           vs Connection reset      : p_adj=1.70e-108, delta=-1.00 (large)
+    High latency           vs Repeated disconnection: p_adj=8.57e-74, delta=-0.82 (large)
+    Packet loss            vs Connection reset      : p_adj=3.83e-106, delta=-0.99 (large)
+    Packet loss            vs Repeated disconnection: p_adj=3.97e-67, delta=-0.78 (large)
+    Connection reset       vs Repeated disconnection: p_adj=5.23e-100, delta=+0.96 (large)
+
+  [Strict Network Retries] H(4) = 1619.20, p = 0.00e+00, epsilon^2 = 0.9819
+    Normal                 vs High latency          : p_adj=1.00e+00, delta=+0.00 (negligible)
+    Normal                 vs Packet loss           : p_adj=1.00e+00, delta=+0.00 (negligible)
+    Normal                 vs Connection reset      : p_adj=6.19e-126, delta=-1.00 (large)
+    Normal                 vs Repeated disconnection: p_adj=6.19e-126, delta=-1.00 (large)
+    High latency           vs Packet loss           : p_adj=1.00e+00, delta=+0.00 (negligible)
+    High latency           vs Connection reset      : p_adj=6.19e-126, delta=-1.00 (large)
+    High latency           vs Repeated disconnection: p_adj=6.19e-126, delta=-1.00 (large)
+    Packet loss            vs Connection reset      : p_adj=6.19e-126, delta=-1.00 (large)
+    Packet loss            vs Repeated disconnection: p_adj=6.19e-126, delta=-1.00 (large)
+    Connection reset       vs Repeated disconnection: p_adj=1.01e-111, delta=+1.00 (large)
+
+============================================================================================
+5. PARTIAL DOMAIN-LOGIC ABLATION BASELINE COMPARISON (Normal Condition)
+============================================================================================
+  Scenario   Invariants   Server-Win (Normal)    Ablation Baseline   
+  S0         I1,I9,I11    30/30                  30/30               
+  S1         I2           30/30                  30/30               
+  S2         I3           30/30                  30/30               
+  S3         I1,I9        30/30                  30/30               
+  S4         I6           30/30                  30/30               
+  S5         I5           30/30                  0/30                
+  S6         I4           30/30                  0/30                
+  S7         I7           30/30                  0/30                
+  S8         I11          30/30                  30/30               
+  S9         I8           30/30                  30/30               
+  S10        I10          30/30                  30/30               
+
+  Ablation baseline failed exactly on: S5, S6, S7

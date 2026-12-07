@@ -1,0 +1,961 @@
+condition,id,user_id,device_id,sync_type,entity_type,records_count,success,error_message,duration_ms,conflict_skipped_count,conflict_uuids,created_at
+High latency,2,1,EXP-DEVICE-01,upload,mixed,3,1,,20,0,[],2026-12-07 08:10:28
+High latency,3,1,EXP-DEVICE-01,download,mixed,3,1,,8,0,,2026-12-07 08:10:29
+High latency,4,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 08:10:30
+High latency,5,1,EXP-DEVICE-01,download,mixed,6,1,,8,0,,2026-12-07 08:10:30
+High latency,6,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 08:10:32
+High latency,7,1,EXP-DEVICE-01,download,mixed,9,1,,9,0,,2026-12-07 08:10:32
+High latency,8,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 08:10:33
+High latency,9,1,EXP-DEVICE-01,download,mixed,12,1,,9,0,,2026-12-07 08:10:34
+High latency,10,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 08:10:35
+High latency,11,1,EXP-DEVICE-01,download,mixed,12,1,,8,0,,2026-12-07 08:10:36
+High latency,12,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 08:10:37
+High latency,13,1,EXP-DEVICE-01,download,mixed,9,1,,9,0,,2026-12-07 08:10:38
+High latency,14,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 08:10:38
+High latency,15,1,EXP-DEVICE-01,download,mixed,12,1,,9,0,,2026-12-07 08:10:39
+High latency,16,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 08:10:40
+High latency,17,1,EXP-DEVICE-01,download,mixed,12,1,,8,0,,2026-12-07 08:10:41
+High latency,18,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 08:10:42
+High latency,19,1,EXP-DEVICE-01,download,mixed,12,1,,8,0,,2026-12-07 08:10:43
+High latency,20,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 08:10:44
+High latency,21,1,EXP-DEVICE-01,download,mixed,12,1,,9,0,,2026-12-07 08:10:44
+High latency,22,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 08:10:45
+High latency,23,1,EXP-DEVICE-01,download,mixed,12,1,,8,0,,2026-12-07 08:10:46
+High latency,24,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 08:10:47
+High latency,25,1,EXP-DEVICE-01,download,mixed,12,1,,8,0,,2026-12-07 08:10:48
+High latency,26,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 08:10:49
+High latency,27,1,EXP-DEVICE-01,download,mixed,12,1,,8,0,,2026-12-07 08:10:50
+High latency,28,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 08:10:51
+High latency,29,1,EXP-DEVICE-01,download,mixed,12,1,,8,0,,2026-12-07 08:10:51
+High latency,30,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 08:10:52
+High latency,31,1,EXP-DEVICE-01,download,mixed,12,1,,9,0,,2026-12-07 08:10:53
+High latency,32,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 08:10:54
+High latency,33,1,EXP-DEVICE-01,download,mixed,12,1,,8,0,,2026-12-07 08:10:55
+High latency,34,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 08:10:56
+High latency,35,1,EXP-DEVICE-01,download,mixed,12,1,,8,0,,2026-12-07 08:10:57
+High latency,36,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 08:10:58
+High latency,37,1,EXP-DEVICE-01,download,mixed,12,1,,8,0,,2026-12-07 08:10:59
+High latency,38,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 08:11:00
+High latency,39,1,EXP-DEVICE-01,download,mixed,12,1,,8,0,,2026-12-07 08:11:00
+High latency,40,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 08:11:01
+High latency,41,1,EXP-DEVICE-01,download,mixed,12,1,,8,0,,2026-12-07 08:11:02
+High latency,42,1,EXP-DEVICE-01,upload,mixed,3,1,,20,0,[],2026-12-07 08:11:03
+High latency,43,1,EXP-DEVICE-01,download,mixed,12,1,,8,0,,2026-12-07 08:11:04
+High latency,44,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 08:11:05
+High latency,45,1,EXP-DEVICE-01,download,mixed,12,1,,14,0,,2026-12-07 08:11:06
+High latency,46,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 08:11:07
+High latency,47,1,EXP-DEVICE-01,download,mixed,12,1,,8,0,,2026-12-07 08:11:07
+High latency,48,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 08:11:08
+High latency,49,1,EXP-DEVICE-01,download,mixed,12,1,,8,0,,2026-12-07 08:11:09
+High latency,50,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 08:11:10
+High latency,51,1,EXP-DEVICE-01,download,mixed,12,1,,8,0,,2026-12-07 08:11:11
+High latency,52,1,EXP-DEVICE-01,upload,mixed,3,1,,23,0,[],2026-12-07 08:11:12
+High latency,53,1,EXP-DEVICE-01,download,mixed,12,1,,8,0,,2026-12-07 08:11:13
+High latency,54,1,EXP-DEVICE-01,upload,mixed,3,1,,19,0,[],2026-12-07 08:11:13
+High latency,55,1,EXP-DEVICE-01,download,mixed,12,1,,8,0,,2026-12-07 08:11:14
+High latency,56,1,EXP-DEVICE-01,upload,mixed,3,1,,22,0,[],2026-12-07 08:11:15
+High latency,57,1,EXP-DEVICE-01,download,mixed,12,1,,11,0,,2026-12-07 08:11:16
+High latency,58,1,EXP-DEVICE-01,upload,mixed,3,1,,22,0,[],2026-12-07 08:11:17
+High latency,59,1,EXP-DEVICE-01,download,mixed,12,1,,8,0,,2026-12-07 08:11:18
+High latency,60,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 08:11:19
+High latency,61,1,EXP-DEVICE-01,download,mixed,9,1,,8,0,,2026-12-07 08:11:20
+High latency,62,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:11:21
+High latency,63,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""42d77b07-9865-47ee-9b4d-b5614468957b"", ""retriable"": false}]}",2026-12-07 08:11:21
+High latency,64,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:11:22
+High latency,65,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:11:23
+High latency,66,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""c0933fde-c7fa-4fdb-874a-2f2206402bed"", ""retriable"": false}]}",2026-12-07 08:11:24
+High latency,67,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:11:25
+High latency,68,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:11:26
+High latency,69,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""d7ab5386-9cb7-4847-8237-e783cbe85e2d"", ""retriable"": false}]}",2026-12-07 08:11:27
+High latency,70,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:11:27
+High latency,71,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:11:28
+High latency,72,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""10b61a14-cfdd-4fc5-b885-aa7298993c0f"", ""retriable"": false}]}",2026-12-07 08:11:29
+High latency,73,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 08:11:30
+High latency,74,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:11:31
+High latency,75,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""edad4074-7de0-4aa2-85b6-80a34ac1d9d3"", ""retriable"": false}]}",2026-12-07 08:11:32
+High latency,76,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:11:32
+High latency,77,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:11:33
+High latency,78,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""34be34a3-e63a-42b8-a261-8f3aeb539793"", ""retriable"": false}]}",2026-12-07 08:11:34
+High latency,79,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:11:35
+High latency,80,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 08:11:35
+High latency,81,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""dd1e2fe0-d07f-4c30-8285-b746dd65cd7d"", ""retriable"": false}]}",2026-12-07 08:11:36
+High latency,82,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:11:37
+High latency,83,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:11:38
+High latency,84,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""b682b218-36bf-41aa-b6ea-451b6028e218"", ""retriable"": false}]}",2026-12-07 08:11:39
+High latency,85,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:11:39
+High latency,86,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:11:40
+High latency,87,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""0d59dffe-f719-4b95-bc32-c6b4428d51b7"", ""retriable"": false}]}",2026-12-07 08:11:41
+High latency,88,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:11:42
+High latency,89,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:11:43
+High latency,90,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""8a2ea877-3b7e-4688-97be-6b4ae0c4d480"", ""retriable"": false}]}",2026-12-07 08:11:44
+High latency,91,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:11:44
+High latency,92,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:11:45
+High latency,93,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""4c056073-21a0-4f3b-aad9-f259039eaae8"", ""retriable"": false}]}",2026-12-07 08:11:46
+High latency,94,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:11:47
+High latency,95,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:11:48
+High latency,96,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""af2daf36-f95c-47b7-b7dc-33da960e19db"", ""retriable"": false}]}",2026-12-07 08:11:48
+High latency,97,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:11:49
+High latency,98,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:11:50
+High latency,99,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""2f710d0a-a85e-46b7-a6c5-0a91f006a8e7"", ""retriable"": false}]}",2026-12-07 08:11:51
+High latency,100,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:11:51
+High latency,101,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:11:52
+High latency,102,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""60e27399-da73-4afe-bc08-1b398a509d1e"", ""retriable"": false}]}",2026-12-07 08:11:53
+High latency,103,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:11:54
+High latency,104,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:11:55
+High latency,105,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""ae378e40-efcd-42e9-85af-185a93f5bbad"", ""retriable"": false}]}",2026-12-07 08:11:56
+High latency,106,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:11:56
+High latency,107,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:11:57
+High latency,108,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""33f49322-9cf3-4292-98d4-6143f024efac"", ""retriable"": false}]}",2026-12-07 08:11:58
+High latency,109,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:11:59
+High latency,110,1,EXP-DEVICE-01,upload,mixed,1,1,,14,0,[],2026-12-07 08:12:00
+High latency,111,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""40a439f0-4371-4afb-9a1a-b770a363fc85"", ""retriable"": false}]}",2026-12-07 08:12:01
+High latency,112,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:12:02
+High latency,113,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:12:03
+High latency,114,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""abf5518e-7e6f-4458-919b-ecb902530268"", ""retriable"": false}]}",2026-12-07 08:12:03
+High latency,115,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:12:04
+High latency,116,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:12:05
+High latency,117,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""87bf9b87-1999-4645-9217-ce54a22f58b1"", ""retriable"": false}]}",2026-12-07 08:12:06
+High latency,118,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:12:07
+High latency,119,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:12:08
+High latency,120,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""96e01351-2d39-4704-8e98-1e5f1a583211"", ""retriable"": false}]}",2026-12-07 08:12:09
+High latency,121,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:12:09
+High latency,122,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:12:10
+High latency,123,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""72ea4cd5-bb5b-48ba-8886-bd65ddff6302"", ""retriable"": false}]}",2026-12-07 08:12:11
+High latency,124,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:12:12
+High latency,125,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:12:13
+High latency,126,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""4e963678-984a-4fd4-be60-c834d1d0fb77"", ""retriable"": false}]}",2026-12-07 08:12:14
+High latency,127,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:12:14
+High latency,128,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:12:15
+High latency,129,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""e8d5a34b-d7f3-4b93-9091-a6dd238c2c3a"", ""retriable"": false}]}",2026-12-07 08:12:16
+High latency,130,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:12:17
+High latency,131,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:12:18
+High latency,132,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""02dc4a6e-9676-4f61-bf9d-ce08fbe39817"", ""retriable"": false}]}",2026-12-07 08:12:19
+High latency,133,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:12:20
+High latency,134,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:12:21
+High latency,135,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""70df8cb7-6bac-46e2-b85e-629fa2e85307"", ""retriable"": false}]}",2026-12-07 08:12:21
+High latency,136,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:12:22
+High latency,137,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 08:12:23
+High latency,138,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""5decbdf0-2952-416a-8647-fa887fd8fea8"", ""retriable"": false}]}",2026-12-07 08:12:24
+High latency,139,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:12:24
+High latency,140,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:12:25
+High latency,141,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""4bcfbdd8-0ebd-49fe-9398-ccc845fe9d11"", ""retriable"": false}]}",2026-12-07 08:12:26
+High latency,142,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:12:27
+High latency,143,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:12:28
+High latency,144,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""964330b0-92fd-433e-aaed-cd18c288a26c"", ""retriable"": false}]}",2026-12-07 08:12:29
+High latency,145,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:12:30
+High latency,146,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:12:31
+High latency,147,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""2a934d09-00d5-4c4f-9eae-23c70fd9e695"", ""retriable"": false}]}",2026-12-07 08:12:31
+High latency,148,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:12:32
+High latency,149,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:12:33
+High latency,150,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""ffw_declarations"": [{""uuid"": ""d1d63904-1fae-4b05-92ab-3ea7350dcb6a"", ""retriable"": false}]}",2026-12-07 08:12:34
+High latency,151,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:12:35
+High latency,152,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:12:35
+High latency,153,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:12:36
+High latency,154,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""7002ec5a-b1fc-46d5-90cf-bbd56e44644e"", ""retriable"": false}]}",2026-12-07 08:12:37
+High latency,155,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:12:38
+High latency,156,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 08:12:39
+High latency,157,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:12:40
+High latency,158,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""f0ed7d3d-d63f-42fc-b773-3bed815a984a"", ""retriable"": false}]}",2026-12-07 08:12:40
+High latency,159,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:12:41
+High latency,160,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:12:42
+High latency,161,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 08:12:43
+High latency,162,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""91a4de53-872a-4025-a15d-d5a02bde18d3"", ""retriable"": false}]}",2026-12-07 08:12:44
+High latency,163,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:12:45
+High latency,164,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:12:46
+High latency,165,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 08:12:46
+High latency,166,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""0335ac60-1064-4859-9b2f-de94ee0edb59"", ""retriable"": false}]}",2026-12-07 08:12:47
+High latency,167,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:12:48
+High latency,168,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:12:49
+High latency,169,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:12:50
+High latency,170,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""8ac37373-3379-440b-ba83-213ef55a09d1"", ""retriable"": false}]}",2026-12-07 08:12:50
+High latency,171,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:12:51
+High latency,172,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:12:52
+High latency,173,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 08:12:53
+High latency,174,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""913438ff-d8e0-4cd9-91b7-7fde8282eaf6"", ""retriable"": false}]}",2026-12-07 08:12:54
+High latency,175,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:12:55
+High latency,176,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:12:55
+High latency,177,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:12:56
+High latency,178,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""021f6f7b-8e9f-4466-aa2e-d5a5a2e0102e"", ""retriable"": false}]}",2026-12-07 08:12:57
+High latency,179,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:12:58
+High latency,180,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:12:59
+High latency,181,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:13:00
+High latency,182,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""060e40ed-011e-4673-9c74-d84dd3e41775"", ""retriable"": false}]}",2026-12-07 08:13:00
+High latency,183,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:13:01
+High latency,184,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:13:02
+High latency,185,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:13:03
+High latency,186,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""9ac80fda-d2ef-4ab9-8105-ebf137a72709"", ""retriable"": false}]}",2026-12-07 08:13:04
+High latency,187,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:13:05
+High latency,188,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:13:05
+High latency,189,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:13:06
+High latency,190,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""477c184b-a3f7-44ac-9f5e-6b1806a12569"", ""retriable"": false}]}",2026-12-07 08:13:07
+High latency,191,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:13:08
+High latency,192,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:13:09
+High latency,193,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:13:10
+High latency,194,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""attendances"": [{""uuid"": ""cc04b976-1557-4f1e-8538-1a7f795adfee"", ""retriable"": false}]}",2026-12-07 08:13:10
+High latency,195,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:13:11
+High latency,196,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:13:12
+High latency,197,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:13:13
+High latency,198,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""1dfc6388-c256-4d36-a942-8643382485df"", ""retriable"": false}]}",2026-12-07 08:13:14
+High latency,199,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:13:14
+High latency,200,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 08:13:15
+High latency,201,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:13:16
+High latency,202,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""c76b3faa-dcac-4ab2-b58d-eb0bd2d6450e"", ""retriable"": false}]}",2026-12-07 08:13:17
+High latency,203,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:13:18
+High latency,204,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:13:19
+High latency,205,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 08:13:19
+High latency,206,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""128826a9-7a64-4b4b-b710-44a5c92f0c7d"", ""retriable"": false}]}",2026-12-07 08:13:20
+High latency,207,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:13:21
+High latency,208,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 08:13:22
+High latency,209,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 08:13:22
+High latency,210,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""f56ac235-d4f5-44a1-aefc-b7429d5516b0"", ""retriable"": false}]}",2026-12-07 08:13:23
+High latency,211,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:13:24
+High latency,212,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:13:25
+High latency,213,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:13:26
+High latency,214,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""82480668-04ec-4ab5-bbb3-dbc3403641ab"", ""retriable"": false}]}",2026-12-07 08:13:26
+High latency,215,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 08:13:27
+High latency,216,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:13:28
+High latency,217,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:13:29
+High latency,218,1,EXP-DEVICE-01,upload,mixed,1,1,,4,1,"{""attendances"": [{""uuid"": ""8f753365-a302-4d99-8712-a058d8616108"", ""retriable"": false}]}",2026-12-07 08:13:30
+High latency,219,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:13:30
+High latency,220,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:13:31
+High latency,221,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:13:32
+High latency,222,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""644ee105-12db-4993-9c78-830c2afe2eaf"", ""retriable"": false}]}",2026-12-07 08:13:33
+High latency,223,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 08:13:34
+High latency,224,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 08:13:35
+High latency,225,1,EXP-DEVICE-01,upload,mixed,1,1,,13,0,[],2026-12-07 08:13:35
+High latency,226,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""9eda4554-56f1-40f7-8942-4bb4907be197"", ""retriable"": false}]}",2026-12-07 08:13:36
+High latency,227,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:13:37
+High latency,228,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:13:38
+High latency,229,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:13:39
+High latency,230,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""d6c7e831-c89f-4ed0-ba4c-b11889086cf0"", ""retriable"": false}]}",2026-12-07 08:13:39
+High latency,231,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:13:40
+High latency,232,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 08:13:41
+High latency,233,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:13:42
+High latency,234,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""351b713c-91fa-48af-8ac1-7395689a5b31"", ""retriable"": false}]}",2026-12-07 08:13:43
+High latency,235,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:13:43
+High latency,236,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 08:13:44
+High latency,237,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:13:45
+High latency,238,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""attendances"": [{""uuid"": ""cbc4b0cd-5309-4210-b6a6-a148b15872b7"", ""retriable"": false}]}",2026-12-07 08:13:46
+High latency,239,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:13:47
+High latency,240,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:13:47
+High latency,241,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:13:48
+High latency,242,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""a4d9cc9b-329a-455a-be0b-df0ea6534595"", ""retriable"": false}]}",2026-12-07 08:13:49
+High latency,243,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:13:50
+High latency,244,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:13:51
+High latency,245,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:13:52
+High latency,246,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""ae0c9d12-ac96-4571-9a46-1cd29e04217b"", ""retriable"": false}]}",2026-12-07 08:13:52
+High latency,247,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:13:53
+High latency,248,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:13:54
+High latency,249,1,EXP-DEVICE-01,upload,mixed,1,1,,14,0,[],2026-12-07 08:13:55
+High latency,250,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""18192d2e-39e6-4a78-88c6-1ee5000ff566"", ""retriable"": false}]}",2026-12-07 08:13:55
+High latency,251,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:13:56
+High latency,252,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 08:13:57
+High latency,253,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:13:58
+High latency,254,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""20971723-31f4-4bc0-9f3b-f9197beb2871"", ""retriable"": false}]}",2026-12-07 08:13:59
+High latency,255,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:14:00
+High latency,256,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:14:00
+High latency,257,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:14:01
+High latency,258,1,EXP-DEVICE-01,upload,mixed,1,1,,4,1,"{""attendances"": [{""uuid"": ""7387d87e-2d45-4855-833a-65af035ebe28"", ""retriable"": false}]}",2026-12-07 08:14:02
+High latency,259,1,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 08:14:03
+High latency,260,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:14:04
+High latency,261,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 08:14:05
+High latency,262,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""68baa80c-028f-409b-8ff1-12f03839922f"", ""retriable"": false}]}",2026-12-07 08:14:05
+High latency,263,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:14:06
+High latency,264,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:14:07
+High latency,265,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:14:08
+High latency,266,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""26ffbeae-a227-4254-9010-cd525a803997"", ""retriable"": false}]}",2026-12-07 08:14:09
+High latency,267,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:14:09
+High latency,268,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:14:10
+High latency,269,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:14:11
+High latency,270,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""857102d9-076c-4764-bca8-1a908fef3d46"", ""retriable"": false}]}",2026-12-07 08:14:12
+High latency,271,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:14:13
+High latency,272,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""490e33c8-d89c-4e2f-ad32-1fb4a4808dc4"", ""retriable"": true}]}",2026-12-07 08:14:14
+High latency,273,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:14:14
+High latency,274,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:14:15
+High latency,275,1,EXP-DEVICE-01,download,mixed,5,1,,8,0,,2026-12-07 08:14:16
+High latency,276,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""cf367680-4990-489e-a021-afe6e63e1c7a"", ""retriable"": true}]}",2026-12-07 08:14:17
+High latency,277,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:14:18
+High latency,278,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 08:14:18
+High latency,279,1,EXP-DEVICE-01,download,mixed,4,1,,8,0,,2026-12-07 08:14:19
+High latency,280,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""49edd942-6109-4ea4-ab23-667d4c0ba200"", ""retriable"": true}]}",2026-12-07 08:14:20
+High latency,281,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:14:21
+High latency,282,1,EXP-DEVICE-01,upload,mixed,1,1,,17,0,[],2026-12-07 08:14:22
+High latency,283,1,EXP-DEVICE-01,download,mixed,5,1,,8,0,,2026-12-07 08:14:23
+High latency,284,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""767e20bb-39cc-4916-80d0-e266384a06e8"", ""retriable"": true}]}",2026-12-07 08:14:24
+High latency,285,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 08:14:24
+High latency,286,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:14:25
+High latency,287,1,EXP-DEVICE-01,download,mixed,6,1,,8,0,,2026-12-07 08:14:26
+High latency,288,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""46837749-b668-4483-89f2-785df55a76b0"", ""retriable"": true}]}",2026-12-07 08:14:27
+High latency,289,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 08:14:28
+High latency,290,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 08:14:28
+High latency,291,1,EXP-DEVICE-01,download,mixed,5,1,,8,0,,2026-12-07 08:14:29
+High latency,292,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""2b5be360-7406-40b6-8036-4ea0f024ddee"", ""retriable"": true}]}",2026-12-07 08:14:30
+High latency,293,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:14:31
+High latency,294,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 08:14:32
+High latency,295,1,EXP-DEVICE-01,download,mixed,5,1,,11,0,,2026-12-07 08:14:33
+High latency,296,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""4aed7b3f-12df-457a-b5ae-4f8f606ad83f"", ""retriable"": true}]}",2026-12-07 08:14:34
+High latency,297,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:14:34
+High latency,298,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:14:35
+High latency,299,1,EXP-DEVICE-01,download,mixed,6,1,,8,0,,2026-12-07 08:14:36
+High latency,300,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""98de7e82-2421-4ff2-bc54-9b83e677fdbf"", ""retriable"": true}]}",2026-12-07 08:14:37
+High latency,301,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:14:38
+High latency,302,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:14:39
+High latency,303,1,EXP-DEVICE-01,download,mixed,5,1,,8,0,,2026-12-07 08:14:39
+High latency,304,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""e70c7d8e-3f32-4089-a611-b5337907f35e"", ""retriable"": true}]}",2026-12-07 08:14:40
+High latency,305,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 08:14:41
+High latency,306,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:14:42
+High latency,307,1,EXP-DEVICE-01,download,mixed,5,1,,8,0,,2026-12-07 08:14:43
+High latency,308,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""attendances"": [{""uuid"": ""f3162dba-0309-4c7c-bfcd-b3c423cbf6a2"", ""retriable"": true}]}",2026-12-07 08:14:44
+High latency,309,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:14:44
+High latency,310,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:14:45
+High latency,311,1,EXP-DEVICE-01,download,mixed,6,1,,8,0,,2026-12-07 08:14:46
+High latency,312,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""cbfa4530-82b8-4ff3-ab78-d80b6f55aa42"", ""retriable"": true}]}",2026-12-07 08:14:47
+High latency,313,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:14:48
+High latency,314,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 08:14:49
+High latency,315,1,EXP-DEVICE-01,download,mixed,5,1,,8,0,,2026-12-07 08:14:49
+High latency,316,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""30b99546-9b73-458a-999c-a76bae1f750b"", ""retriable"": true}]}",2026-12-07 08:14:50
+High latency,317,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 08:14:51
+High latency,318,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 08:14:52
+High latency,319,1,EXP-DEVICE-01,download,mixed,5,1,,8,0,,2026-12-07 08:14:53
+High latency,320,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""c15c7a69-1ebb-430b-a6d1-8df418adabf8"", ""retriable"": true}]}",2026-12-07 08:14:54
+High latency,321,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:14:54
+High latency,322,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 08:14:55
+High latency,323,1,EXP-DEVICE-01,download,mixed,5,1,,8,0,,2026-12-07 08:14:56
+High latency,324,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""attendances"": [{""uuid"": ""f70858c2-14bf-4712-ad91-4cc75d4c3c8e"", ""retriable"": true}]}",2026-12-07 08:14:57
+High latency,325,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:14:58
+High latency,326,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:14:59
+High latency,327,1,EXP-DEVICE-01,download,mixed,5,1,,8,0,,2026-12-07 08:14:59
+High latency,328,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""1c76e011-ab51-4190-9ecc-8584a660f7e6"", ""retriable"": true}]}",2026-12-07 08:15:00
+High latency,329,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:15:01
+High latency,330,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:15:02
+High latency,331,1,EXP-DEVICE-01,download,mixed,5,1,,8,0,,2026-12-07 08:15:03
+High latency,332,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""5844355b-b156-45bc-9fec-67eda13ae7ab"", ""retriable"": true}]}",2026-12-07 08:15:04
+High latency,333,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:15:04
+High latency,334,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:15:05
+High latency,335,1,EXP-DEVICE-01,download,mixed,6,1,,8,0,,2026-12-07 08:15:06
+High latency,336,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""3ed5ac7d-4b9e-41f8-8ceb-0423d5f6af55"", ""retriable"": true}]}",2026-12-07 08:15:07
+High latency,337,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 08:15:08
+High latency,338,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:15:09
+High latency,339,1,EXP-DEVICE-01,download,mixed,5,1,,8,0,,2026-12-07 08:15:09
+High latency,340,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""4e4d5261-7d8b-434b-9363-657bddb0189c"", ""retriable"": true}]}",2026-12-07 08:15:10
+High latency,341,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:15:11
+High latency,342,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:15:12
+High latency,343,1,EXP-DEVICE-01,download,mixed,5,1,,8,0,,2026-12-07 08:15:13
+High latency,344,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""attendances"": [{""uuid"": ""c2249552-225a-4e22-992a-2d3a014f3302"", ""retriable"": true}]}",2026-12-07 08:15:14
+High latency,345,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:15:14
+High latency,346,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:15:15
+High latency,347,1,EXP-DEVICE-01,download,mixed,6,1,,8,0,,2026-12-07 08:15:16
+High latency,348,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""attendances"": [{""uuid"": ""c056b304-a043-4360-a740-40aa8710080e"", ""retriable"": true}]}",2026-12-07 08:15:17
+High latency,349,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 08:15:18
+High latency,350,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:15:19
+High latency,351,1,EXP-DEVICE-01,download,mixed,5,1,,8,0,,2026-12-07 08:15:19
+High latency,352,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""9ce40033-602f-43e7-afe2-1639130a9d30"", ""retriable"": true}]}",2026-12-07 08:15:20
+High latency,353,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:15:21
+High latency,354,1,EXP-DEVICE-01,upload,mixed,1,1,,18,0,[],2026-12-07 08:15:22
+High latency,355,1,EXP-DEVICE-01,download,mixed,5,1,,9,0,,2026-12-07 08:15:23
+High latency,356,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""67d6bbe7-39fa-4e09-bffc-c8e49085bf4b"", ""retriable"": true}]}",2026-12-07 08:15:24
+High latency,357,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 08:15:25
+High latency,358,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 08:15:25
+High latency,359,1,EXP-DEVICE-01,download,mixed,5,1,,8,0,,2026-12-07 08:15:26
+High latency,360,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""8c2d1d0f-f926-458b-89d5-cd07c27e0129"", ""retriable"": true}]}",2026-12-07 08:15:27
+High latency,361,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:15:28
+High latency,362,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:15:29
+High latency,363,1,EXP-DEVICE-01,download,mixed,5,1,,8,0,,2026-12-07 08:15:30
+High latency,364,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""f7c23545-17af-4f13-8009-21688e642311"", ""retriable"": true}]}",2026-12-07 08:15:31
+High latency,365,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:15:31
+High latency,366,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:15:32
+High latency,367,1,EXP-DEVICE-01,download,mixed,6,1,,8,0,,2026-12-07 08:15:33
+High latency,368,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""e5a77537-2f2a-49b9-aa17-2a16e4e98de3"", ""retriable"": true}]}",2026-12-07 08:15:34
+High latency,369,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:15:35
+High latency,370,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 08:15:36
+High latency,371,1,EXP-DEVICE-01,download,mixed,5,1,,9,0,,2026-12-07 08:15:36
+High latency,372,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""6e2fe938-144f-4a28-969e-3213416ffbfb"", ""retriable"": true}]}",2026-12-07 08:15:37
+High latency,373,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:15:38
+High latency,374,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:15:39
+High latency,375,1,EXP-DEVICE-01,download,mixed,5,1,,8,0,,2026-12-07 08:15:40
+High latency,376,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""4bfee615-14c9-4d88-97a4-e4c25e3e41c0"", ""retriable"": true}]}",2026-12-07 08:15:41
+High latency,377,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:15:41
+High latency,378,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 08:15:42
+High latency,379,1,EXP-DEVICE-01,download,mixed,6,1,,8,0,,2026-12-07 08:15:43
+High latency,380,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""3018ef31-a621-4d65-b216-c4bc97b75c9b"", ""retriable"": true}]}",2026-12-07 08:15:44
+High latency,381,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 08:15:45
+High latency,382,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 08:15:45
+High latency,383,1,EXP-DEVICE-01,download,mixed,5,1,,8,0,,2026-12-07 08:15:46
+High latency,384,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""bcd1ed67-3fdd-4bb1-af1a-94d8b5a8ce7b"", ""retriable"": true}]}",2026-12-07 08:15:47
+High latency,385,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:15:48
+High latency,386,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:15:49
+High latency,387,1,EXP-DEVICE-01,download,mixed,5,1,,8,0,,2026-12-07 08:15:49
+High latency,388,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""f9f94fc1-6973-4fa4-bce8-03a75719810e"", ""retriable"": true}]}",2026-12-07 08:15:50
+High latency,389,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:15:51
+High latency,390,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:15:52
+High latency,391,1,EXP-DEVICE-01,download,mixed,6,1,,8,0,,2026-12-07 08:15:53
+High latency,392,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 08:15:54
+High latency,393,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""6966656f-59f1-443c-b938-306dad8a99b6"", ""retriable"": true}]}",2026-12-07 08:15:54
+High latency,394,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:15:55
+High latency,395,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:15:56
+High latency,396,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""6bc1a020-9b2b-4a9f-995a-16af568dbf2f"", ""retriable"": true}]}",2026-12-07 08:15:57
+High latency,397,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:15:58
+High latency,398,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:15:58
+High latency,399,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""070e01da-2993-49e4-ae80-241d80d23f84"", ""retriable"": true}]}",2026-12-07 08:15:59
+High latency,400,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:16:00
+High latency,401,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:16:01
+High latency,402,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""340ea8a9-929e-470f-9cd4-64a6f457e4a7"", ""retriable"": true}]}",2026-12-07 08:16:02
+High latency,403,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:16:02
+High latency,404,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:16:03
+High latency,405,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""8831195e-96a4-4e0b-85c0-353121834ab3"", ""retriable"": true}]}",2026-12-07 08:16:04
+High latency,406,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:16:05
+High latency,407,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:16:06
+High latency,408,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""3fb5fa2f-79ac-4170-8123-cb36ded03ea5"", ""retriable"": true}]}",2026-12-07 08:16:06
+High latency,409,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:16:07
+High latency,410,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:16:08
+High latency,411,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""1a880182-d636-4d33-9642-b2948fad8420"", ""retriable"": true}]}",2026-12-07 08:16:09
+High latency,412,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 08:16:10
+High latency,413,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:16:11
+High latency,414,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""85ec3d0d-8c73-434a-98e1-bd8f44a513e4"", ""retriable"": true}]}",2026-12-07 08:16:11
+High latency,415,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:16:12
+High latency,416,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 08:16:13
+High latency,417,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""a35a3b71-ddd8-4e32-9e18-bcc2028f498b"", ""retriable"": true}]}",2026-12-07 08:16:14
+High latency,418,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:16:14
+High latency,419,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:16:15
+High latency,420,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""f8b70fe9-5406-4621-9e82-806f710543b5"", ""retriable"": true}]}",2026-12-07 08:16:16
+High latency,421,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:16:17
+High latency,422,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:16:18
+High latency,423,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""7c523fb0-6e6b-4cd0-a8f2-f88f25835441"", ""retriable"": true}]}",2026-12-07 08:16:18
+High latency,424,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:16:19
+High latency,425,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:16:20
+High latency,426,2,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""2b086e97-4808-4c78-a3bd-39f13b847a1e"", ""retriable"": true}]}",2026-12-07 08:16:21
+High latency,427,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:16:22
+High latency,428,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:16:23
+High latency,429,2,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""5b19b76e-6655-4e48-b0e4-0411c71cfba5"", ""retriable"": true}]}",2026-12-07 08:16:23
+High latency,430,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 08:16:24
+High latency,431,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:16:25
+High latency,432,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""b3b4f2c7-8a4e-4f7d-9e6a-73af46fa6379"", ""retriable"": true}]}",2026-12-07 08:16:26
+High latency,433,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:16:27
+High latency,434,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:16:28
+High latency,435,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""8401e2e4-c4d1-4938-8bd9-74a68dbe80e3"", ""retriable"": true}]}",2026-12-07 08:16:28
+High latency,436,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:16:29
+High latency,437,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:16:30
+High latency,438,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""0e8ce6d8-67a2-4add-a13d-834d06d88af5"", ""retriable"": true}]}",2026-12-07 08:16:31
+High latency,439,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:16:32
+High latency,440,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 08:16:33
+High latency,441,2,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""4cfe059e-3f70-4d7a-a951-807d49bf2249"", ""retriable"": true}]}",2026-12-07 08:16:33
+High latency,442,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:16:34
+High latency,443,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:16:35
+High latency,444,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""c3ac5f4e-672c-4f3f-949d-b384fb210b60"", ""retriable"": true}]}",2026-12-07 08:16:36
+High latency,445,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:16:37
+High latency,446,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:16:38
+High latency,447,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""807e0c38-536c-4cfc-860f-c99cc204fda2"", ""retriable"": true}]}",2026-12-07 08:16:38
+High latency,448,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:16:39
+High latency,449,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:16:40
+High latency,450,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""9dd0c849-8053-4842-8355-c2b750d6a612"", ""retriable"": true}]}",2026-12-07 08:16:41
+High latency,451,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 08:16:42
+High latency,452,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:16:43
+High latency,453,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""e2903b32-37cb-47ff-9bca-73700350f640"", ""retriable"": true}]}",2026-12-07 08:16:43
+High latency,454,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:16:44
+High latency,455,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:16:45
+High latency,456,2,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""9cd8831e-3e24-4989-abcd-e94c588f24ca"", ""retriable"": true}]}",2026-12-07 08:16:46
+High latency,457,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:16:46
+High latency,458,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:16:47
+High latency,459,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""4bcf85da-c689-4e12-b77f-7875883a39c1"", ""retriable"": true}]}",2026-12-07 08:16:48
+High latency,460,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:16:49
+High latency,461,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:16:50
+High latency,462,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""6b555730-9fd0-4f68-85c8-1b8a689e09bc"", ""retriable"": true}]}",2026-12-07 08:16:51
+High latency,463,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:16:51
+High latency,464,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:16:52
+High latency,465,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""6423e262-f446-4eb6-935c-02d9d85ceef3"", ""retriable"": true}]}",2026-12-07 08:16:53
+High latency,466,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:16:54
+High latency,467,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:16:55
+High latency,468,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""78fa6e53-8901-45b5-a4fe-7fbb22ea8482"", ""retriable"": true}]}",2026-12-07 08:16:56
+High latency,469,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:16:57
+High latency,470,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:16:58
+High latency,471,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""4127d968-4fe3-4601-801d-4d844baa4d93"", ""retriable"": true}]}",2026-12-07 08:16:58
+High latency,472,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:16:59
+High latency,473,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:17:00
+High latency,474,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""6d511939-d874-4b65-a152-c4df638e09fd"", ""retriable"": true}]}",2026-12-07 08:17:01
+High latency,475,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:17:02
+High latency,476,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:17:03
+High latency,477,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""e259b555-1a7e-4840-80c9-440894f4263b"", ""retriable"": true}]}",2026-12-07 08:17:04
+High latency,478,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:17:04
+High latency,479,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:17:05
+High latency,480,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""b7b12835-c197-4b65-b8a4-aa07913b2cf6"", ""retriable"": true}]}",2026-12-07 08:17:06
+High latency,481,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:17:07
+High latency,482,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:17:08
+High latency,483,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""92cd5a9e-ef8f-4814-a459-04eba2460ddf"", ""retriable"": true}]}",2026-12-07 08:17:08
+High latency,484,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:17:09
+High latency,485,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 08:17:10
+High latency,486,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""dcd24727-064a-40c6-bece-32ec13a1ed47"", ""retriable"": true}]}",2026-12-07 08:17:11
+High latency,487,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:17:12
+High latency,488,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:17:13
+High latency,489,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""0e3c2571-e862-43f7-86ba-ea5560a732a6"", ""retriable"": true}]}",2026-12-07 08:17:14
+High latency,490,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:17:14
+High latency,491,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 08:17:15
+High latency,492,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""e2a1fbdb-2b21-40a2-a8b2-30ddce99fe63"", ""retriable"": true}]}",2026-12-07 08:17:16
+High latency,493,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:17:17
+High latency,494,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:17:18
+High latency,495,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""f84f4714-6691-4e92-9e12-66443517ad82"", ""retriable"": true}]}",2026-12-07 08:17:18
+High latency,496,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:17:19
+High latency,497,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:17:20
+High latency,498,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""77a52435-a94f-4e79-8be8-acc8dd6595ec"", ""retriable"": true}]}",2026-12-07 08:17:21
+High latency,499,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:17:22
+High latency,500,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:17:23
+High latency,501,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""e056c479-c847-4289-a766-0f2d782831f0"", ""retriable"": true}]}",2026-12-07 08:17:24
+High latency,502,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:17:24
+High latency,503,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:17:25
+High latency,504,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""2aa2b43e-45f8-489e-ad69-ce456525c5bf"", ""retriable"": true}]}",2026-12-07 08:17:26
+High latency,505,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 08:17:27
+High latency,506,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:17:28
+High latency,507,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""20a29cf7-67d2-4a99-b3e8-b8d4a790816a"", ""retriable"": true}]}",2026-12-07 08:17:29
+High latency,508,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:17:29
+High latency,509,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:17:30
+High latency,510,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""e3910b13-ebaa-4e7e-a4bf-31d9329438f0"", ""retriable"": true}]}",2026-12-07 08:17:31
+High latency,511,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:17:32
+High latency,512,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 08:17:33
+High latency,513,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""813e33b7-a3df-4ab4-b657-81415d35963f"", ""retriable"": true}]}",2026-12-07 08:17:34
+High latency,514,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:17:34
+High latency,515,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:17:35
+High latency,516,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""c420c517-d63c-4e5a-be3c-f7a1884d5b37"", ""retriable"": true}]}",2026-12-07 08:17:36
+High latency,517,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:17:37
+High latency,518,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:17:38
+High latency,519,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""1d00bec1-d8ee-4bb5-9034-14e6f9d5f2d9"", ""retriable"": true}]}",2026-12-07 08:17:39
+High latency,520,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:17:39
+High latency,521,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:17:40
+High latency,522,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""23a02177-3c92-41c0-b5d9-e287b738b332"", ""retriable"": true}]}",2026-12-07 08:17:41
+High latency,523,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:17:42
+High latency,524,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:17:43
+High latency,525,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""f60e22c7-9881-42f4-ae30-c57a8c5ed5a9"", ""retriable"": true}]}",2026-12-07 08:17:44
+High latency,526,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:17:45
+High latency,527,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:17:45
+High latency,528,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""c074f666-db2c-416f-adef-7b7e37d28ef3"", ""retriable"": true}]}",2026-12-07 08:17:46
+High latency,529,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:17:47
+High latency,530,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:17:48
+High latency,531,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""af964d28-8b62-46c4-9720-f0a98163870d"", ""retriable"": true}]}",2026-12-07 08:17:49
+High latency,532,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:17:50
+High latency,533,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 08:17:51
+High latency,534,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""75fa9a0c-fe0b-4b98-9a58-19b3b52772a2"", ""retriable"": true}]}",2026-12-07 08:17:51
+High latency,535,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:17:52
+High latency,536,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:17:53
+High latency,537,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""e9ab249e-6266-4393-bc1b-61d2a7c5d679"", ""retriable"": true}]}",2026-12-07 08:17:54
+High latency,538,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:17:54
+High latency,539,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:17:55
+High latency,540,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""d2e11b1e-738c-4f84-b59a-5994ff146664"", ""retriable"": true}]}",2026-12-07 08:17:56
+High latency,541,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:17:57
+High latency,542,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:17:58
+High latency,543,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""ddf0fab1-4497-49de-829a-ef40b3c79bfe"", ""retriable"": true}]}",2026-12-07 08:17:59
+High latency,544,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:17:59
+High latency,545,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 08:18:00
+High latency,546,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""01979cec-eb88-4369-9f34-aa9e7d0fd440"", ""retriable"": true}]}",2026-12-07 08:18:01
+High latency,547,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:18:02
+High latency,548,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:18:03
+High latency,549,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""647ddeea-9c18-4567-ab04-435dbcf780b4"", ""retriable"": true}]}",2026-12-07 08:18:04
+High latency,550,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 08:18:04
+High latency,551,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:18:05
+High latency,552,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""3c9f17ad-322f-4f54-8a5f-fb8fce572011"", ""retriable"": true}]}",2026-12-07 08:18:06
+High latency,553,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:18:07
+High latency,554,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:18:08
+High latency,555,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""b3b843d8-2e90-4b31-9b0e-2bd7727483ab"", ""retriable"": true}]}",2026-12-07 08:18:08
+High latency,556,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:18:09
+High latency,557,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:18:10
+High latency,558,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""945eb0dd-1e4e-4fa0-be9e-d6124073c599"", ""retriable"": true}]}",2026-12-07 08:18:11
+High latency,559,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:18:12
+High latency,560,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 08:18:13
+High latency,561,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""78f17373-e57a-423c-9481-d65d9fe52607"", ""retriable"": true}]}",2026-12-07 08:18:14
+High latency,562,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:18:14
+High latency,563,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:18:15
+High latency,564,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""07f0dc7c-deb5-4008-8d30-f2ad5ba4b151"", ""retriable"": true}]}",2026-12-07 08:18:16
+High latency,565,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:18:17
+High latency,566,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:18:18
+High latency,567,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""71dcf2e9-7b79-4bcf-87be-3bf122f7b36f"", ""retriable"": true}]}",2026-12-07 08:18:19
+High latency,568,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:18:20
+High latency,569,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:18:20
+High latency,570,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""12e84e7a-8b89-4dc7-9f79-0be015cd81ad"", ""retriable"": true}]}",2026-12-07 08:18:21
+High latency,571,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:18:22
+High latency,572,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 08:18:23
+High latency,573,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:18:24
+High latency,574,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 08:18:25
+High latency,575,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:18:25
+High latency,576,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 08:18:26
+High latency,577,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:18:27
+High latency,578,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 08:18:28
+High latency,579,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:18:29
+High latency,580,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 08:18:30
+High latency,581,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:18:31
+High latency,582,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 08:18:32
+High latency,583,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:18:33
+High latency,584,1,EXP-DEVICE-01,upload,mixed,2,1,,12,0,[],2026-12-07 08:18:33
+High latency,585,1,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 08:18:34
+High latency,586,1,EXP-DEVICE-01,upload,mixed,2,1,,11,0,[],2026-12-07 08:18:35
+High latency,587,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:18:36
+High latency,588,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 08:18:37
+High latency,589,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:18:38
+High latency,590,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 08:18:39
+High latency,591,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:18:39
+High latency,592,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 08:18:40
+High latency,593,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:18:41
+High latency,594,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 08:18:42
+High latency,595,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:18:43
+High latency,596,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 08:18:44
+High latency,597,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:18:45
+High latency,598,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 08:18:46
+High latency,599,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:18:47
+High latency,600,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 08:18:48
+High latency,601,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:18:48
+High latency,602,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 08:18:49
+High latency,603,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:18:50
+High latency,604,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 08:18:51
+High latency,605,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:18:52
+High latency,606,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 08:18:53
+High latency,607,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:18:54
+High latency,608,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 08:18:55
+High latency,609,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 08:18:55
+High latency,610,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 08:18:56
+High latency,611,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:18:57
+High latency,612,1,EXP-DEVICE-01,upload,mixed,2,1,,14,0,[],2026-12-07 08:18:58
+High latency,613,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:18:59
+High latency,614,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 08:19:00
+High latency,615,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:19:01
+High latency,616,1,EXP-DEVICE-01,upload,mixed,2,1,,11,0,[],2026-12-07 08:19:02
+High latency,617,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 08:19:03
+High latency,618,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 08:19:04
+High latency,619,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:19:04
+High latency,620,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 08:19:05
+High latency,621,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:19:06
+High latency,622,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 08:19:07
+High latency,623,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:19:08
+High latency,624,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 08:19:09
+High latency,625,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:19:09
+High latency,626,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 08:19:10
+High latency,627,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:19:11
+High latency,628,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 08:19:12
+High latency,629,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:19:13
+High latency,630,1,EXP-DEVICE-01,upload,mixed,2,1,,10,0,[],2026-12-07 08:19:14
+High latency,631,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:19:15
+High latency,632,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:19:15
+High latency,633,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:19:16
+High latency,634,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 08:19:17
+High latency,635,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:19:18
+High latency,636,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:19:19
+High latency,637,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:19:20
+High latency,638,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 08:19:20
+High latency,639,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:19:21
+High latency,640,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:19:22
+High latency,641,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:19:23
+High latency,642,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 08:19:24
+High latency,643,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:19:25
+High latency,644,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:19:26
+High latency,645,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:19:26
+High latency,646,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:19:27
+High latency,647,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:19:28
+High latency,648,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:19:29
+High latency,649,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:19:30
+High latency,650,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 08:19:31
+High latency,651,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:19:31
+High latency,652,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:19:32
+High latency,653,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:19:33
+High latency,654,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:19:34
+High latency,655,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:19:35
+High latency,656,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:19:36
+High latency,657,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:19:36
+High latency,658,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 08:19:37
+High latency,659,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:19:38
+High latency,660,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:19:39
+High latency,661,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 08:19:40
+High latency,662,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 08:19:40
+High latency,663,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:19:41
+High latency,664,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:19:42
+High latency,665,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 08:19:43
+High latency,666,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 08:19:44
+High latency,667,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:19:44
+High latency,668,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 08:19:45
+High latency,669,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:19:46
+High latency,670,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:19:47
+High latency,671,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:19:48
+High latency,672,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:19:49
+High latency,673,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 08:19:49
+High latency,674,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 08:19:50
+High latency,675,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:19:51
+High latency,676,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:19:52
+High latency,677,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:19:53
+High latency,678,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 08:19:53
+High latency,679,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:19:54
+High latency,680,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:19:55
+High latency,681,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 08:19:56
+High latency,682,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 08:19:57
+High latency,683,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:19:58
+High latency,684,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:19:59
+High latency,685,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:19:59
+High latency,686,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 08:20:00
+High latency,687,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 08:20:01
+High latency,688,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:20:02
+High latency,689,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:20:03
+High latency,690,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 08:20:04
+High latency,691,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:20:04
+High latency,692,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:20:05
+High latency,693,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:20:06
+High latency,694,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:20:07
+High latency,695,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 08:20:08
+High latency,696,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:20:09
+High latency,697,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:20:09
+High latency,698,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:20:10
+High latency,699,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:20:11
+High latency,700,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:20:12
+High latency,701,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:20:13
+High latency,702,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 08:20:13
+High latency,703,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:20:14
+High latency,704,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:20:15
+High latency,705,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:20:16
+High latency,706,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 08:20:17
+High latency,707,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:20:17
+High latency,708,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:20:18
+High latency,709,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 08:20:19
+High latency,710,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:20:20
+High latency,711,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:20:21
+High latency,712,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:20:22
+High latency,713,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:20:22
+High latency,714,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 08:20:23
+High latency,715,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:20:24
+High latency,716,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:20:25
+High latency,717,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:20:26
+High latency,718,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 08:20:26
+High latency,719,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:20:27
+High latency,720,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:20:28
+High latency,721,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:20:29
+High latency,722,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 08:20:30
+High latency,723,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:20:30
+High latency,724,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:20:31
+High latency,725,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 08:20:32
+High latency,726,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 08:20:33
+High latency,727,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:20:34
+High latency,728,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:20:35
+High latency,729,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:20:35
+High latency,730,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 08:20:36
+High latency,731,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:20:37
+High latency,732,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 08:20:38
+High latency,733,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:20:39
+High latency,734,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 08:20:40
+High latency,735,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:20:40
+High latency,736,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:20:41
+High latency,737,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:20:42
+High latency,738,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:20:43
+High latency,739,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:20:44
+High latency,740,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:20:45
+High latency,741,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:20:46
+High latency,742,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 08:20:46
+High latency,743,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:20:47
+High latency,744,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:20:48
+High latency,745,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:20:49
+High latency,746,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:20:50
+High latency,747,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:20:50
+High latency,748,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:20:51
+High latency,749,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 08:20:52
+High latency,750,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 08:20:53
+High latency,751,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:20:54
+High latency,752,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 08:20:55
+High latency,753,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 08:20:55
+High latency,754,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:20:56
+High latency,755,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 08:20:57
+High latency,756,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 08:20:58
+High latency,757,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:20:59
+High latency,758,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 08:21:00
+High latency,759,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 08:21:00
+High latency,760,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:21:01
+High latency,761,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 08:21:02
+High latency,762,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 08:21:03
+High latency,763,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:21:04
+High latency,764,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 08:21:05
+High latency,765,1,EXP-DEVICE-01,upload,mixed,3,1,,5,0,[],2026-12-07 08:21:06
+High latency,766,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:21:06
+High latency,767,1,EXP-DEVICE-01,upload,mixed,3,1,,21,0,[],2026-12-07 08:21:07
+High latency,768,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 08:21:08
+High latency,769,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:21:09
+High latency,770,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 08:21:10
+High latency,771,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 08:21:10
+High latency,772,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:21:11
+High latency,773,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 08:21:12
+High latency,774,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 08:21:13
+High latency,775,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:21:14
+High latency,776,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 08:21:15
+High latency,777,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 08:21:15
+High latency,778,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:21:16
+High latency,779,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 08:21:17
+High latency,780,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 08:21:18
+High latency,781,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:21:19
+High latency,782,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 08:21:20
+High latency,783,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 08:21:21
+High latency,784,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:21:21
+High latency,785,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 08:21:22
+High latency,786,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 08:21:23
+High latency,787,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:21:24
+High latency,788,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 08:21:25
+High latency,789,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 08:21:26
+High latency,790,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:21:26
+High latency,791,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 08:21:27
+High latency,792,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 08:21:28
+High latency,793,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:21:29
+High latency,794,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 08:21:30
+High latency,795,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 08:21:31
+High latency,796,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:21:32
+High latency,797,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 08:21:32
+High latency,798,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 08:21:33
+High latency,799,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:21:34
+High latency,800,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 08:21:35
+High latency,801,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 08:21:36
+High latency,802,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:21:37
+High latency,803,1,EXP-DEVICE-01,upload,mixed,3,1,,23,0,[],2026-12-07 08:21:38
+High latency,804,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 08:21:38
+High latency,805,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:21:39
+High latency,806,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 08:21:40
+High latency,807,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 08:21:41
+High latency,808,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:21:42
+High latency,809,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 08:21:43
+High latency,810,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 08:21:43
+High latency,811,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:21:44
+High latency,812,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 08:21:45
+High latency,813,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 08:21:46
+High latency,814,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:21:47
+High latency,815,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 08:21:48
+High latency,816,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 08:21:48
+High latency,817,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:21:49
+High latency,818,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 08:21:50
+High latency,819,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 08:21:51
+High latency,820,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:21:52
+High latency,821,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 08:21:53
+High latency,822,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 08:21:54
+High latency,823,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:21:54
+High latency,824,1,EXP-DEVICE-01,upload,mixed,3,1,,19,0,[],2026-12-07 08:21:55
+High latency,825,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 08:21:56
+High latency,826,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:21:57
+High latency,827,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 08:21:58
+High latency,828,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 08:21:59
+High latency,829,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:21:59
+High latency,830,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 08:22:00
+High latency,831,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 08:22:01
+High latency,832,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:22:02
+High latency,833,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 08:22:03
+High latency,834,1,EXP-DEVICE-01,upload,mixed,3,1,,5,0,[],2026-12-07 08:22:04
+High latency,835,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:22:05
+High latency,836,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 08:22:06
+High latency,837,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 08:22:06
+High latency,838,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:22:07
+High latency,839,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 08:22:08
+High latency,840,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 08:22:09
+High latency,841,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 08:22:10
+High latency,842,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:22:11
+High latency,843,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:22:12
+High latency,844,2,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:22:12
+High latency,845,2,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 08:22:13
+High latency,846,2,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 08:22:14
+High latency,847,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:22:15
+High latency,848,2,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:22:16
+High latency,849,2,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:22:17
+High latency,850,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:22:18
+High latency,851,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:22:18
+High latency,852,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:22:19
+High latency,853,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:22:20
+High latency,854,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:22:21
+High latency,855,2,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 08:22:22
+High latency,856,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:22:23
+High latency,857,2,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:22:23
+High latency,858,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:22:24
+High latency,859,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:22:25
+High latency,860,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:22:26
+High latency,861,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:22:27
+High latency,862,2,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 08:22:28
+High latency,863,2,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:22:28
+High latency,864,2,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:22:29
+High latency,865,2,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:22:30
+High latency,866,2,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 08:22:31
+High latency,867,2,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:22:32
+High latency,868,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:22:33
+High latency,869,2,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 08:22:34
+High latency,870,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:22:35
+High latency,871,2,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 08:22:36
+High latency,872,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:22:37
+High latency,873,2,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:22:37
+High latency,874,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:22:38
+High latency,875,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:22:39
+High latency,876,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:22:40
+High latency,877,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:22:41
+High latency,878,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:22:42
+High latency,879,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:22:43
+High latency,880,2,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:22:44
+High latency,881,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:22:44
+High latency,882,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:22:45
+High latency,883,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:22:46
+High latency,884,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:22:47
+High latency,885,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:22:48
+High latency,886,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:22:49
+High latency,887,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:22:49
+High latency,888,2,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:22:50
+High latency,889,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:22:51
+High latency,890,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:22:52
+High latency,891,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:22:53
+High latency,892,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:22:54
+High latency,893,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:22:55
+High latency,894,2,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:22:55
+High latency,895,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:22:56
+High latency,896,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:22:57
+High latency,897,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:22:58
+High latency,898,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:22:59
+High latency,899,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 08:23:00
+High latency,900,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:23:01
+High latency,901,2,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 08:23:01
+High latency,902,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:23:02
+High latency,903,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 08:23:03
+High latency,904,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:23:04
+High latency,905,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 08:23:05
+High latency,906,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:23:06
+High latency,907,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 08:23:07
+High latency,908,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:23:08
+High latency,909,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 08:23:09
+High latency,910,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 08:23:10
+High latency,911,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 08:23:11
+High latency,912,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:23:12
+High latency,913,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 08:23:13
+High latency,914,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:23:14
+High latency,915,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 08:23:15
+High latency,916,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:23:16
+High latency,917,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 08:23:17
+High latency,918,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:23:18
+High latency,919,1,EXP-DEVICE-01,download,mixed,570,1,,15,0,,2026-12-07 08:23:19
+High latency,920,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:23:20
+High latency,921,1,EXP-DEVICE-01,download,mixed,570,1,,20,0,,2026-12-07 08:23:21
+High latency,922,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:23:22
+High latency,923,1,EXP-DEVICE-01,download,mixed,570,1,,17,0,,2026-12-07 08:23:23
+High latency,924,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:23:24
+High latency,925,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 08:23:25
+High latency,926,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 08:23:26
+High latency,927,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 08:23:27
+High latency,928,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 08:23:28
+High latency,929,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 08:23:29
+High latency,930,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:23:30
+High latency,931,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 08:23:31
+High latency,932,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:23:32
+High latency,933,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 08:23:33
+High latency,934,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:23:34
+High latency,935,1,EXP-DEVICE-01,download,mixed,570,1,,15,0,,2026-12-07 08:23:35
+High latency,936,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:23:36
+High latency,937,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 08:23:36
+High latency,938,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:23:38
+High latency,939,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 08:23:39
+High latency,940,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:23:40
+High latency,941,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 08:23:40
+High latency,942,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:23:42
+High latency,943,1,EXP-DEVICE-01,download,mixed,570,1,,15,0,,2026-12-07 08:23:42
+High latency,944,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 08:23:44
+High latency,945,1,EXP-DEVICE-01,download,mixed,570,1,,15,0,,2026-12-07 08:23:44
+High latency,946,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 08:23:46
+High latency,947,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 08:23:46
+High latency,948,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:23:48
+High latency,949,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 08:23:49
+High latency,950,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 08:23:50
+High latency,951,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 08:23:50
+High latency,952,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:23:52
+High latency,953,1,EXP-DEVICE-01,download,mixed,570,1,,16,0,,2026-12-07 08:23:52
+High latency,954,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:23:53
+High latency,955,1,EXP-DEVICE-01,download,mixed,570,1,,15,0,,2026-12-07 08:23:54
+High latency,956,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:23:56
+High latency,957,1,EXP-DEVICE-01,download,mixed,570,1,,14,0,,2026-12-07 08:23:56
+High latency,958,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:23:57
+High latency,959,1,EXP-DEVICE-01,download,mixed,570,1,,15,0,,2026-12-07 08:23:58
+High latency,960,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 08:23:59
+High latency,961,1,EXP-DEVICE-01,download,mixed,570,1,,15,0,,2026-12-07 08:24:00

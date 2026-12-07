@@ -1,0 +1,961 @@
+condition,id,user_id,device_id,sync_type,entity_type,records_count,success,error_message,duration_ms,conflict_skipped_count,conflict_uuids,created_at
+Normal,2,1,EXP-DEVICE-01,upload,mixed,3,1,,29,0,[],2026-12-07 11:14:18
+Normal,3,1,EXP-DEVICE-01,download,mixed,3,1,,9,0,,2026-12-07 11:14:18
+Normal,4,1,EXP-DEVICE-01,upload,mixed,3,1,,22,0,[],2026-12-07 11:14:19
+Normal,5,1,EXP-DEVICE-01,download,mixed,6,1,,9,0,,2026-12-07 11:14:19
+Normal,6,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 11:14:19
+Normal,7,1,EXP-DEVICE-01,download,mixed,9,1,,13,0,,2026-12-07 11:14:20
+Normal,8,1,EXP-DEVICE-01,upload,mixed,3,1,,24,0,[],2026-12-07 11:14:20
+Normal,9,1,EXP-DEVICE-01,download,mixed,12,1,,9,0,,2026-12-07 11:14:20
+Normal,10,1,EXP-DEVICE-01,upload,mixed,3,1,,23,0,[],2026-12-07 11:14:21
+Normal,11,1,EXP-DEVICE-01,download,mixed,15,1,,9,0,,2026-12-07 11:14:21
+Normal,12,1,EXP-DEVICE-01,upload,mixed,3,1,,33,0,[],2026-12-07 11:14:22
+Normal,13,1,EXP-DEVICE-01,download,mixed,18,1,,19,0,,2026-12-07 11:14:22
+Normal,14,1,EXP-DEVICE-01,upload,mixed,3,1,,20,0,[],2026-12-07 11:14:22
+Normal,15,1,EXP-DEVICE-01,download,mixed,21,1,,12,0,,2026-12-07 11:14:23
+Normal,16,1,EXP-DEVICE-01,upload,mixed,3,1,,20,0,[],2026-12-07 11:14:23
+Normal,17,1,EXP-DEVICE-01,download,mixed,24,1,,9,0,,2026-12-07 11:14:23
+Normal,18,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 11:14:24
+Normal,19,1,EXP-DEVICE-01,download,mixed,24,1,,9,0,,2026-12-07 11:14:24
+Normal,20,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 11:14:25
+Normal,21,1,EXP-DEVICE-01,download,mixed,27,1,,9,0,,2026-12-07 11:14:25
+Normal,22,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 11:14:25
+Normal,23,1,EXP-DEVICE-01,download,mixed,24,1,,9,0,,2026-12-07 11:14:26
+Normal,24,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 11:14:26
+Normal,25,1,EXP-DEVICE-01,download,mixed,24,1,,8,0,,2026-12-07 11:14:26
+Normal,26,1,EXP-DEVICE-01,upload,mixed,3,1,,23,0,[],2026-12-07 11:14:27
+Normal,27,1,EXP-DEVICE-01,download,mixed,23,1,,8,0,,2026-12-07 11:14:27
+Normal,28,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 11:14:28
+Normal,29,1,EXP-DEVICE-01,download,mixed,26,1,,9,0,,2026-12-07 11:14:28
+Normal,30,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 11:14:28
+Normal,31,1,EXP-DEVICE-01,download,mixed,24,1,,10,0,,2026-12-07 11:14:29
+Normal,32,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 11:14:29
+Normal,33,1,EXP-DEVICE-01,download,mixed,24,1,,12,0,,2026-12-07 11:14:29
+Normal,34,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 11:14:30
+Normal,35,1,EXP-DEVICE-01,download,mixed,27,1,,8,0,,2026-12-07 11:14:30
+Normal,36,1,EXP-DEVICE-01,upload,mixed,3,1,,23,0,[],2026-12-07 11:14:30
+Normal,37,1,EXP-DEVICE-01,download,mixed,27,1,,9,0,,2026-12-07 11:14:31
+Normal,38,1,EXP-DEVICE-01,upload,mixed,3,1,,22,0,[],2026-12-07 11:14:31
+Normal,39,1,EXP-DEVICE-01,download,mixed,24,1,,9,0,,2026-12-07 11:14:31
+Normal,40,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 11:14:32
+Normal,41,1,EXP-DEVICE-01,download,mixed,24,1,,8,0,,2026-12-07 11:14:32
+Normal,42,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 11:14:33
+Normal,43,1,EXP-DEVICE-01,download,mixed,27,1,,8,0,,2026-12-07 11:14:33
+Normal,44,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 11:14:33
+Normal,45,1,EXP-DEVICE-01,download,mixed,27,1,,8,0,,2026-12-07 11:14:34
+Normal,46,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 11:14:34
+Normal,47,1,EXP-DEVICE-01,download,mixed,24,1,,8,0,,2026-12-07 11:14:34
+Normal,48,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 11:14:35
+Normal,49,1,EXP-DEVICE-01,download,mixed,27,1,,12,0,,2026-12-07 11:14:35
+Normal,50,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 11:14:35
+Normal,51,1,EXP-DEVICE-01,download,mixed,27,1,,11,0,,2026-12-07 11:14:36
+Normal,52,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 11:14:36
+Normal,53,1,EXP-DEVICE-01,download,mixed,24,1,,8,0,,2026-12-07 11:14:36
+Normal,54,1,EXP-DEVICE-01,upload,mixed,3,1,,25,0,[],2026-12-07 11:14:37
+Normal,55,1,EXP-DEVICE-01,download,mixed,24,1,,8,0,,2026-12-07 11:14:37
+Normal,56,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 11:14:38
+Normal,57,1,EXP-DEVICE-01,download,mixed,27,1,,8,0,,2026-12-07 11:14:38
+Normal,58,1,EXP-DEVICE-01,upload,mixed,3,1,,19,0,[],2026-12-07 11:14:38
+Normal,59,1,EXP-DEVICE-01,download,mixed,27,1,,8,0,,2026-12-07 11:14:38
+Normal,60,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 11:14:39
+Normal,61,1,EXP-DEVICE-01,download,mixed,24,1,,12,0,,2026-12-07 11:14:39
+Normal,62,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:14:40
+Normal,63,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""32ab8abc-2e80-47a4-80d7-fac3352ad979"", ""retriable"": false}]}",2026-12-07 11:14:40
+Normal,64,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:14:40
+Normal,65,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:14:41
+Normal,66,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""6c23a41c-4815-4c56-9464-de02579f31fb"", ""retriable"": false}]}",2026-12-07 11:14:41
+Normal,67,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:14:41
+Normal,68,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:14:41
+Normal,69,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""cce33e7c-264b-4e4b-a55e-a354a1961b36"", ""retriable"": false}]}",2026-12-07 11:14:42
+Normal,70,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:14:42
+Normal,71,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:14:42
+Normal,72,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""f888ee20-5cf5-413c-8416-3fbdf56e42f4"", ""retriable"": false}]}",2026-12-07 11:14:43
+Normal,73,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:14:43
+Normal,74,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:14:43
+Normal,75,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""2ead8df7-af2e-498b-8112-b805fa83c01f"", ""retriable"": false}]}",2026-12-07 11:14:44
+Normal,76,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:14:44
+Normal,77,1,EXP-DEVICE-01,upload,mixed,1,1,,13,0,[],2026-12-07 11:14:44
+Normal,78,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""1b24d05a-759c-46b0-b8e5-4aa4fe4bfe2e"", ""retriable"": false}]}",2026-12-07 11:14:45
+Normal,79,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:14:45
+Normal,80,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:14:45
+Normal,81,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""1ecd83e1-f58c-4e1b-b542-7055f66faf05"", ""retriable"": false}]}",2026-12-07 11:14:45
+Normal,82,1,EXP-DEVICE-01,download,mixed,0,1,,11,0,,2026-12-07 11:14:46
+Normal,83,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:14:46
+Normal,84,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""c0b426e3-d3cc-4838-babc-ebdedea24e6d"", ""retriable"": false}]}",2026-12-07 11:14:46
+Normal,85,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:14:47
+Normal,86,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:14:47
+Normal,87,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""77a7c6b4-9ddc-446d-a16b-e9a07a542093"", ""retriable"": false}]}",2026-12-07 11:14:47
+Normal,88,1,EXP-DEVICE-01,download,mixed,0,1,,13,0,,2026-12-07 11:14:48
+Normal,89,1,EXP-DEVICE-01,upload,mixed,1,1,,13,0,[],2026-12-07 11:14:48
+Normal,90,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""c8f20f67-1f8b-4b62-958d-5a1c265590ff"", ""retriable"": false}]}",2026-12-07 11:14:48
+Normal,91,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 11:14:49
+Normal,92,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:14:49
+Normal,93,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""1c656ed3-d4eb-492b-bb53-1e3d85c0ddb7"", ""retriable"": false}]}",2026-12-07 11:14:49
+Normal,94,1,EXP-DEVICE-01,download,mixed,0,1,,13,0,,2026-12-07 11:14:50
+Normal,95,1,EXP-DEVICE-01,upload,mixed,1,1,,36,0,[],2026-12-07 11:14:50
+Normal,96,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""ffw_declarations"": [{""uuid"": ""598a3095-2508-42f8-8eb0-dc335725f6ae"", ""retriable"": false}]}",2026-12-07 11:14:51
+Normal,97,1,EXP-DEVICE-01,download,mixed,0,1,,14,0,,2026-12-07 11:14:51
+Normal,98,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:14:52
+Normal,99,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""861ac820-db51-437c-a7b1-f796a15b2fdc"", ""retriable"": false}]}",2026-12-07 11:14:52
+Normal,100,1,EXP-DEVICE-01,download,mixed,0,1,,11,0,,2026-12-07 11:14:53
+Normal,101,1,EXP-DEVICE-01,upload,mixed,1,1,,25,0,[],2026-12-07 11:14:53
+Normal,102,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""4bb586cd-cc1d-42ee-90f6-0dfaefaf1df2"", ""retriable"": false}]}",2026-12-07 11:14:54
+Normal,103,1,EXP-DEVICE-01,download,mixed,0,1,,12,0,,2026-12-07 11:14:54
+Normal,104,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:14:55
+Normal,105,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""c5e28970-ef70-4e99-a8f1-c47bc9e43d89"", ""retriable"": false}]}",2026-12-07 11:14:55
+Normal,106,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:14:55
+Normal,107,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:14:56
+Normal,108,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""b6c704ba-e6a0-450e-b8e1-b90d11bcf092"", ""retriable"": false}]}",2026-12-07 11:14:56
+Normal,109,1,EXP-DEVICE-01,download,mixed,0,1,,12,0,,2026-12-07 11:14:56
+Normal,110,1,EXP-DEVICE-01,upload,mixed,1,1,,13,0,[],2026-12-07 11:14:57
+Normal,111,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""b6f59295-2c8b-405e-9c14-2c1aa741979a"", ""retriable"": false}]}",2026-12-07 11:14:57
+Normal,112,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:14:58
+Normal,113,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:14:58
+Normal,114,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""0214a9b2-5f94-44b4-8a47-42cae446b2a1"", ""retriable"": false}]}",2026-12-07 11:14:58
+Normal,115,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:14:59
+Normal,116,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:14:59
+Normal,117,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""06005a91-63d8-4aec-8069-18cfd7ed1d97"", ""retriable"": false}]}",2026-12-07 11:14:59
+Normal,118,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:14:59
+Normal,119,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:15:00
+Normal,120,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""434d662f-a4a6-47dd-9c72-353663f50563"", ""retriable"": false}]}",2026-12-07 11:15:00
+Normal,121,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:15:00
+Normal,122,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:15:01
+Normal,123,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""348ca121-165b-4734-9ef3-ab58b6bfcdb0"", ""retriable"": false}]}",2026-12-07 11:15:01
+Normal,124,1,EXP-DEVICE-01,download,mixed,0,1,,12,0,,2026-12-07 11:15:02
+Normal,125,1,EXP-DEVICE-01,upload,mixed,1,1,,14,0,[],2026-12-07 11:15:02
+Normal,126,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""ffw_declarations"": [{""uuid"": ""880ed211-2584-401e-8214-b3ea405b0d9e"", ""retriable"": false}]}",2026-12-07 11:15:02
+Normal,127,1,EXP-DEVICE-01,download,mixed,0,1,,12,0,,2026-12-07 11:15:03
+Normal,128,1,EXP-DEVICE-01,upload,mixed,1,1,,19,0,[],2026-12-07 11:15:04
+Normal,129,1,EXP-DEVICE-01,upload,mixed,1,1,,4,1,"{""ffw_declarations"": [{""uuid"": ""852b540c-347f-474e-a15f-26acc18b221b"", ""retriable"": false}]}",2026-12-07 11:15:04
+Normal,130,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:15:04
+Normal,131,1,EXP-DEVICE-01,upload,mixed,1,1,,15,0,[],2026-12-07 11:15:05
+Normal,132,1,EXP-DEVICE-01,upload,mixed,1,1,,4,1,"{""ffw_declarations"": [{""uuid"": ""a58cc624-2ced-4198-8f87-09c6b96f03a6"", ""retriable"": false}]}",2026-12-07 11:15:05
+Normal,133,1,EXP-DEVICE-01,download,mixed,0,1,,13,0,,2026-12-07 11:15:06
+Normal,134,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:15:06
+Normal,135,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""fe8916db-42dd-4c3e-bb70-a69e9437f2a3"", ""retriable"": false}]}",2026-12-07 11:15:06
+Normal,136,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 11:15:07
+Normal,137,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:15:07
+Normal,138,1,EXP-DEVICE-01,upload,mixed,1,1,,10,1,"{""ffw_declarations"": [{""uuid"": ""155de6cc-1d15-479f-9141-81229f632b9b"", ""retriable"": false}]}",2026-12-07 11:15:08
+Normal,139,1,EXP-DEVICE-01,download,mixed,0,1,,11,0,,2026-12-07 11:15:08
+Normal,140,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:15:08
+Normal,141,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""d4daed39-abb4-479d-9510-686524839196"", ""retriable"": false}]}",2026-12-07 11:15:09
+Normal,142,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:15:09
+Normal,143,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:15:09
+Normal,144,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""e414dfa9-b3f5-417d-8aea-a0ea5ce1248a"", ""retriable"": false}]}",2026-12-07 11:15:10
+Normal,145,1,EXP-DEVICE-01,download,mixed,0,1,,11,0,,2026-12-07 11:15:10
+Normal,146,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:15:10
+Normal,147,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""5bb800c4-29c5-4fdd-8ba8-52a5edbdd8be"", ""retriable"": false}]}",2026-12-07 11:15:11
+Normal,148,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:15:11
+Normal,149,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:15:11
+Normal,150,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""ffw_declarations"": [{""uuid"": ""b7b7a58b-1643-43ac-9a12-653d3749c8c9"", ""retriable"": false}]}",2026-12-07 11:15:12
+Normal,151,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:15:12
+Normal,152,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:15:12
+Normal,153,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:15:13
+Normal,154,1,EXP-DEVICE-01,upload,mixed,1,1,,4,1,"{""attendances"": [{""uuid"": ""22dde829-44ef-4e30-ac8c-b483374c02e6"", ""retriable"": false}]}",2026-12-07 11:15:13
+Normal,155,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:15:13
+Normal,156,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:15:14
+Normal,157,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:15:14
+Normal,158,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""9fd28a00-4990-4a29-b25e-ae9fc5fbb22c"", ""retriable"": false}]}",2026-12-07 11:15:14
+Normal,159,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:15:14
+Normal,160,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:15:15
+Normal,161,1,EXP-DEVICE-01,upload,mixed,1,1,,13,0,[],2026-12-07 11:15:15
+Normal,162,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""f5405efb-7f74-4e44-9709-2b6c649773e0"", ""retriable"": false}]}",2026-12-07 11:15:15
+Normal,163,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:15:16
+Normal,164,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:15:16
+Normal,165,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:15:16
+Normal,166,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""241cacaf-801b-4a8a-a9b2-fdc0a21cf9a8"", ""retriable"": false}]}",2026-12-07 11:15:17
+Normal,167,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:15:17
+Normal,168,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:15:17
+Normal,169,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:15:18
+Normal,170,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""d05ca529-2b8b-4240-8dd1-5f40f72c0a18"", ""retriable"": false}]}",2026-12-07 11:15:18
+Normal,171,1,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 11:15:18
+Normal,172,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:15:19
+Normal,173,1,EXP-DEVICE-01,upload,mixed,1,1,,16,0,[],2026-12-07 11:15:19
+Normal,174,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""55462f19-13c9-4faa-93cf-5db90ee03a11"", ""retriable"": false}]}",2026-12-07 11:15:19
+Normal,175,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:15:19
+Normal,176,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:15:20
+Normal,177,1,EXP-DEVICE-01,upload,mixed,1,1,,15,0,[],2026-12-07 11:15:20
+Normal,178,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""3bbafae1-ee52-4315-8523-d45dcda09124"", ""retriable"": false}]}",2026-12-07 11:15:20
+Normal,179,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 11:15:21
+Normal,180,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:15:21
+Normal,181,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:15:21
+Normal,182,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""a57d13c6-f1b3-496d-8e14-9b9a90f9ebf3"", ""retriable"": false}]}",2026-12-07 11:15:22
+Normal,183,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:15:22
+Normal,184,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:15:22
+Normal,185,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:15:23
+Normal,186,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""d95a5729-2e38-4610-9320-831772c0941e"", ""retriable"": false}]}",2026-12-07 11:15:23
+Normal,187,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:15:23
+Normal,188,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:15:24
+Normal,189,1,EXP-DEVICE-01,upload,mixed,1,1,,14,0,[],2026-12-07 11:15:24
+Normal,190,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""dc7c3bfd-f137-46a5-a36f-54441d588f4e"", ""retriable"": false}]}",2026-12-07 11:15:24
+Normal,191,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:15:24
+Normal,192,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:15:25
+Normal,193,1,EXP-DEVICE-01,upload,mixed,1,1,,15,0,[],2026-12-07 11:15:25
+Normal,194,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""7d575b17-98d1-47ab-bba3-9557fb0de981"", ""retriable"": false}]}",2026-12-07 11:15:25
+Normal,195,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:15:26
+Normal,196,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:15:26
+Normal,197,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:15:27
+Normal,198,1,EXP-DEVICE-01,upload,mixed,1,1,,6,1,"{""attendances"": [{""uuid"": ""3713d657-2853-4a11-8cbe-c800929c2a83"", ""retriable"": false}]}",2026-12-07 11:15:27
+Normal,199,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 11:15:27
+Normal,200,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:15:28
+Normal,201,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:15:28
+Normal,202,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""9dfa3a86-3596-4f5f-870d-a5ed46ec04e6"", ""retriable"": false}]}",2026-12-07 11:15:29
+Normal,203,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:15:29
+Normal,204,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:15:29
+Normal,205,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:15:30
+Normal,206,1,EXP-DEVICE-01,upload,mixed,1,1,,5,1,"{""attendances"": [{""uuid"": ""593be0dd-7123-42ec-876d-3661fd1feda9"", ""retriable"": false}]}",2026-12-07 11:15:30
+Normal,207,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:15:30
+Normal,208,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:15:30
+Normal,209,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:15:31
+Normal,210,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""2e1c8ea5-9e58-4705-a934-ccf635641884"", ""retriable"": false}]}",2026-12-07 11:15:31
+Normal,211,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:15:31
+Normal,212,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:15:32
+Normal,213,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:15:32
+Normal,214,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""6c619151-17a6-4eaa-9978-d7d188740373"", ""retriable"": false}]}",2026-12-07 11:15:32
+Normal,215,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:15:33
+Normal,216,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:15:33
+Normal,217,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:15:33
+Normal,218,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""7c0dedd2-023c-49fb-bfa8-57a6d60672ae"", ""retriable"": false}]}",2026-12-07 11:15:34
+Normal,219,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:15:34
+Normal,220,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:15:34
+Normal,221,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:15:35
+Normal,222,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""67418bf2-ef50-4bc5-b201-b1d562646148"", ""retriable"": false}]}",2026-12-07 11:15:35
+Normal,223,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:15:35
+Normal,224,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:15:35
+Normal,225,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:15:36
+Normal,226,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""f1acea11-11e1-4e81-a4a7-c85112247583"", ""retriable"": false}]}",2026-12-07 11:15:36
+Normal,227,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:15:36
+Normal,228,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:15:37
+Normal,229,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:15:37
+Normal,230,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""dd6334c9-9397-4e14-a721-f3feea82ad69"", ""retriable"": false}]}",2026-12-07 11:15:37
+Normal,231,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:15:37
+Normal,232,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:15:38
+Normal,233,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:15:38
+Normal,234,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""b829dead-283f-4e27-a284-0a211d4a16f8"", ""retriable"": false}]}",2026-12-07 11:15:38
+Normal,235,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:15:39
+Normal,236,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:15:39
+Normal,237,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:15:39
+Normal,238,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""b3d6a50b-0396-423b-b554-4f69217a6371"", ""retriable"": false}]}",2026-12-07 11:15:40
+Normal,239,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:15:40
+Normal,240,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:15:40
+Normal,241,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:15:41
+Normal,242,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""2a05340e-a4b3-4fce-aa19-c8b8c650a4d7"", ""retriable"": false}]}",2026-12-07 11:15:41
+Normal,243,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:15:41
+Normal,244,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:15:42
+Normal,245,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:15:42
+Normal,246,1,EXP-DEVICE-01,upload,mixed,1,1,,5,1,"{""attendances"": [{""uuid"": ""8092c42b-f289-486c-9072-25360be0ff7c"", ""retriable"": false}]}",2026-12-07 11:15:42
+Normal,247,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:15:42
+Normal,248,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:15:43
+Normal,249,1,EXP-DEVICE-01,upload,mixed,1,1,,14,0,[],2026-12-07 11:15:43
+Normal,250,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""b4e0195c-a266-4da4-9ab9-7dc37c7f90d8"", ""retriable"": false}]}",2026-12-07 11:15:43
+Normal,251,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:15:44
+Normal,252,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:15:44
+Normal,253,1,EXP-DEVICE-01,upload,mixed,1,1,,14,0,[],2026-12-07 11:15:44
+Normal,254,1,EXP-DEVICE-01,upload,mixed,1,1,,4,1,"{""attendances"": [{""uuid"": ""62e4ce91-3c90-40d6-8cf1-550451a75828"", ""retriable"": false}]}",2026-12-07 11:15:45
+Normal,255,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:15:45
+Normal,256,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:15:45
+Normal,257,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:15:46
+Normal,258,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""1f73d6f3-a5e9-4e8c-ac6b-c8bfb6ca4cd9"", ""retriable"": false}]}",2026-12-07 11:15:46
+Normal,259,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:15:46
+Normal,260,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:15:47
+Normal,261,1,EXP-DEVICE-01,upload,mixed,1,1,,13,0,[],2026-12-07 11:15:47
+Normal,262,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""7148f96a-57ff-4fc6-be6c-69b0cda90c63"", ""retriable"": false}]}",2026-12-07 11:15:47
+Normal,263,1,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 11:15:47
+Normal,264,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:15:48
+Normal,265,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:15:48
+Normal,266,1,EXP-DEVICE-01,upload,mixed,1,1,,3,1,"{""attendances"": [{""uuid"": ""e98fa72d-7764-4c27-9665-449a23d47249"", ""retriable"": false}]}",2026-12-07 11:15:48
+Normal,267,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:15:49
+Normal,268,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:15:49
+Normal,269,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:15:49
+Normal,270,1,EXP-DEVICE-01,upload,mixed,1,1,,4,1,"{""attendances"": [{""uuid"": ""e7218253-6c84-4169-a1de-907ccf302873"", ""retriable"": false}]}",2026-12-07 11:15:50
+Normal,271,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 11:15:50
+Normal,272,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""0f530133-bc82-4687-a565-9fa931f3c8b3"", ""retriable"": true}]}",2026-12-07 11:15:50
+Normal,273,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:15:51
+Normal,274,1,EXP-DEVICE-01,upload,mixed,1,1,,15,0,[],2026-12-07 11:15:51
+Normal,275,1,EXP-DEVICE-01,download,mixed,10,1,,9,0,,2026-12-07 11:15:51
+Normal,276,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""0b712aab-6290-43e0-aec2-7434f735041a"", ""retriable"": true}]}",2026-12-07 11:15:52
+Normal,277,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:15:52
+Normal,278,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:15:52
+Normal,279,1,EXP-DEVICE-01,download,mixed,11,1,,9,0,,2026-12-07 11:15:52
+Normal,280,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""b82b1e7c-df5b-46cb-a7f6-29a762bdf596"", ""retriable"": true}]}",2026-12-07 11:15:53
+Normal,281,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:15:53
+Normal,282,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:15:53
+Normal,283,1,EXP-DEVICE-01,download,mixed,10,1,,9,0,,2026-12-07 11:15:54
+Normal,284,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""ea44dfc4-e5b7-407f-a71e-f05da27fe52e"", ""retriable"": true}]}",2026-12-07 11:15:54
+Normal,285,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:15:54
+Normal,286,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:15:55
+Normal,287,1,EXP-DEVICE-01,download,mixed,10,1,,11,0,,2026-12-07 11:15:55
+Normal,288,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""85afebf6-3534-4bba-a6bd-0d2c8b1992d9"", ""retriable"": true}]}",2026-12-07 11:15:55
+Normal,289,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:15:56
+Normal,290,1,EXP-DEVICE-01,upload,mixed,1,1,,14,0,[],2026-12-07 11:15:56
+Normal,291,1,EXP-DEVICE-01,download,mixed,10,1,,9,0,,2026-12-07 11:15:56
+Normal,292,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""c9774719-1db1-45a7-b133-cc218f03dae2"", ""retriable"": true}]}",2026-12-07 11:15:57
+Normal,293,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:15:57
+Normal,294,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:15:57
+Normal,295,1,EXP-DEVICE-01,download,mixed,12,1,,9,0,,2026-12-07 11:15:57
+Normal,296,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""83b5d7e9-33f7-421c-8da4-ce65c7b332bf"", ""retriable"": true}]}",2026-12-07 11:15:58
+Normal,297,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:15:58
+Normal,298,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:15:58
+Normal,299,1,EXP-DEVICE-01,download,mixed,10,1,,9,0,,2026-12-07 11:15:59
+Normal,300,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""attendances"": [{""uuid"": ""775e518b-e050-4fe7-b689-df7f3493d039"", ""retriable"": true}]}",2026-12-07 11:15:59
+Normal,301,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:15:59
+Normal,302,1,EXP-DEVICE-01,upload,mixed,1,1,,13,0,[],2026-12-07 11:16:00
+Normal,303,1,EXP-DEVICE-01,download,mixed,10,1,,11,0,,2026-12-07 11:16:00
+Normal,304,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""74672e37-bce2-417e-9a94-421b5611e02d"", ""retriable"": true}]}",2026-12-07 11:16:00
+Normal,305,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:16:01
+Normal,306,1,EXP-DEVICE-01,upload,mixed,1,1,,15,0,[],2026-12-07 11:16:01
+Normal,307,1,EXP-DEVICE-01,download,mixed,11,1,,9,0,,2026-12-07 11:16:01
+Normal,308,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""7a3fa823-a088-4ad9-ba8e-f451867a6f6e"", ""retriable"": true}]}",2026-12-07 11:16:02
+Normal,309,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:16:02
+Normal,310,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:16:02
+Normal,311,1,EXP-DEVICE-01,download,mixed,10,1,,9,0,,2026-12-07 11:16:03
+Normal,312,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""3a070a8f-b07b-469c-b4b1-d06d391c446b"", ""retriable"": true}]}",2026-12-07 11:16:03
+Normal,313,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:16:03
+Normal,314,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:16:04
+Normal,315,1,EXP-DEVICE-01,download,mixed,10,1,,9,0,,2026-12-07 11:16:04
+Normal,316,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""31c6eed6-2b28-41bb-be28-a079568b0cee"", ""retriable"": true}]}",2026-12-07 11:16:04
+Normal,317,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:16:05
+Normal,318,1,EXP-DEVICE-01,upload,mixed,1,1,,13,0,[],2026-12-07 11:16:05
+Normal,319,1,EXP-DEVICE-01,download,mixed,10,1,,9,0,,2026-12-07 11:16:05
+Normal,320,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""15df3ef0-69e5-4329-bc88-eef76539c503"", ""retriable"": true}]}",2026-12-07 11:16:06
+Normal,321,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:16:06
+Normal,322,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:16:06
+Normal,323,1,EXP-DEVICE-01,download,mixed,11,1,,9,0,,2026-12-07 11:16:06
+Normal,324,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""9c1daec9-5127-4123-88a4-ff353e794f3d"", ""retriable"": true}]}",2026-12-07 11:16:07
+Normal,325,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:16:07
+Normal,326,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:16:07
+Normal,327,1,EXP-DEVICE-01,download,mixed,10,1,,9,0,,2026-12-07 11:16:08
+Normal,328,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""ea6b3f69-196e-4176-8856-ad297ec98965"", ""retriable"": true}]}",2026-12-07 11:16:08
+Normal,329,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:16:08
+Normal,330,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:16:09
+Normal,331,1,EXP-DEVICE-01,download,mixed,10,1,,9,0,,2026-12-07 11:16:09
+Normal,332,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""fd4b0d0a-eee5-4209-b912-3be67004db16"", ""retriable"": true}]}",2026-12-07 11:16:09
+Normal,333,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:16:10
+Normal,334,1,EXP-DEVICE-01,upload,mixed,1,1,,24,0,[],2026-12-07 11:16:10
+Normal,335,1,EXP-DEVICE-01,download,mixed,11,1,,20,0,,2026-12-07 11:16:11
+Normal,336,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""attendances"": [{""uuid"": ""84fb8e76-916c-4b99-a83c-5e0abf66319c"", ""retriable"": true}]}",2026-12-07 11:16:11
+Normal,337,1,EXP-DEVICE-01,upload,mixed,1,1,,15,0,[],2026-12-07 11:16:12
+Normal,338,1,EXP-DEVICE-01,upload,mixed,1,1,,21,0,[],2026-12-07 11:16:12
+Normal,339,1,EXP-DEVICE-01,download,mixed,10,1,,11,0,,2026-12-07 11:16:12
+Normal,340,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""174cb80b-d1bf-4625-8eec-d0cc7f959e2f"", ""retriable"": true}]}",2026-12-07 11:16:13
+Normal,341,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:16:13
+Normal,342,1,EXP-DEVICE-01,upload,mixed,1,1,,19,0,[],2026-12-07 11:16:14
+Normal,343,1,EXP-DEVICE-01,download,mixed,8,1,,10,0,,2026-12-07 11:16:14
+Normal,344,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""027c6ca5-dd7a-4719-a8b7-77b9b974b7b9"", ""retriable"": true}]}",2026-12-07 11:16:14
+Normal,345,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:16:15
+Normal,346,1,EXP-DEVICE-01,upload,mixed,1,1,,16,0,[],2026-12-07 11:16:15
+Normal,347,1,EXP-DEVICE-01,download,mixed,9,1,,9,0,,2026-12-07 11:16:15
+Normal,348,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""ce5db668-4d9b-47e1-9043-00044705eda5"", ""retriable"": true}]}",2026-12-07 11:16:16
+Normal,349,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:16:16
+Normal,350,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:16:16
+Normal,351,1,EXP-DEVICE-01,download,mixed,10,1,,10,0,,2026-12-07 11:16:16
+Normal,352,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""attendances"": [{""uuid"": ""0af90b1d-bc53-47f2-98fd-b238d9ef1633"", ""retriable"": true}]}",2026-12-07 11:16:17
+Normal,353,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:16:17
+Normal,354,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:16:17
+Normal,355,1,EXP-DEVICE-01,download,mixed,10,1,,9,0,,2026-12-07 11:16:18
+Normal,356,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""attendances"": [{""uuid"": ""b3025770-0343-4daa-ba54-e8ba54f0810a"", ""retriable"": true}]}",2026-12-07 11:16:18
+Normal,357,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:16:18
+Normal,358,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:16:19
+Normal,359,1,EXP-DEVICE-01,download,mixed,10,1,,9,0,,2026-12-07 11:16:19
+Normal,360,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""632afbff-d2ef-4844-89a0-fac5f89d5c30"", ""retriable"": true}]}",2026-12-07 11:16:19
+Normal,361,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:16:20
+Normal,362,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:16:20
+Normal,363,1,EXP-DEVICE-01,download,mixed,11,1,,12,0,,2026-12-07 11:16:20
+Normal,364,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""0050a346-34a1-4eef-8a51-cfba00d77ce2"", ""retriable"": true}]}",2026-12-07 11:16:21
+Normal,365,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:16:21
+Normal,366,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:16:21
+Normal,367,1,EXP-DEVICE-01,download,mixed,10,1,,9,0,,2026-12-07 11:16:22
+Normal,368,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""69b9e1ed-0853-4c44-9fd2-c46e3d3a9775"", ""retriable"": true}]}",2026-12-07 11:16:22
+Normal,369,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:16:22
+Normal,370,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:16:23
+Normal,371,1,EXP-DEVICE-01,download,mixed,10,1,,11,0,,2026-12-07 11:16:23
+Normal,372,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""attendances"": [{""uuid"": ""4f2914af-c98f-490f-9db3-4ed06f42754b"", ""retriable"": true}]}",2026-12-07 11:16:24
+Normal,373,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:16:24
+Normal,374,1,EXP-DEVICE-01,upload,mixed,1,1,,14,0,[],2026-12-07 11:16:24
+Normal,375,1,EXP-DEVICE-01,download,mixed,10,1,,10,0,,2026-12-07 11:16:25
+Normal,376,1,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""attendances"": [{""uuid"": ""bf7df671-d14d-4fdf-8c66-9721942fdbe0"", ""retriable"": true}]}",2026-12-07 11:16:25
+Normal,377,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:16:25
+Normal,378,1,EXP-DEVICE-01,upload,mixed,1,1,,14,0,[],2026-12-07 11:16:26
+Normal,379,1,EXP-DEVICE-01,download,mixed,10,1,,9,0,,2026-12-07 11:16:26
+Normal,380,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""fe01765e-a0f4-400d-8d3d-8cd9f54cbd4a"", ""retriable"": true}]}",2026-12-07 11:16:26
+Normal,381,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:16:27
+Normal,382,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:16:27
+Normal,383,1,EXP-DEVICE-01,download,mixed,10,1,,13,0,,2026-12-07 11:16:27
+Normal,384,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""754aeba6-2262-4a6e-9541-a401453bbb23"", ""retriable"": true}]}",2026-12-07 11:16:28
+Normal,385,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:16:28
+Normal,386,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:16:28
+Normal,387,1,EXP-DEVICE-01,download,mixed,9,1,,12,0,,2026-12-07 11:16:29
+Normal,388,1,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""attendances"": [{""uuid"": ""fb965d5e-3578-41cc-a6f7-477b2563ccdb"", ""retriable"": true}]}",2026-12-07 11:16:29
+Normal,389,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:16:29
+Normal,390,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:16:29
+Normal,391,1,EXP-DEVICE-01,download,mixed,10,1,,13,0,,2026-12-07 11:16:30
+Normal,392,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:16:30
+Normal,393,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""f194dfac-0da3-4333-b4ba-5c996a0c625d"", ""retriable"": true}]}",2026-12-07 11:16:31
+Normal,394,1,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 11:16:31
+Normal,395,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:16:31
+Normal,396,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""5c212a41-7dad-4e63-bdc3-f54f3b57b5aa"", ""retriable"": true}]}",2026-12-07 11:16:31
+Normal,397,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:16:32
+Normal,398,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:16:32
+Normal,399,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""525617f8-1236-4fcb-a977-402902fddf5e"", ""retriable"": true}]}",2026-12-07 11:16:32
+Normal,400,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:16:33
+Normal,401,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:16:33
+Normal,402,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""b283e494-7ff4-4ace-9a3d-20e2a13c13be"", ""retriable"": true}]}",2026-12-07 11:16:33
+Normal,403,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:16:34
+Normal,404,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:16:34
+Normal,405,2,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""13ece12f-f41f-469a-b050-a981f16f70e4"", ""retriable"": true}]}",2026-12-07 11:16:34
+Normal,406,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:16:35
+Normal,407,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:16:35
+Normal,408,2,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""bbfe166c-af6e-4d2a-940c-52abb65edd29"", ""retriable"": true}]}",2026-12-07 11:16:35
+Normal,409,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:16:36
+Normal,410,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:16:36
+Normal,411,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""d317bfbc-d8cf-471a-8469-c502df2e813b"", ""retriable"": true}]}",2026-12-07 11:16:36
+Normal,412,1,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 11:16:37
+Normal,413,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:16:37
+Normal,414,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""e6bfa2c5-ff58-4dd4-a252-9cbbcabd71b6"", ""retriable"": true}]}",2026-12-07 11:16:37
+Normal,415,1,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 11:16:38
+Normal,416,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:16:38
+Normal,417,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""3f54897d-e0fa-4f7a-9535-8fe9016dc501"", ""retriable"": true}]}",2026-12-07 11:16:38
+Normal,418,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:16:38
+Normal,419,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:16:39
+Normal,420,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""2073279b-caf4-4e67-b397-72ced7852720"", ""retriable"": true}]}",2026-12-07 11:16:39
+Normal,421,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:16:39
+Normal,422,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:16:40
+Normal,423,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""1b4300d8-850c-44d8-bb8c-351e117dab9c"", ""retriable"": true}]}",2026-12-07 11:16:40
+Normal,424,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:16:40
+Normal,425,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:16:41
+Normal,426,2,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""80f84505-a868-4425-a175-abc71fab0ea7"", ""retriable"": true}]}",2026-12-07 11:16:41
+Normal,427,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:16:41
+Normal,428,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:16:42
+Normal,429,2,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""9e660d13-ebca-4fff-8d54-a6e130537275"", ""retriable"": true}]}",2026-12-07 11:16:42
+Normal,430,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:16:42
+Normal,431,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:16:43
+Normal,432,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""4ca74e2b-ef31-41d8-9225-bee7ca8e8bb9"", ""retriable"": true}]}",2026-12-07 11:16:43
+Normal,433,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:16:43
+Normal,434,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:16:44
+Normal,435,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""ca2f75dd-a81f-4e39-a2fd-c34b472943d1"", ""retriable"": true}]}",2026-12-07 11:16:44
+Normal,436,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:16:44
+Normal,437,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:16:45
+Normal,438,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""b17d9f94-7c67-4ce8-a245-95cb8fa6f653"", ""retriable"": true}]}",2026-12-07 11:16:45
+Normal,439,1,EXP-DEVICE-01,download,mixed,0,1,,11,0,,2026-12-07 11:16:45
+Normal,440,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:16:46
+Normal,441,2,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""fc5957f0-d940-4c44-92a3-de1a86618e94"", ""retriable"": true}]}",2026-12-07 11:16:46
+Normal,442,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:16:46
+Normal,443,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:16:47
+Normal,444,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""3e147f27-0cb6-4d59-9133-28e9770aa32f"", ""retriable"": true}]}",2026-12-07 11:16:47
+Normal,445,1,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 11:16:47
+Normal,446,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:16:48
+Normal,447,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""af2e77ef-385b-4fd3-bf7d-af4de7fa0d58"", ""retriable"": true}]}",2026-12-07 11:16:48
+Normal,448,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:16:48
+Normal,449,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:16:49
+Normal,450,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""0baf835a-9f99-4adc-a8f5-b37c0349f99d"", ""retriable"": true}]}",2026-12-07 11:16:49
+Normal,451,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:16:49
+Normal,452,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:16:50
+Normal,453,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""ba1b3745-187c-4718-b80d-db49783e65cc"", ""retriable"": true}]}",2026-12-07 11:16:50
+Normal,454,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:16:50
+Normal,455,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:16:51
+Normal,456,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""1ce66c67-ffa9-4b65-9f55-edbdc5f4ec45"", ""retriable"": true}]}",2026-12-07 11:16:51
+Normal,457,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:16:51
+Normal,458,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:16:52
+Normal,459,2,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""a0d11e34-97cd-4cef-a413-18c0830c91cd"", ""retriable"": true}]}",2026-12-07 11:16:52
+Normal,460,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:16:52
+Normal,461,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:16:53
+Normal,462,2,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""0d14f1c1-eba0-4fbc-bd66-df5daf9a7319"", ""retriable"": true}]}",2026-12-07 11:16:53
+Normal,463,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:16:53
+Normal,464,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:16:54
+Normal,465,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""da2f2efd-df4c-4318-8f03-12e351de8782"", ""retriable"": true}]}",2026-12-07 11:16:54
+Normal,466,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 11:16:54
+Normal,467,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:16:55
+Normal,468,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""90a7b6b4-6869-4a0b-bc6f-e0372b286d42"", ""retriable"": true}]}",2026-12-07 11:16:55
+Normal,469,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:16:55
+Normal,470,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:16:56
+Normal,471,2,EXP-DEVICE-01,upload,mixed,1,1,,2,1,"{""meetings"": [{""uuid"": ""78969471-fc9f-4b09-ba8f-7f8069bcb7bd"", ""retriable"": true}]}",2026-12-07 11:16:56
+Normal,472,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:16:56
+Normal,473,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:16:57
+Normal,474,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""98ff6bc0-cb6f-4c3b-85c5-b82013295e0c"", ""retriable"": true}]}",2026-12-07 11:16:57
+Normal,475,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:16:57
+Normal,476,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:16:58
+Normal,477,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""cb6b9fd1-83e7-480c-9bca-5adacc7e9ece"", ""retriable"": true}]}",2026-12-07 11:16:58
+Normal,478,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:16:58
+Normal,479,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:16:59
+Normal,480,2,EXP-DEVICE-01,upload,mixed,1,1,,1,1,"{""meetings"": [{""uuid"": ""48fad840-fb35-4ff1-9b66-f0ed5a1fa732"", ""retriable"": true}]}",2026-12-07 11:16:59
+Normal,481,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:16:59
+Normal,482,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:17:00
+Normal,483,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:17:00
+Normal,484,1,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 11:17:00
+Normal,485,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:17:01
+Normal,486,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:17:01
+Normal,487,1,EXP-DEVICE-01,download,mixed,0,1,,13,0,,2026-12-07 11:17:01
+Normal,488,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:17:02
+Normal,489,1,EXP-DEVICE-01,upload,mixed,1,1,,15,0,[],2026-12-07 11:17:02
+Normal,490,1,EXP-DEVICE-01,download,mixed,0,1,,14,0,,2026-12-07 11:17:03
+Normal,491,1,EXP-DEVICE-01,upload,mixed,1,1,,14,0,[],2026-12-07 11:17:03
+Normal,492,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:17:04
+Normal,493,1,EXP-DEVICE-01,download,mixed,0,1,,14,0,,2026-12-07 11:17:04
+Normal,494,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:17:05
+Normal,495,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:17:05
+Normal,496,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:17:05
+Normal,497,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:17:06
+Normal,498,1,EXP-DEVICE-01,upload,mixed,1,1,,14,0,[],2026-12-07 11:17:06
+Normal,499,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:17:06
+Normal,500,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:17:07
+Normal,501,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:17:07
+Normal,502,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:17:07
+Normal,503,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:17:08
+Normal,504,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:17:08
+Normal,505,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:17:08
+Normal,506,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:17:09
+Normal,507,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:17:09
+Normal,508,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:17:09
+Normal,509,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:17:10
+Normal,510,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:17:10
+Normal,511,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:17:10
+Normal,512,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:17:11
+Normal,513,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:17:11
+Normal,514,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 11:17:11
+Normal,515,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:17:12
+Normal,516,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:17:12
+Normal,517,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:17:12
+Normal,518,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:17:13
+Normal,519,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:17:13
+Normal,520,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:17:13
+Normal,521,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:17:14
+Normal,522,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:17:14
+Normal,523,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:17:14
+Normal,524,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:17:15
+Normal,525,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:17:15
+Normal,526,1,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 11:17:15
+Normal,527,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:17:16
+Normal,528,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:17:16
+Normal,529,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:17:16
+Normal,530,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:17:17
+Normal,531,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:17:17
+Normal,532,1,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 11:17:17
+Normal,533,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:17:18
+Normal,534,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:17:18
+Normal,535,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:17:18
+Normal,536,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:17:19
+Normal,537,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:17:19
+Normal,538,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:17:19
+Normal,539,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:17:20
+Normal,540,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:17:20
+Normal,541,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:17:20
+Normal,542,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:17:21
+Normal,543,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:17:21
+Normal,544,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:17:21
+Normal,545,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:17:22
+Normal,546,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:17:22
+Normal,547,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:17:22
+Normal,548,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:17:23
+Normal,549,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:17:23
+Normal,550,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:17:23
+Normal,551,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:17:24
+Normal,552,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:17:24
+Normal,553,1,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 11:17:24
+Normal,554,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:17:25
+Normal,555,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:17:25
+Normal,556,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:17:25
+Normal,557,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:17:26
+Normal,558,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:17:26
+Normal,559,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:17:26
+Normal,560,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:17:27
+Normal,561,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:17:27
+Normal,562,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:17:27
+Normal,563,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:17:28
+Normal,564,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:17:28
+Normal,565,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:17:28
+Normal,566,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:17:29
+Normal,567,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:17:29
+Normal,568,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:17:29
+Normal,569,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:17:30
+Normal,570,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:17:30
+Normal,571,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:17:30
+Normal,572,1,EXP-DEVICE-01,upload,mixed,2,1,,55,1,"{""meetings"": [{""uuid"": ""4b094ac9-608c-47de-abca-d72fb7d6d1cc"", ""retriable"": true}]}",2026-12-07 11:17:31
+Normal,573,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:17:31
+Normal,574,1,EXP-DEVICE-01,upload,mixed,2,1,,14,1,"{""meetings"": [{""uuid"": ""ca838682-f81e-4fd7-8210-8ad5649c4ac1"", ""retriable"": true}]}",2026-12-07 11:17:31
+Normal,575,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 11:17:32
+Normal,576,1,EXP-DEVICE-01,upload,mixed,2,1,,14,1,"{""meetings"": [{""uuid"": ""59d1b129-5abf-4f91-b36c-8a7b1b8d4e9e"", ""retriable"": true}]}",2026-12-07 11:17:32
+Normal,577,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:17:32
+Normal,578,1,EXP-DEVICE-01,upload,mixed,2,1,,9,1,"{""meetings"": [{""uuid"": ""82e50d19-a05d-4028-91a9-80b30394bbd6"", ""retriable"": true}]}",2026-12-07 11:17:33
+Normal,579,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 11:17:33
+Normal,580,1,EXP-DEVICE-01,upload,mixed,2,1,,9,1,"{""meetings"": [{""uuid"": ""c68e7609-10a3-42ac-a983-fc4ce3503b31"", ""retriable"": true}]}",2026-12-07 11:17:34
+Normal,581,1,EXP-DEVICE-01,download,mixed,0,1,,13,0,,2026-12-07 11:17:34
+Normal,582,1,EXP-DEVICE-01,upload,mixed,2,1,,11,1,"{""meetings"": [{""uuid"": ""2ccc7841-9d44-4062-a5a3-a20bc3d6f6bf"", ""retriable"": true}]}",2026-12-07 11:17:34
+Normal,583,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:17:35
+Normal,584,1,EXP-DEVICE-01,upload,mixed,2,1,,17,1,"{""meetings"": [{""uuid"": ""40f639a6-b729-409b-a8d0-e5f2ffee2864"", ""retriable"": true}]}",2026-12-07 11:17:35
+Normal,585,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:17:35
+Normal,586,1,EXP-DEVICE-01,upload,mixed,2,1,,10,1,"{""meetings"": [{""uuid"": ""50f4877f-dc35-4f5d-aa59-22b096019d6c"", ""retriable"": true}]}",2026-12-07 11:17:36
+Normal,587,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:17:36
+Normal,588,1,EXP-DEVICE-01,upload,mixed,2,1,,8,1,"{""meetings"": [{""uuid"": ""867ae53d-c58b-47d5-90bc-8a7eca43431d"", ""retriable"": true}]}",2026-12-07 11:17:37
+Normal,589,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:17:37
+Normal,590,1,EXP-DEVICE-01,upload,mixed,2,1,,15,1,"{""meetings"": [{""uuid"": ""30a98b78-271f-4af4-8e94-797a4889082f"", ""retriable"": true}]}",2026-12-07 11:17:37
+Normal,591,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:17:38
+Normal,592,1,EXP-DEVICE-01,upload,mixed,2,1,,10,1,"{""meetings"": [{""uuid"": ""a46186a4-94ea-45d6-9b74-f10b1acd094d"", ""retriable"": true}]}",2026-12-07 11:17:38
+Normal,593,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:17:38
+Normal,594,1,EXP-DEVICE-01,upload,mixed,2,1,,9,1,"{""meetings"": [{""uuid"": ""4020bd86-4afe-4c04-bea2-b7802d8b28d9"", ""retriable"": true}]}",2026-12-07 11:17:39
+Normal,595,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:17:39
+Normal,596,1,EXP-DEVICE-01,upload,mixed,2,1,,9,1,"{""meetings"": [{""uuid"": ""12ff5633-6671-41da-87c8-75459cba9f34"", ""retriable"": true}]}",2026-12-07 11:17:40
+Normal,597,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 11:17:40
+Normal,598,1,EXP-DEVICE-01,upload,mixed,2,1,,12,1,"{""meetings"": [{""uuid"": ""c5ae5549-a9d0-4a2c-863d-89bb1377777c"", ""retriable"": true}]}",2026-12-07 11:17:40
+Normal,599,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:17:41
+Normal,600,1,EXP-DEVICE-01,upload,mixed,2,1,,12,1,"{""meetings"": [{""uuid"": ""a68fa916-6462-4a5f-bc2a-3a6772842176"", ""retriable"": true}]}",2026-12-07 11:17:41
+Normal,601,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:17:41
+Normal,602,1,EXP-DEVICE-01,upload,mixed,2,1,,9,1,"{""meetings"": [{""uuid"": ""382f0fb5-3340-48ad-b0a8-c01c21d5d05a"", ""retriable"": true}]}",2026-12-07 11:17:42
+Normal,603,1,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 11:17:42
+Normal,604,1,EXP-DEVICE-01,upload,mixed,2,1,,10,1,"{""meetings"": [{""uuid"": ""6b397ba1-7db8-45ab-a19c-3467398cfa4a"", ""retriable"": true}]}",2026-12-07 11:17:42
+Normal,605,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:17:43
+Normal,606,1,EXP-DEVICE-01,upload,mixed,2,1,,10,1,"{""meetings"": [{""uuid"": ""3a0fc761-bd8e-4750-9091-631576b6a295"", ""retriable"": true}]}",2026-12-07 11:17:43
+Normal,607,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:17:43
+Normal,608,1,EXP-DEVICE-01,upload,mixed,2,1,,8,1,"{""meetings"": [{""uuid"": ""6ac9da7f-63e4-4fbd-ba0f-712d4d487172"", ""retriable"": true}]}",2026-12-07 11:17:44
+Normal,609,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:17:44
+Normal,610,1,EXP-DEVICE-01,upload,mixed,2,1,,10,1,"{""meetings"": [{""uuid"": ""454bceea-b0bc-4d1b-b906-b38e18e9cb3f"", ""retriable"": true}]}",2026-12-07 11:17:44
+Normal,611,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:17:45
+Normal,612,1,EXP-DEVICE-01,upload,mixed,2,1,,11,1,"{""meetings"": [{""uuid"": ""e6537abb-6af2-4efe-82f8-2efc2c5c4381"", ""retriable"": true}]}",2026-12-07 11:17:45
+Normal,613,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:17:45
+Normal,614,1,EXP-DEVICE-01,upload,mixed,2,1,,8,1,"{""meetings"": [{""uuid"": ""55a88b40-082e-4026-8179-a040962189a2"", ""retriable"": true}]}",2026-12-07 11:17:46
+Normal,615,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:17:46
+Normal,616,1,EXP-DEVICE-01,upload,mixed,2,1,,9,1,"{""meetings"": [{""uuid"": ""53fb2602-49c5-45fa-9133-f0be9f43013e"", ""retriable"": true}]}",2026-12-07 11:17:46
+Normal,617,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:17:47
+Normal,618,1,EXP-DEVICE-01,upload,mixed,2,1,,10,1,"{""meetings"": [{""uuid"": ""deb8ef45-1e72-4470-a4cc-8707ae473110"", ""retriable"": true}]}",2026-12-07 11:17:47
+Normal,619,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:17:47
+Normal,620,1,EXP-DEVICE-01,upload,mixed,2,1,,8,1,"{""meetings"": [{""uuid"": ""df2c7aa4-c19e-4222-b605-13f51dd0c98e"", ""retriable"": true}]}",2026-12-07 11:17:48
+Normal,621,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:17:48
+Normal,622,1,EXP-DEVICE-01,upload,mixed,2,1,,9,1,"{""meetings"": [{""uuid"": ""df5b9749-585e-46c1-93f1-0d56fe959619"", ""retriable"": true}]}",2026-12-07 11:17:48
+Normal,623,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:17:49
+Normal,624,1,EXP-DEVICE-01,upload,mixed,2,1,,11,1,"{""meetings"": [{""uuid"": ""c523d200-5a5b-49ac-a61b-66b3b9b6cd62"", ""retriable"": true}]}",2026-12-07 11:17:49
+Normal,625,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:17:49
+Normal,626,1,EXP-DEVICE-01,upload,mixed,2,1,,9,1,"{""meetings"": [{""uuid"": ""60a4850c-3887-4e4c-bf47-efe6655cacde"", ""retriable"": true}]}",2026-12-07 11:17:50
+Normal,627,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:17:50
+Normal,628,1,EXP-DEVICE-01,upload,mixed,2,1,,8,1,"{""meetings"": [{""uuid"": ""69c9ee62-b1e7-41d5-ae2b-47f82e8549ec"", ""retriable"": true}]}",2026-12-07 11:17:51
+Normal,629,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:17:51
+Normal,630,1,EXP-DEVICE-01,upload,mixed,2,1,,10,1,"{""meetings"": [{""uuid"": ""42ef0857-a0ea-47ef-b4fc-5e7fd0cf1643"", ""retriable"": true}]}",2026-12-07 11:17:51
+Normal,631,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:17:51
+Normal,632,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:17:52
+Normal,633,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:17:52
+Normal,634,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:17:52
+Normal,635,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:17:53
+Normal,636,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:17:53
+Normal,637,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:17:53
+Normal,638,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:17:54
+Normal,639,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:17:54
+Normal,640,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:17:54
+Normal,641,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:17:54
+Normal,642,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:17:55
+Normal,643,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:17:55
+Normal,644,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:17:55
+Normal,645,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:17:56
+Normal,646,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:17:56
+Normal,647,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:17:56
+Normal,648,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:17:57
+Normal,649,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:17:57
+Normal,650,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:17:57
+Normal,651,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:17:57
+Normal,652,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:17:58
+Normal,653,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:17:58
+Normal,654,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:17:58
+Normal,655,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:17:58
+Normal,656,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:17:59
+Normal,657,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:17:59
+Normal,658,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:17:59
+Normal,659,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:18:00
+Normal,660,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:18:00
+Normal,661,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:18:00
+Normal,662,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:18:01
+Normal,663,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:18:01
+Normal,664,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:18:01
+Normal,665,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:18:02
+Normal,666,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:18:02
+Normal,667,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:18:02
+Normal,668,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:18:03
+Normal,669,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:18:03
+Normal,670,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:18:03
+Normal,671,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:18:03
+Normal,672,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:18:04
+Normal,673,1,EXP-DEVICE-01,upload,mixed,1,1,,13,0,[],2026-12-07 11:18:04
+Normal,674,1,EXP-DEVICE-01,upload,mixed,1,1,,17,0,[],2026-12-07 11:18:05
+Normal,675,1,EXP-DEVICE-01,download,mixed,0,1,,15,0,,2026-12-07 11:18:05
+Normal,676,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:18:06
+Normal,677,1,EXP-DEVICE-01,upload,mixed,1,1,,14,0,[],2026-12-07 11:18:06
+Normal,678,1,EXP-DEVICE-01,upload,mixed,1,1,,15,0,[],2026-12-07 11:18:06
+Normal,679,1,EXP-DEVICE-01,download,mixed,0,1,,12,0,,2026-12-07 11:18:07
+Normal,680,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:18:07
+Normal,681,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:18:07
+Normal,682,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:18:08
+Normal,683,1,EXP-DEVICE-01,download,mixed,0,1,,13,0,,2026-12-07 11:18:08
+Normal,684,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:18:08
+Normal,685,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:18:09
+Normal,686,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:18:09
+Normal,687,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:18:09
+Normal,688,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:18:10
+Normal,689,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:18:10
+Normal,690,1,EXP-DEVICE-01,upload,mixed,1,1,,14,0,[],2026-12-07 11:18:10
+Normal,691,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:18:11
+Normal,692,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:18:11
+Normal,693,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:18:11
+Normal,694,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:18:12
+Normal,695,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:18:12
+Normal,696,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:18:12
+Normal,697,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:18:13
+Normal,698,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:18:13
+Normal,699,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:18:13
+Normal,700,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:18:13
+Normal,701,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:18:14
+Normal,702,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:18:14
+Normal,703,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 11:18:14
+Normal,704,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:18:15
+Normal,705,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:18:15
+Normal,706,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:18:15
+Normal,707,1,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 11:18:16
+Normal,708,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:18:16
+Normal,709,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:18:16
+Normal,710,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:18:17
+Normal,711,1,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 11:18:17
+Normal,712,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:18:17
+Normal,713,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:18:18
+Normal,714,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:18:18
+Normal,715,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:18:18
+Normal,716,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:18:19
+Normal,717,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:18:19
+Normal,718,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:18:19
+Normal,719,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:18:19
+Normal,720,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:18:20
+Normal,721,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:18:20
+Normal,722,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:18:20
+Normal,723,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 11:18:21
+Normal,724,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:18:21
+Normal,725,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:18:21
+Normal,726,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:18:22
+Normal,727,1,EXP-DEVICE-01,download,mixed,0,1,,11,0,,2026-12-07 11:18:22
+Normal,728,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:18:22
+Normal,729,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:18:23
+Normal,730,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:18:23
+Normal,731,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:18:23
+Normal,732,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:18:24
+Normal,733,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:18:24
+Normal,734,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:18:24
+Normal,735,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:18:25
+Normal,736,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:18:25
+Normal,737,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:18:25
+Normal,738,1,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:18:26
+Normal,739,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:18:26
+Normal,740,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:18:26
+Normal,741,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:18:27
+Normal,742,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:18:27
+Normal,743,1,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 11:18:27
+Normal,744,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:18:28
+Normal,745,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:18:28
+Normal,746,1,EXP-DEVICE-01,upload,mixed,1,1,,14,0,[],2026-12-07 11:18:28
+Normal,747,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:18:29
+Normal,748,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:18:29
+Normal,749,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:18:29
+Normal,750,1,EXP-DEVICE-01,upload,mixed,1,1,,14,0,[],2026-12-07 11:18:29
+Normal,751,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:18:30
+Normal,752,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 11:18:30
+Normal,753,1,EXP-DEVICE-01,upload,mixed,3,1,,5,0,[],2026-12-07 11:18:30
+Normal,754,1,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 11:18:31
+Normal,755,1,EXP-DEVICE-01,upload,mixed,3,1,,23,0,[],2026-12-07 11:18:31
+Normal,756,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:18:31
+Normal,757,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:18:32
+Normal,758,1,EXP-DEVICE-01,upload,mixed,3,1,,23,0,[],2026-12-07 11:18:32
+Normal,759,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:18:32
+Normal,760,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:18:33
+Normal,761,1,EXP-DEVICE-01,upload,mixed,3,1,,20,0,[],2026-12-07 11:18:33
+Normal,762,1,EXP-DEVICE-01,upload,mixed,3,1,,5,0,[],2026-12-07 11:18:34
+Normal,763,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 11:18:34
+Normal,764,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 11:18:34
+Normal,765,1,EXP-DEVICE-01,upload,mixed,3,1,,7,0,[],2026-12-07 11:18:35
+Normal,766,1,EXP-DEVICE-01,download,mixed,0,1,,12,0,,2026-12-07 11:18:35
+Normal,767,1,EXP-DEVICE-01,upload,mixed,3,1,,20,0,[],2026-12-07 11:18:35
+Normal,768,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:18:36
+Normal,769,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 11:18:36
+Normal,770,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 11:18:36
+Normal,771,1,EXP-DEVICE-01,upload,mixed,3,1,,5,0,[],2026-12-07 11:18:37
+Normal,772,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:18:37
+Normal,773,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 11:18:37
+Normal,774,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:18:38
+Normal,775,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:18:38
+Normal,776,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 11:18:38
+Normal,777,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:18:39
+Normal,778,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 11:18:39
+Normal,779,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 11:18:39
+Normal,780,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:18:40
+Normal,781,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:18:40
+Normal,782,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 11:18:40
+Normal,783,1,EXP-DEVICE-01,upload,mixed,3,1,,6,0,[],2026-12-07 11:18:41
+Normal,784,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:18:41
+Normal,785,1,EXP-DEVICE-01,upload,mixed,3,1,,19,0,[],2026-12-07 11:18:41
+Normal,786,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:18:42
+Normal,787,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:18:42
+Normal,788,1,EXP-DEVICE-01,upload,mixed,3,1,,19,0,[],2026-12-07 11:18:42
+Normal,789,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:18:43
+Normal,790,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:18:43
+Normal,791,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 11:18:43
+Normal,792,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:18:44
+Normal,793,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:18:44
+Normal,794,1,EXP-DEVICE-01,upload,mixed,3,1,,19,0,[],2026-12-07 11:18:44
+Normal,795,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:18:45
+Normal,796,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:18:45
+Normal,797,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 11:18:45
+Normal,798,1,EXP-DEVICE-01,upload,mixed,3,1,,6,0,[],2026-12-07 11:18:46
+Normal,799,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:18:46
+Normal,800,1,EXP-DEVICE-01,upload,mixed,3,1,,19,0,[],2026-12-07 11:18:46
+Normal,801,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:18:46
+Normal,802,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:18:47
+Normal,803,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 11:18:47
+Normal,804,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:18:47
+Normal,805,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:18:48
+Normal,806,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 11:18:48
+Normal,807,1,EXP-DEVICE-01,upload,mixed,3,1,,5,0,[],2026-12-07 11:18:48
+Normal,808,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:18:49
+Normal,809,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 11:18:49
+Normal,810,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:18:49
+Normal,811,1,EXP-DEVICE-01,download,mixed,0,1,,11,0,,2026-12-07 11:18:50
+Normal,812,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 11:18:50
+Normal,813,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:18:50
+Normal,814,1,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:18:50
+Normal,815,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 11:18:51
+Normal,816,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:18:51
+Normal,817,1,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 11:18:51
+Normal,818,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 11:18:52
+Normal,819,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:18:52
+Normal,820,1,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:18:52
+Normal,821,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 11:18:53
+Normal,822,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:18:53
+Normal,823,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:18:53
+Normal,824,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 11:18:54
+Normal,825,1,EXP-DEVICE-01,upload,mixed,3,1,,5,0,[],2026-12-07 11:18:54
+Normal,826,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:18:54
+Normal,827,1,EXP-DEVICE-01,upload,mixed,3,1,,18,0,[],2026-12-07 11:18:55
+Normal,828,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:18:55
+Normal,829,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:18:55
+Normal,830,1,EXP-DEVICE-01,upload,mixed,3,1,,16,0,[],2026-12-07 11:18:56
+Normal,831,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:18:56
+Normal,832,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:18:56
+Normal,833,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 11:18:57
+Normal,834,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:18:57
+Normal,835,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:18:57
+Normal,836,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 11:18:57
+Normal,837,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:18:58
+Normal,838,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:18:58
+Normal,839,1,EXP-DEVICE-01,upload,mixed,3,1,,17,0,[],2026-12-07 11:18:58
+Normal,840,1,EXP-DEVICE-01,upload,mixed,3,1,,4,0,[],2026-12-07 11:18:59
+Normal,841,1,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:18:59
+Normal,842,2,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:18:59
+Normal,843,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:19:00
+Normal,844,2,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:19:00
+Normal,845,2,EXP-DEVICE-01,download,mixed,0,1,,6,0,,2026-12-07 11:19:00
+Normal,846,2,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:19:01
+Normal,847,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:19:01
+Normal,848,2,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:19:01
+Normal,849,2,EXP-DEVICE-01,download,mixed,0,1,,15,0,,2026-12-07 11:19:02
+Normal,850,2,EXP-DEVICE-01,upload,mixed,1,1,,18,0,[],2026-12-07 11:19:02
+Normal,851,2,EXP-DEVICE-01,download,mixed,0,1,,26,0,,2026-12-07 11:19:03
+Normal,852,2,EXP-DEVICE-01,upload,mixed,1,1,,20,0,[],2026-12-07 11:19:04
+Normal,853,2,EXP-DEVICE-01,download,mixed,0,1,,16,0,,2026-12-07 11:19:04
+Normal,854,2,EXP-DEVICE-01,upload,mixed,1,1,,15,0,[],2026-12-07 11:19:05
+Normal,855,2,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:19:05
+Normal,856,2,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:19:06
+Normal,857,2,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 11:19:06
+Normal,858,2,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:19:07
+Normal,859,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:19:07
+Normal,860,2,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:19:07
+Normal,861,2,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:19:08
+Normal,862,2,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:19:08
+Normal,863,2,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 11:19:08
+Normal,864,2,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:19:09
+Normal,865,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:19:09
+Normal,866,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:19:09
+Normal,867,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:19:10
+Normal,868,2,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:19:10
+Normal,869,2,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 11:19:10
+Normal,870,2,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:19:11
+Normal,871,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:19:11
+Normal,872,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:19:12
+Normal,873,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:19:12
+Normal,874,2,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:19:12
+Normal,875,2,EXP-DEVICE-01,download,mixed,0,1,,11,0,,2026-12-07 11:19:13
+Normal,876,2,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:19:13
+Normal,877,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:19:13
+Normal,878,2,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:19:14
+Normal,879,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:19:14
+Normal,880,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:19:14
+Normal,881,2,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 11:19:15
+Normal,882,2,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:19:15
+Normal,883,2,EXP-DEVICE-01,download,mixed,0,1,,9,0,,2026-12-07 11:19:15
+Normal,884,2,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:19:16
+Normal,885,2,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 11:19:16
+Normal,886,2,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:19:17
+Normal,887,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:19:17
+Normal,888,2,EXP-DEVICE-01,upload,mixed,1,1,,10,0,[],2026-12-07 11:19:17
+Normal,889,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:19:17
+Normal,890,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:19:18
+Normal,891,2,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 11:19:18
+Normal,892,2,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:19:19
+Normal,893,2,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:19:19
+Normal,894,2,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:19:19
+Normal,895,2,EXP-DEVICE-01,download,mixed,0,1,,10,0,,2026-12-07 11:19:20
+Normal,896,2,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:19:20
+Normal,897,2,EXP-DEVICE-01,download,mixed,0,1,,8,0,,2026-12-07 11:19:20
+Normal,898,2,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:19:21
+Normal,899,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:19:21
+Normal,900,2,EXP-DEVICE-01,upload,mixed,1,1,,13,0,[],2026-12-07 11:19:21
+Normal,901,2,EXP-DEVICE-01,download,mixed,0,1,,7,0,,2026-12-07 11:19:22
+Normal,902,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:19:22
+Normal,903,1,EXP-DEVICE-01,download,mixed,540,1,,15,0,,2026-12-07 11:19:23
+Normal,904,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:19:23
+Normal,905,1,EXP-DEVICE-01,download,mixed,540,1,,20,0,,2026-12-07 11:19:23
+Normal,906,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:19:24
+Normal,907,1,EXP-DEVICE-01,download,mixed,540,1,,15,0,,2026-12-07 11:19:24
+Normal,908,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:19:25
+Normal,909,1,EXP-DEVICE-01,download,mixed,540,1,,15,0,,2026-12-07 11:19:25
+Normal,910,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:19:26
+Normal,911,1,EXP-DEVICE-01,download,mixed,540,1,,14,0,,2026-12-07 11:19:26
+Normal,912,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:19:27
+Normal,913,1,EXP-DEVICE-01,download,mixed,540,1,,16,0,,2026-12-07 11:19:27
+Normal,914,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:19:28
+Normal,915,1,EXP-DEVICE-01,download,mixed,540,1,,15,0,,2026-12-07 11:19:28
+Normal,916,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:19:28
+Normal,917,1,EXP-DEVICE-01,download,mixed,540,1,,18,0,,2026-12-07 11:19:29
+Normal,918,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:19:29
+Normal,919,1,EXP-DEVICE-01,download,mixed,540,1,,14,0,,2026-12-07 11:19:30
+Normal,920,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:19:30
+Normal,921,1,EXP-DEVICE-01,download,mixed,540,1,,24,0,,2026-12-07 11:19:31
+Normal,922,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:19:31
+Normal,923,1,EXP-DEVICE-01,download,mixed,540,1,,15,0,,2026-12-07 11:19:31
+Normal,924,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:19:32
+Normal,925,1,EXP-DEVICE-01,download,mixed,540,1,,15,0,,2026-12-07 11:19:32
+Normal,926,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:19:33
+Normal,927,1,EXP-DEVICE-01,download,mixed,540,1,,14,0,,2026-12-07 11:19:33
+Normal,928,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:19:34
+Normal,929,1,EXP-DEVICE-01,download,mixed,540,1,,15,0,,2026-12-07 11:19:34
+Normal,930,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:19:35
+Normal,931,1,EXP-DEVICE-01,download,mixed,540,1,,14,0,,2026-12-07 11:19:35
+Normal,932,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:19:36
+Normal,933,1,EXP-DEVICE-01,download,mixed,540,1,,14,0,,2026-12-07 11:19:36
+Normal,934,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:19:36
+Normal,935,1,EXP-DEVICE-01,download,mixed,540,1,,14,0,,2026-12-07 11:19:37
+Normal,936,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:19:37
+Normal,937,1,EXP-DEVICE-01,download,mixed,540,1,,14,0,,2026-12-07 11:19:37
+Normal,938,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:19:38
+Normal,939,1,EXP-DEVICE-01,download,mixed,540,1,,26,0,,2026-12-07 11:19:38
+Normal,940,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:19:39
+Normal,941,1,EXP-DEVICE-01,download,mixed,540,1,,15,0,,2026-12-07 11:19:39
+Normal,942,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:19:40
+Normal,943,1,EXP-DEVICE-01,download,mixed,540,1,,15,0,,2026-12-07 11:19:40
+Normal,944,1,EXP-DEVICE-01,upload,mixed,1,1,,6,0,[],2026-12-07 11:19:41
+Normal,945,1,EXP-DEVICE-01,download,mixed,540,1,,17,0,,2026-12-07 11:19:41
+Normal,946,1,EXP-DEVICE-01,upload,mixed,1,1,,7,0,[],2026-12-07 11:19:42
+Normal,947,1,EXP-DEVICE-01,download,mixed,540,1,,15,0,,2026-12-07 11:19:42
+Normal,948,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:19:42
+Normal,949,1,EXP-DEVICE-01,download,mixed,540,1,,15,0,,2026-12-07 11:19:43
+Normal,950,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:19:43
+Normal,951,1,EXP-DEVICE-01,download,mixed,540,1,,16,0,,2026-12-07 11:19:44
+Normal,952,1,EXP-DEVICE-01,upload,mixed,1,1,,8,0,[],2026-12-07 11:19:44
+Normal,953,1,EXP-DEVICE-01,download,mixed,540,1,,15,0,,2026-12-07 11:19:45
+Normal,954,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:19:45
+Normal,955,1,EXP-DEVICE-01,download,mixed,540,1,,19,0,,2026-12-07 11:19:45
+Normal,956,1,EXP-DEVICE-01,upload,mixed,1,1,,9,0,[],2026-12-07 11:19:46
+Normal,957,1,EXP-DEVICE-01,download,mixed,540,1,,16,0,,2026-12-07 11:19:46
+Normal,958,1,EXP-DEVICE-01,upload,mixed,1,1,,11,0,[],2026-12-07 11:19:47
+Normal,959,1,EXP-DEVICE-01,download,mixed,540,1,,37,0,,2026-12-07 11:19:47
+Normal,960,1,EXP-DEVICE-01,upload,mixed,1,1,,12,0,[],2026-12-07 11:19:48
+Normal,961,1,EXP-DEVICE-01,download,mixed,540,1,,32,0,,2026-12-07 11:19:49
