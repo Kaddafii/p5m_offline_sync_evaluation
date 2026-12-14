@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24916981.svg)](https://doi.org/10.5281/zenodo.24916981)
+
 # Empirical Consistency Evaluation of a Server-Win Synchronization Protocol under Degraded Networks - Replication Package
 
 Replication package, fault-injection driver, Laravel synchronization service excerpts, SQL consistency audit queries, raw experimental CSVs (`1,650` primary runs + `330` ablation baseline runs), server-side MySQL `SyncLog` commit exports (`9,600` rows total: `8,640` primary + `960` baseline), raw terminal execution logs, visual test proofs, statistical analysis scripts, and figure generators for:

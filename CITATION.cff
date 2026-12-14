@@ -5,7 +5,7 @@ type: dataset
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-07"
-repository-code: "https://github.com/YOUR_GITHUB_USERNAME/p5m-offline-sync-evaluation"
+repository-code: "https://github.com/Kaddafii/p5m_offline_sync_evaluation"
 keywords:
   - offline-first
   - synchronization
@@ -13,3 +13,4 @@ keywords:
   - consistency invariants
   - degraded networks
   - toxiproxy
+doi: "10.5281/zenodo.24916981"

@@ -218,7 +218,7 @@ class OperatorSyncService
                         continue;
                     }
 
-                    $existingByUuid = Attendance::where('uuid', $a['uuid'])->first();
+                    $existingByUuid = Attendance::withTrashed()->where('uuid', $a['uuid'])->first();
                     if ($existingByUuid) {
                         continue;
                     }
